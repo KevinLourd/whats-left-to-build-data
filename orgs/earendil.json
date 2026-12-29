@@ -1,0 +1,40 @@
+{
+ "id": "o_earendil",
+ "slug": "earendil",
+ "name": "Earendil",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [
+  {
+   "id": "p_armin-ronacher",
+   "slug": "armin-ronacher",
+   "name": "Armin Ronacher",
+   "role": "Founder"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_dc87cbfc12bb",
+     "title": "Bob’s Company",
+     "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+     "medium": "blog",
+     "date": "2026-11-28"
+    },
+    {
+     "id": "c_d6babd079b47",
+     "title": "The Final Bottleneck",
+     "url": "https://lucumr.pocoo.org/2026/2/13/the-final-bottleneck/",
+     "medium": "blog",
+     "date": "2026-02-13"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": "p_janelle-teng-wade",
+ "slug": "janelle-teng-wade",
+ "name": "Janelle Teng Wade",
+ "role": "Partner",
+ "orgs": [
+  {
+   "id": "o_bessemer-venture-partners",
+   "slug": "bessemer-venture-partners",
+   "name": "Bessemer Venture Partners"
+  }
+ ],
+ "country": "United States",
+ "kind": "investor",
+ "stance": "Simply proclaiming that “AI is killing SaaS” does not capture the full nuances of the debate.",
+ "why": "She sorts the fears behind the 2026 software selloff one by one instead of picking a slogan.",
+ "roleSource": "https://www.bvp.com/team/janelle-teng",
+ "publishes": [
+  {
+   "medium": "substack",
+   "url": "https://nextbigteng.substack.com"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_765093b3466b",
+     "title": "The SaaSacre of 2026",
+     "url": "https://nextbigteng.substack.com/p/the-saasacre-of-2026",
+     "medium": "substack",
+     "date": "2026-02-07"
+    },
+    {
+     "id": "c_d4bba49b2626",
+     "title": "AI agents as 'first-class citizens' in software development",
+     "url": "https://nextbigteng.substack.com/p/ai-agents-as-first-class-citizens-in-software-development",
+     "medium": "substack",
+     "date": "2025-04-04"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": 0,
+   "quote": "Simply proclaiming that “AI is killing SaaS” does not capture the full nuances of the debate.",
+   "why": "The text rejects the simple verdict and lays out several separate risks.",
+   "content": "c_765093b3466b"
+  }
+ ]
+}

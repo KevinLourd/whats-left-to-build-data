@@ -1,0 +1,56 @@
+{
+ "id": "p_benedict-evans",
+ "slug": "benedict-evans",
+ "name": "Benedict Evans",
+ "role": "Independent analyst",
+ "orgs": [],
+ "country": null,
+ "kind": "researcher",
+ "stance": "First of all, most people are not tool builders",
+ "why": "He questions the idea that everyone will build their own tools, with arguments drawn from how companies change.",
+ "roleSource": "https://www.ben-evans.com/contact",
+ "publishes": [
+  {
+   "medium": "blog",
+   "url": "https://www.ben-evans.com/essays"
+  },
+  {
+   "medium": "newsletter",
+   "url": "https://www.ben-evans.com/newsletter"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_4bff9357fa92",
+     "title": "AI, tools and transformation",
+     "url": "https://www.ben-evans.com/benedictevans/2026/9/3/ai-tools-and-transformation",
+     "medium": "blog",
+     "date": "2026-09-03"
+    },
+    {
+     "id": "c_4a0c2bcf29d6",
+     "title": "Ways to think about token pricing",
+     "url": "https://www.ben-evans.com/benedictevans/2026/7/9/ways-to-think-about-token-pricing",
+     "medium": "blog",
+     "date": "2026-07-09"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": 1,
+   "quote": "First of all, most people are not tool builders",
+   "why": "Most people are expected to keep using software made by others.",
+   "content": "c_4bff9357fa92"
+  }
+ ]
+}

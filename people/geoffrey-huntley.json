@@ -1,0 +1,61 @@
+{
+ "id": "p_geoffrey-huntley",
+ "slug": "geoffrey-huntley",
+ "name": "Geoffrey Huntley",
+ "role": "Independent engineer and writer, former tech lead at Canva",
+ "orgs": [],
+ "country": "Australia",
+ "kind": "operator",
+ "stance": "If you're selling software without infrastructure or some other lock-in, you're hosed.",
+ "why": "He made popular the practice of letting agents build in a loop, and draws hard conclusions for software companies.",
+ "roleSource": "https://ghuntley.com/agency/",
+ "publishes": [
+  {
+   "medium": "blog",
+   "url": "https://ghuntley.com/"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_6f968270581c",
+     "title": "nobody should type code by hand anymore. here's what's left.",
+     "url": "https://ghuntley.com/agency/",
+     "medium": "blog",
+     "date": "2026-10-13"
+    },
+    {
+     "id": "c_77223d09a79d",
+     "title": "to Kodak yourself out of business",
+     "url": "https://ghuntley.com/kodak/",
+     "medium": "blog",
+     "date": "2026-10-08"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": -2,
+   "quote": "If you're selling software without infrastructure or some other lock-in, you're hosed.",
+   "why": "Plain software without lock-in is expected to fail.",
+   "content": "c_6f968270581c"
+  },
+  {
+   "question": "How much of building a company stays with people?",
+   "low": "Very little",
+   "high": "The essential part",
+   "value": 0,
+   "quote": "The models stopped being the constraint a long time ago; what's left is vision, verification and agency.",
+   "why": "People keep a short list of tasks.",
+   "content": "c_6f968270581c"
+  }
+ ]
+}

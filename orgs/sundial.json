@@ -1,0 +1,40 @@
+{
+ "id": "o_sundial",
+ "slug": "sundial",
+ "name": "Sundial",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [
+  {
+   "id": "p_julie-zhuo",
+   "slug": "julie-zhuo",
+   "name": "Julie Zhuo",
+   "role": "Co-founder"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_031eb2727742",
+     "title": "How to Stop Complaining About Your Software",
+     "url": "https://lg.substack.com/p/i-never-want-to-use-third-party-software",
+     "medium": "substack",
+     "date": "2026-09-09"
+    },
+    {
+     "id": "c_f4d7d2699ec3",
+     "title": "The Data Job isn't Dying Because the Trust Problem is Exploding",
+     "url": "https://lg.substack.com/p/the-data-job-isnt-dying-because-the",
+     "medium": "substack",
+     "date": "2026-02-17"
+    }
+   ]
+  }
+ ]
+}

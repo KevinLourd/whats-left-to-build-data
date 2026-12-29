@@ -1,0 +1,74 @@
+{
+ "id": "p_sridhar-vembu",
+ "slug": "sridhar-vembu",
+ "name": "Sridhar Vembu",
+ "role": "Founder and chief scientist",
+ "orgs": [
+  {
+   "id": "o_zoho",
+   "slug": "zoho",
+   "name": "Zoho"
+  }
+ ],
+ "country": "India",
+ "kind": "founder",
+ "stance": "AI is the pin that is popping this inflated balloon.",
+ "why": "He built a large software company without outside investors and says the industry was weak before AI arrived.",
+ "roleSource": "https://www.businesstoday.in/latest/corporate/story/layoffs-are-normal-in-saas-sridhar-vembu-says-theres-a-lot-of-pressure-on-the-cost-side-561720-2026-10-15",
+ "publishes": [
+  {
+   "medium": "x",
+   "url": "https://x.com/svembu"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_34d0dee1ccee",
+     "title": "Layoffs are ‘normal in SaaS’: Sridhar Vembu says there’s a lot of pressure on the cost side",
+     "url": "https://www.businesstoday.in/latest/corporate/story/layoffs-are-normal-in-saas-sridhar-vembu-says-theres-a-lot-of-pressure-on-the-cost-side-561720-2026-10-15",
+     "medium": "press",
+     "date": "2026-10-15"
+    },
+    {
+     "id": "c_d1d12d708943",
+     "title": "'More marketing than engineering': Zoho's Sridhar Vembu on why SaaS is cracking under AI",
+     "url": "https://www.businesstoday.in/technology/story/more-marketing-than-engineering-zohos-sridhar-vembu-on-why-saas-is-cracking-under-ai-514569-2026-02-04",
+     "medium": "press",
+     "date": "2026-02-04"
+    },
+    {
+     "id": "c_6cf155c81972",
+     "title": "‘Machine looms have arrived’: Zoho’s Sridhar Vembu on AI transforming software development",
+     "url": "https://www.businesstoday.in/technology/news/story/machine-looms-have-arrived-zohos-sridhar-vembu-on-ai-transforming-software-development-510054-2026-01-08",
+     "medium": "press",
+     "date": "2026-01-08"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": -1,
+   "quote": "AI is the pin that is popping this inflated balloon.",
+   "why": "AI is ending an inflated SaaS market.",
+   "content": "c_d1d12d708943"
+  },
+  {
+   "question": "Can one person or a tiny team build a large company?",
+   "low": "No",
+   "high": "Yes",
+   "value": 1,
+   "quote": "I would describe it as the conductor of the orchestra being able to deliver a complex musical performance all alone without other people involved",
+   "why": "One person can deliver work that needed a group.",
+   "content": "c_6cf155c81972"
+  }
+ ]
+}

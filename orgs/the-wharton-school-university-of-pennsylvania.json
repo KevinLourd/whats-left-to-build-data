@@ -1,0 +1,40 @@
+{
+ "id": "o_the-wharton-school-university-of-pennsylvania",
+ "slug": "the-wharton-school-university-of-pennsylvania",
+ "name": "The Wharton School, University of Pennsylvania",
+ "kinds": [],
+ "domain": "upenn.edu",
+ "country": null,
+ "people": [
+  {
+   "id": "p_ethan-mollick",
+   "slug": "ethan-mollick",
+   "name": "Ethan Mollick",
+   "role": "Associate Professor of Management"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_fe25f5f4d8d3",
+     "title": "Management as AI superpower",
+     "url": "https://www.oneusefulthing.org/p/management-as-ai-superpower",
+     "medium": "substack",
+     "date": "2026-01-27"
+    },
+    {
+     "id": "c_586a0b9e4d01",
+     "title": "Claude Code and What Comes Next",
+     "url": "https://www.oneusefulthing.org/p/claude-code-and-what-comes-next",
+     "medium": "substack",
+     "date": "2026-01-07"
+    }
+   ]
+  }
+ ]
+}

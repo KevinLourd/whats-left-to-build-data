@@ -1,0 +1,59 @@
+{
+ "id": "p_lotti-siniscalco",
+ "slug": "lotti-siniscalco",
+ "name": "Lotti Siniscalco",
+ "role": "General Partner",
+ "orgs": [
+  {
+   "id": "o_emergence-capital",
+   "slug": "emergence-capital",
+   "name": "Emergence Capital"
+  }
+ ],
+ "country": "United States",
+ "kind": "investor",
+ "stance": null,
+ "why": "She argues against buying old services firms and adding AI, one of the most funded ideas of the period.",
+ "roleSource": "https://www.emcap.com/team",
+ "publishes": [
+  {
+   "medium": "blog",
+   "url": "https://www.emcap.com/thoughts"
+  },
+  {
+   "medium": "substack",
+   "url": "https://emcap.substack.com"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_c3b532c26801",
+     "title": "AI-Native Services: Roll-Up or Build Organically?",
+     "url": "https://www.emcap.com/thoughts/roll-up-or-build-why-the-fastest-path-to-a-venture-scale-ains-business-is-the-one-founders-keep-avoiding",
+     "medium": "blog",
+     "date": "2026-06-01"
+    }
+   ]
+  },
+  {
+   "medium": "newsletter",
+   "mediumName": "Newsletter",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_917847bbe16f",
+     "title": "The AI Roll-Up Trap",
+     "url": "https://emcap.substack.com/p/the-ai-roll-up-trap",
+     "medium": "newsletter",
+     "date": "2026-06-10"
+    }
+   ]
+  }
+ ],
+ "positions": []
+}

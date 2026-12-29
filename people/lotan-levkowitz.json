@@ -1,0 +1,53 @@
+{
+ "id": "p_lotan-levkowitz",
+ "slug": "lotan-levkowitz",
+ "name": "Lotan Levkowitz",
+ "role": "Managing Partner",
+ "orgs": [
+  {
+   "id": "o_grove-ventures",
+   "slug": "grove-ventures",
+   "name": "Grove Ventures"
+  }
+ ],
+ "country": "Israel",
+ "kind": "investor",
+ "stance": "But anyone expecting this shift to mirror the success of SaaS is mistaken.",
+ "why": "He backs services turned into software, and warns that they will not grow the way SaaS did.",
+ "roleSource": "https://www.calcalistech.com/tags/Grove_Ventures/0",
+ "publishes": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_26ea81d26d4f",
+     "title": "The AI conversation we’re not having",
+     "url": "https://www.calcalistech.com/ctechnews/article/s1rj17vmmg",
+     "medium": "press",
+     "date": "2026-07-03"
+    },
+    {
+     "id": "c_37448bf9115a",
+     "title": "Services are the next software: Why the AI revolution will look different than you think",
+     "url": "https://www.calcalistech.com/ctechnews/article/s1g5bt2vgg",
+     "medium": "press",
+     "date": "2025-08-04"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": 0,
+   "quote": "But anyone expecting this shift to mirror the success of SaaS is mistaken.",
+   "why": "Services sold as software are presented as an opening that lacks the easy scaling of SaaS.",
+   "content": "c_37448bf9115a"
+  }
+ ]
+}

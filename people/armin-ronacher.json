@@ -1,0 +1,67 @@
+{
+ "id": "p_armin-ronacher",
+ "slug": "armin-ronacher",
+ "name": "Armin Ronacher",
+ "role": "Founder",
+ "orgs": [
+  {
+   "id": "o_earendil",
+   "slug": "earendil",
+   "name": "Earendil"
+  }
+ ],
+ "country": "Austria",
+ "kind": "founder",
+ "stance": "Bob might end up with a leaner and better company, but he might also end up alone with fewer and fewer customers and no business at all.",
+ "why": "A respected open source author and founder who uses agents daily and writes about their cost to people and firms.",
+ "roleSource": "https://lucumr.pocoo.org/about/",
+ "publishes": [
+  {
+   "medium": "blog",
+   "url": "https://lucumr.pocoo.org/"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_dc87cbfc12bb",
+     "title": "Bob’s Company",
+     "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+     "medium": "blog",
+     "date": "2026-11-28"
+    },
+    {
+     "id": "c_d6babd079b47",
+     "title": "The Final Bottleneck",
+     "url": "https://lucumr.pocoo.org/2026/2/13/the-final-bottleneck/",
+     "medium": "blog",
+     "date": "2026-02-13"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "How much of building a company stays with people?",
+   "low": "Very little",
+   "high": "The essential part",
+   "value": 1,
+   "quote": "Non-sentient machines will never be able to carry responsibility",
+   "why": "Responsibility cannot be handed to a machine.",
+   "content": "c_d6babd079b47"
+  },
+  {
+   "question": "Can one person or a tiny team build a large company?",
+   "low": "No",
+   "high": "Yes",
+   "value": -1,
+   "quote": "Bob might end up with a leaner and better company, but he might also end up alone with fewer and fewer customers and no business at all.",
+   "why": "Cutting a team down is shown as a serious danger.",
+   "content": "c_dc87cbfc12bb"
+  }
+ ]
+}

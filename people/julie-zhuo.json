@@ -1,0 +1,67 @@
+{
+ "id": "p_julie-zhuo",
+ "slug": "julie-zhuo",
+ "name": "Julie Zhuo",
+ "role": "Co-founder",
+ "orgs": [
+  {
+   "id": "o_sundial",
+   "slug": "sundial",
+   "name": "Sundial"
+  }
+ ],
+ "country": null,
+ "kind": "founder",
+ "stance": "After this, I thought to myself, I never want to use third-party software again.",
+ "why": "A former design leader who now runs a data company, she describes both building her own tools and the value of judgment.",
+ "roleSource": "https://lg.substack.com/about",
+ "publishes": [
+  {
+   "medium": "substack",
+   "url": "https://lg.substack.com/"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_031eb2727742",
+     "title": "How to Stop Complaining About Your Software",
+     "url": "https://lg.substack.com/p/i-never-want-to-use-third-party-software",
+     "medium": "substack",
+     "date": "2026-09-09"
+    },
+    {
+     "id": "c_f4d7d2699ec3",
+     "title": "The Data Job isn't Dying Because the Trust Problem is Exploding",
+     "url": "https://lg.substack.com/p/the-data-job-isnt-dying-because-the",
+     "medium": "substack",
+     "date": "2026-02-17"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": -1,
+   "quote": "After this, I thought to myself, I never want to use third-party software again.",
+   "why": "Personal software is preferred to software bought from a vendor.",
+   "content": "c_031eb2727742"
+  },
+  {
+   "question": "How much of building a company stays with people?",
+   "low": "Very little",
+   "high": "The essential part",
+   "value": 1,
+   "quote": "But as answers become cheap, judgment becomes the bottleneck.",
+   "why": "Judgment is the scarce human part.",
+   "content": "c_f4d7d2699ec3"
+  }
+ ]
+}

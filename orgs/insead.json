@@ -1,0 +1,40 @@
+{
+ "id": "o_insead",
+ "slug": "insead",
+ "name": "INSEAD",
+ "kinds": [],
+ "domain": "insead.edu",
+ "country": null,
+ "people": [
+  {
+   "id": "p_hyunjin-kim",
+   "slug": "hyunjin-kim",
+   "name": "Hyunjin Kim",
+   "role": "Assistant Professor of Strategy"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_3274e8b77b64",
+     "title": "Less Headcount, More Valuation: How AI-Native Firms Change the Game",
+     "url": "https://aiinstitute.hbs.edu/less-headcount-more-valuation-how-ai-native-firms-change-the-game/",
+     "medium": "official",
+     "date": "2026-06-23"
+    },
+    {
+     "id": "c_8cf4dd3a5d4b",
+     "title": "Everyone Has AI. Which Firms Are Going to Win?",
+     "url": "https://aiinstitute.hbs.edu/everyone-has-ai-which-firms-are-going-to-win/",
+     "medium": "official",
+     "date": "2026-04-07"
+    }
+   ]
+  }
+ ]
+}

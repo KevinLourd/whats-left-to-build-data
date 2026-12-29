@@ -1,0 +1,40 @@
+{
+ "id": "o_microconf",
+ "slug": "microconf",
+ "name": "MicroConf",
+ "kinds": [],
+ "domain": "microconf.com",
+ "country": null,
+ "people": [
+  {
+   "id": "p_rob-walling",
+   "slug": "rob-walling",
+   "name": "Rob Walling",
+   "role": "Founder of MicroConf and TinySeed"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "podcast",
+   "mediumName": "Podcast",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_d23a4c4cb1f2",
+     "title": "Episode 855 | The Eight SaaS Moats that Still Work in the Age of AI",
+     "url": "https://www.startupsfortherestofus.com/episodes/episode-855-the-eight-saas-moats-that-still-work-in-the-age-of-ai",
+     "medium": "podcast",
+     "date": "2026-10-20"
+    },
+    {
+     "id": "c_1a64a6bc9a22",
+     "title": "Episode 842 | What is the Future of SaaS in an AI World? (Rob Solo)",
+     "url": "https://www.startupsfortherestofus.com/episodes/episode-842-what-is-the-future-of-saas-in-an-ai-world-rob-solo",
+     "medium": "podcast",
+     "date": "2026-07-21"
+    }
+   ]
+  }
+ ]
+}

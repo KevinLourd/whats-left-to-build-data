@@ -1,0 +1,58 @@
+{
+ "id": "p_sean-blanchfield",
+ "slug": "sean-blanchfield",
+ "name": "Sean Blanchfield",
+ "role": "Co-founder and CEO",
+ "orgs": [
+  {
+   "id": "o_jentic",
+   "slug": "jentic",
+   "name": "Jentic"
+  }
+ ],
+ "country": "Ireland",
+ "kind": "founder",
+ "stance": "Software products are collapsing into AI agents, and professional services are collapsing into AI agents too.",
+ "why": "He makes the full case that software and services are both turning into agents.",
+ "roleSource": "https://seanblanchfield.com/about",
+ "publishes": [
+  {
+   "medium": "blog",
+   "url": "https://seanblanchfield.com/"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_7cb7464ea7ea",
+     "title": "The Company of Tomorrow (You Can't Fake AI-Native)",
+     "url": "https://seanblanchfield.com/2026/07/you-cant-fake-ai-native",
+     "medium": "blog",
+     "date": "2026-07-22"
+    },
+    {
+     "id": "c_42d91969e956",
+     "title": "End of the SaaSpalooza",
+     "url": "https://seanblanchfield.com/2026/04/end-of-the-saaspalooza",
+     "medium": "blog",
+     "date": "2026-04-28"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": -2,
+   "quote": "Software products are collapsing into AI agents, and professional services are collapsing into AI agents too.",
+   "why": "Software products are said to become agents.",
+   "content": "c_7cb7464ea7ea"
+  }
+ ]
+}

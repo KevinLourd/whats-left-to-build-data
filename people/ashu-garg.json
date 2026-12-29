@@ -1,0 +1,83 @@
+{
+ "id": "p_ashu-garg",
+ "slug": "ashu-garg",
+ "name": "Ashu Garg",
+ "role": "General Partner",
+ "orgs": [
+  {
+   "id": "o_foundation-capital",
+   "slug": "foundation-capital",
+   "name": "Foundation Capital"
+  }
+ ],
+ "country": "United States",
+ "kind": "investor",
+ "stance": "Intelligence matters enormously, but so do context, judgment, trust, incentives, taste, relationships",
+ "why": "His firm put a market size on services sold as software and has revised the thesis every year since.",
+ "roleSource": "https://foundationcapital.com/team/ashu-garg/",
+ "publishes": [
+  {
+   "medium": "blog",
+   "url": "https://foundationcapital.com/ideas/"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_7c028d9a21ef",
+     "title": "There will be no god model",
+     "url": "https://foundationcapital.com/ideas/there-will-be-no-god-model",
+     "medium": "blog",
+     "date": "2026-08-28"
+    },
+    {
+     "id": "c_6feea1cf4d68",
+     "title": "Taking stock of the SaaSpocalypse",
+     "url": "https://foundationcapital.com/taking-stock-of-the-saaspocalypse/",
+     "medium": "blog",
+     "date": "2026-02-28"
+    },
+    {
+     "id": "c_990a8bc87d1c",
+     "title": "The $4.6T Services-as-Software opportunity: Lessons from the first year",
+     "url": "https://foundationcapital.com/the-4-6t-service-as-software-opportunity-lessons-from-year-one/",
+     "medium": "blog",
+     "date": "2025-07-03"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": -1,
+   "quote": "In the new AI world, buyers don’t purchase software; they purchase the outcomes it delivers.",
+   "why": "The unit sold moves from software access to results.",
+   "content": "c_990a8bc87d1c"
+  },
+  {
+   "question": "How much of building a company stays with people?",
+   "low": "Very little",
+   "high": "The essential part",
+   "value": 1,
+   "quote": "Intelligence matters enormously, but so do context, judgment, trust, incentives, taste, relationships",
+   "why": "Several human factors are said to matter as much as model intelligence.",
+   "content": "c_7c028d9a21ef"
+  },
+  {
+   "question": "Can one person or a tiny team build a large company?",
+   "low": "No",
+   "high": "Yes",
+   "value": 1,
+   "quote": "Two people and a compute budget can now build what used to require 100s of engineers over years.",
+   "why": "A two-person team is said to match the output of a much larger one, though company size is not discussed.",
+   "content": "c_6feea1cf4d68"
+  }
+ ]
+}

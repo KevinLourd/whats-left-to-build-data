@@ -1,0 +1,94 @@
+{
+ "id": "p_pieter-levels",
+ "slug": "pieter-levels",
+ "name": "Pieter Levels",
+ "role": "Solo founder of Nomads and Photo AI",
+ "orgs": [
+  {
+   "id": "o_nomads",
+   "slug": "nomads",
+   "name": "Nomads"
+  }
+ ],
+ "country": null,
+ "kind": "founder",
+ "stance": "There is a SaaSpocalypse due to AGI and denying it is wishful thinking",
+ "why": "The best known solo founder, he replaces the software he pays for and predicts the same for everyone.",
+ "roleSource": "https://levels.io/",
+ "publishes": [
+  {
+   "medium": "blog",
+   "url": "https://levels.io/"
+  },
+  {
+   "medium": "x",
+   "url": "https://x.com/levelsio"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 4,
+   "contents": [
+    {
+     "id": "c_6b5f839bddcf",
+     "title": "There is a SaaSpocalypse due to AGI and denying it is wishful thinking",
+     "url": "https://levels.io/saaspocalypse-due-to-agi",
+     "medium": "blog",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "c_4b33bd5043ed",
+     "title": "There is no real way for most SaaS companies to survive AI",
+     "url": "https://levels.io/saas-companies-cannot-survive-ai",
+     "medium": "blog",
+     "date": "2026-11-17"
+    },
+    {
+     "id": "c_bb3038419740",
+     "title": "I replaced all these SaaS with my own vibe coded services, so about $25,000/mo savings",
+     "url": "https://levels.io/replaced-saas-with-vibe-coded-services",
+     "medium": "blog",
+     "date": "2026-09-09"
+    },
+    {
+     "id": "c_29e0da69c46d",
+     "title": "My minimal solo founder setup with 100% automation and 99% profit margins",
+     "url": "https://levels.io/minimal-solo-founder-100-automation",
+     "medium": "blog",
+     "date": "2024-11-22"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": -2,
+   "quote": "There is a SaaSpocalypse due to AGI and denying it is wishful thinking",
+   "why": "The decline of SaaS is stated as a fact.",
+   "content": "c_6b5f839bddcf"
+  },
+  {
+   "question": "How much of building a company stays with people?",
+   "low": "Very little",
+   "high": "The essential part",
+   "value": -2,
+   "quote": "Aim for 100% automation",
+   "why": "Everything beyond the founder is meant to be automated.",
+   "content": "c_29e0da69c46d"
+  },
+  {
+   "question": "Can one person or a tiny team build a large company?",
+   "low": "No",
+   "high": "Yes",
+   "value": 1,
+   "quote": "My minimal solo founder setup with 100% automation and 99% profit margins",
+   "why": "A profitable company with one person is presented as normal.",
+   "content": "c_29e0da69c46d"
+  }
+ ]
+}

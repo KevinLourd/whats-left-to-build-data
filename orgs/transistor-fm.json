@@ -1,0 +1,54 @@
+{
+ "id": "o_transistor-fm",
+ "slug": "transistor-fm",
+ "name": "Transistor.fm",
+ "kinds": [],
+ "domain": "transistor.fm",
+ "country": null,
+ "people": [
+  {
+   "id": "p_justin-jackson",
+   "slug": "justin-jackson",
+   "name": "Justin Jackson",
+   "role": "Co-founder"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 4,
+   "contents": [
+    {
+     "id": "c_7373b0ec8fdd",
+     "title": "The value of software in a Fable world",
+     "url": "https://justinjackson.ca/software-fable",
+     "medium": "blog",
+     "date": "2026-07-11"
+    },
+    {
+     "id": "c_234a225888f4",
+     "title": "Will Claude Code ruin our team?",
+     "url": "https://justinjackson.ca/claude-code-ruin",
+     "medium": "blog",
+     "date": "2026-03-04"
+    },
+    {
+     "id": "c_299dec478946",
+     "title": "No, AI Won't Turn Everyone Into App Developers",
+     "url": "https://justinjackson.ca/ai-app-devs",
+     "medium": "blog",
+     "date": "2025-06-09"
+    },
+    {
+     "id": "c_33dddba0ad21",
+     "title": "AI isn't going to build your startup",
+     "url": "https://justinjackson.ca/ai-build-saas",
+     "medium": "blog",
+     "date": "2025-02-14"
+    }
+   ]
+  }
+ ]
+}

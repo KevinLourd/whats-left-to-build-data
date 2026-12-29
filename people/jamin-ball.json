@@ -1,0 +1,65 @@
+{
+ "id": "p_jamin-ball",
+ "slug": "jamin-ball",
+ "name": "Jamin Ball",
+ "role": "Partner",
+ "orgs": [
+  {
+   "id": "o_altimeter-capital",
+   "slug": "altimeter-capital",
+   "name": "Altimeter Capital"
+  }
+ ],
+ "country": "United States",
+ "kind": "investor",
+ "stance": "most (vast majority, I think) of the incremental AI value created in software will go to agents.",
+ "why": "He tracks public software companies every week and ties the SaaS debate to valuations.",
+ "roleSource": "https://www.teahose.com/people/841",
+ "publishes": [
+  {
+   "medium": "substack",
+   "url": "https://cloudedjudgement.substack.com"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_26a62886a73f",
+     "title": "Clouded Judgement 2.13.26 - Build vs Buy",
+     "url": "https://cloudedjudgement.substack.com/p/clouded-judgement-21326-build-vs",
+     "medium": "substack",
+     "date": "2026-02-13"
+    },
+    {
+     "id": "c_9a19b608385d",
+     "title": "Clouded Judgement 2.6.26 - Software Is Dead...Again...For Real this Time...Maybe?",
+     "url": "https://cloudedjudgement.substack.com/p/clouded-judgement-2626-software-is",
+     "medium": "substack",
+     "date": "2026-02-06"
+    },
+    {
+     "id": "c_0f36993731e2",
+     "title": "Clouded Judgement 12.12.25 - Long Live Systems of Record",
+     "url": "https://cloudedjudgement.substack.com/p/clouded-judgement-121225-long-live",
+     "medium": "substack",
+     "date": "2025-12-12"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": -1,
+   "quote": "most (vast majority, I think) of the incremental AI value created in software will go to agents.",
+   "why": "New value goes to agents while existing software keeps a smaller role.",
+   "content": "c_9a19b608385d"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "p_marie-martens",
+ "slug": "marie-martens",
+ "name": "Marie Martens",
+ "role": "Co-founder",
+ "orgs": [
+  {
+   "id": "o_tally",
+   "slug": "tally",
+   "name": "Tally"
+  }
+ ],
+ "country": "Belgium",
+ "kind": "founder",
+ "stance": "To be clear: none of this replaces anyone. AI gives us a head start. We still check, iterate, and decide.",
+ "why": "She publishes the real numbers of a bootstrapped software company that stays small on purpose.",
+ "roleSource": "https://blog.tally.so/6-years-in-6-million-far/",
+ "publishes": [
+  {
+   "medium": "blog",
+   "url": "https://blog.tally.so/"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_5464726ef3f0",
+     "title": "6 years in, $6 million far",
+     "url": "https://blog.tally.so/6-years-in-6-million-far/",
+     "medium": "blog",
+     "date": "2026-09-22"
+    },
+    {
+     "id": "c_d590826e6029",
+     "title": "The road from $4M to $5M ARR",
+     "url": "https://blog.tally.so/the-road-from-4m-to-5m-arr/",
+     "medium": "blog",
+     "date": "2026-04-15"
+    },
+    {
+     "id": "c_52e061db08d6",
+     "title": "From 2 to $3M ARR: How We Bootstrapped Tally With a Tiny Team",
+     "url": "https://blog.tally.so/from-2-to-3m-arr-how-we-bootstrapped-tally-with-a-tiny-team/",
+     "medium": "blog",
+     "date": "2025-06-10"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": 0,
+   "quote": "Everyone is asking if AI will kill SaaS, Tally included. My honest take: I don’t know.",
+   "why": "The answer given is that nobody knows yet.",
+   "content": "c_5464726ef3f0"
+  },
+  {
+   "question": "How much of building a company stays with people?",
+   "low": "Very little",
+   "high": "The essential part",
+   "value": 1,
+   "quote": "To be clear: none of this replaces anyone. AI gives us a head start. We still check, iterate, and decide.",
+   "why": "People keep the checking and the decisions.",
+   "content": "c_5464726ef3f0"
+  },
+  {
+   "question": "Can one person or a tiny team build a large company?",
+   "low": "No",
+   "high": "Yes",
+   "value": 1,
+   "quote": "Headcount is no longer a proxy for capability.",
+   "why": "A small team can do as much as a large one.",
+   "content": "c_d590826e6029"
+  }
+ ]
+}

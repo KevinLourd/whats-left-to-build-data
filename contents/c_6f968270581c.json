@@ -1,0 +1,26 @@
+{
+ "id": "c_6f968270581c",
+ "title": "nobody should type code by hand anymore. here's what's left.",
+ "url": "https://ghuntley.com/agency/",
+ "medium": "blog",
+ "date": "2026-10-13",
+ "host": "ghuntley.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [
+  {
+   "id": "p_geoffrey-huntley",
+   "slug": "geoffrey-huntley",
+   "name": "Geoffrey Huntley"
+  }
+ ],
+ "orgs": [],
+ "summary": "Existing software can be rebuilt from its specification, so vision, verification and initiative are what remain for people.",
+ "quote": "If you're selling software without infrastructure or some other lock-in, you're hosed.",
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

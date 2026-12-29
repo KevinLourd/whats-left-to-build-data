@@ -1,0 +1,40 @@
+{
+ "id": "o_benchmark",
+ "slug": "benchmark",
+ "name": "Benchmark",
+ "kinds": [],
+ "domain": "benchmark.com",
+ "country": null,
+ "people": [
+  {
+   "id": "p_sarah-tavel",
+   "slug": "sarah-tavel",
+   "name": "Sarah Tavel",
+   "role": "Venture Partner"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_71abebfdde58",
+     "title": "Thinking through the future for LLM companies... and what this means for B2B AI startups",
+     "url": "https://www.sarahtavel.com/p/thinking-through-the-future-for-llm",
+     "medium": "substack",
+     "date": "2024-09-26"
+    },
+    {
+     "id": "c_cea034ff97fc",
+     "title": "AI startups: Sell work, not software",
+     "url": "https://www.sarahtavel.com/p/ai-startups-sell-work-not-software",
+     "medium": "substack",
+     "date": "2023-08-21"
+    }
+   ]
+  }
+ ]
+}

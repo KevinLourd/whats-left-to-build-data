@@ -1,0 +1,81 @@
+{
+ "id": "p_shamillah-bankiya",
+ "slug": "shamillah-bankiya",
+ "name": "Shamillah Bankiya",
+ "role": "Partner",
+ "orgs": [
+  {
+   "id": "o_dawn-capital",
+   "slug": "dawn-capital",
+   "name": "Dawn Capital"
+  }
+ ],
+ "country": "United Kingdom",
+ "kind": "investor",
+ "stance": "In these greenfield categories, AI is not competing with entrenched SaaS, rather it is filling gaps that SaaS never closed.",
+ "why": "She gives a European software investor’s answer to the claim that AI is destroying SaaS.",
+ "roleSource": "https://www.dawncapital.com/team/shamillah-bankiya",
+ "publishes": [
+  {
+   "medium": "blog",
+   "url": "https://www.dawncapital.com/content-hub"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_c44fb352395e",
+     "title": "Beyond vibe coding: crossing the chasm to enterprise-grade AI apps",
+     "url": "https://www.dawncapital.com/content-hub/beyond-vibe-coding-crossing-the-chasm-to-enterprise-grade-ai-apps",
+     "medium": "blog",
+     "date": "2026-03-05"
+    },
+    {
+     "id": "c_c45d1b2b3e4c",
+     "title": "Vibe-coding and the future of software agencies",
+     "url": "https://www.dawncapital.com/content-hub/vibe-coding-and-the-future-of-software-agencies",
+     "medium": "blog",
+     "date": "2025-04-22"
+    }
+   ]
+  },
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_648eec81917f",
+     "title": "Is AI destroying SaaS?",
+     "url": "https://www.cityam.com/is-ai-destroying-saas/",
+     "medium": "press",
+     "date": "2026-03-10"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": 1,
+   "quote": "In these greenfield categories, AI is not competing with entrenched SaaS, rather it is filling gaps that SaaS never closed.",
+   "why": "AI growth is placed mostly outside the areas SaaS already holds.",
+   "content": "c_648eec81917f"
+  },
+  {
+   "question": "How much of building a company stays with people?",
+   "low": "Very little",
+   "high": "The essential part",
+   "value": 1,
+   "quote": "But it cannot yet capture the full messiness that sits around it.",
+   "why": "Understanding a client’s messy situation is said to stay with people for now.",
+   "content": "c_c45d1b2b3e4c"
+  }
+ ]
+}

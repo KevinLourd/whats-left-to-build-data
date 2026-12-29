@@ -1,0 +1,53 @@
+{
+ "id": "p_mariassunta-giannetti",
+ "slug": "mariassunta-giannetti",
+ "name": "Mariassunta Giannetti",
+ "role": "Researcher",
+ "orgs": [
+  {
+   "id": "o_stockholm-school-of-economics",
+   "slug": "stockholm-school-of-economics",
+   "name": "Stockholm School of Economics"
+  }
+ ],
+ "country": "Sweden",
+ "kind": "researcher",
+ "stance": "individual entrants are smaller in scale, aggregate entry generates net employment",
+ "why": "Her paper shows who starts companies once AI covers the skills a founder lacks.",
+ "roleSource": "https://conference.nber.org/conf_papers/f238865.pdf",
+ "publishes": [],
+ "contents": [
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_d77240bc7e8e",
+     "title": "Prompted to Start: How Generative AI is Transforming Entrepreneurship (November 2026 version)",
+     "url": "https://www.aeaweb.org/conference/2027/program/paper/ka2BYz3G",
+     "medium": "paper",
+     "date": "2026-11-26"
+    },
+    {
+     "id": "c_b029aa3e151a",
+     "title": "Prompted to Start: How Generative AI is Transforming Entrepreneurship",
+     "url": "https://conference.nber.org/conf_papers/f238865.pdf",
+     "medium": "paper",
+     "date": "2026-07-08"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Can one person or a tiny team build a large company?",
+   "low": "No",
+   "high": "Yes",
+   "value": 0,
+   "quote": "individual entrants are smaller in scale, aggregate entry generates net employment",
+   "why": "New firms start smaller, while the gain comes from their number.",
+   "content": "c_b029aa3e151a"
+  }
+ ]
+}

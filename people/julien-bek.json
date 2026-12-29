@@ -1,0 +1,69 @@
+{
+ "id": "p_julien-bek",
+ "slug": "julien-bek",
+ "name": "Julien Bek",
+ "role": "Partner",
+ "orgs": [
+  {
+   "id": "o_sequoia-capital",
+   "slug": "sequoia-capital",
+   "name": "Sequoia Capital"
+  }
+ ],
+ "country": "United Kingdom",
+ "kind": "investor",
+ "stance": "Today’s judgement will become tomorrow’s intelligence.",
+ "why": "He wrote the most cited investor case for selling finished work instead of software tools.",
+ "roleSource": "https://www.sequoiacap.com/people/julien-bek/",
+ "publishes": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_859e3d9dd216",
+     "title": "Services: The New Software",
+     "url": "https://sequoiacap.com/article/services-the-new-software/",
+     "medium": "company",
+     "date": "2026-03-05"
+    }
+   ]
+  },
+  {
+   "medium": "podcast",
+   "mediumName": "Podcast",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_46b7bc95f9c9",
+     "title": "Sequoia’s Julien Bek: the next trillion-dollar company will be a software business masquerading as a services firm",
+     "url": "https://tbpn-digest.vercel.app/story/2026-03-09/sequoias-julien-bek-the-next-trillion-dollar-company-will-be-a-software-business-masquerading-as-a-services-firm",
+     "medium": "podcast",
+     "date": "2026-03-09"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": -1,
+   "quote": "If you sell the tool, you’re in a race against the model.",
+   "why": "Selling a software tool is described as the weaker place to be.",
+   "content": "c_859e3d9dd216"
+  },
+  {
+   "question": "How much of building a company stays with people?",
+   "low": "Very little",
+   "high": "The essential part",
+   "value": -1,
+   "quote": "Today’s judgement will become tomorrow’s intelligence.",
+   "why": "Tasks that need human judgment today are expected to move to the model over time.",
+   "content": "c_859e3d9dd216"
+  }
+ ]
+}

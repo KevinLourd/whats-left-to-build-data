@@ -1,0 +1,47 @@
+{
+ "id": "o_mit-sloan-school-of-management",
+ "slug": "mit-sloan-school-of-management",
+ "name": "MIT Sloan School of Management",
+ "kinds": [],
+ "domain": "mit.edu",
+ "country": null,
+ "people": [
+  {
+   "id": "p_jackson-g-lu",
+   "slug": "jackson-g-lu",
+   "name": "Jackson G. Lu",
+   "role": "General Motors Professor of Management"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_869c12ad7df2",
+     "title": "Generative AI can empower entrepreneurs, but also entrap them",
+     "url": "https://mitsloan.mit.edu/press/generative-ai-can-empower-entrepreneurs-also-entrap-them",
+     "medium": "official",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_e427fa6f9cc9",
+     "title": "Generative AI Use in Entrepreneurship: An Integrative Review and an Empowerment-Entrapment Framework",
+     "url": "https://arxiv.org/abs/2604.02567",
+     "medium": "paper",
+     "date": "2026-04-02"
+    }
+   ]
+  }
+ ]
+}

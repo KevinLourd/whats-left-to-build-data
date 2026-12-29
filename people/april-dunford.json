@@ -1,0 +1,52 @@
+{
+ "id": "p_april-dunford",
+ "slug": "april-dunford",
+ "name": "April Dunford",
+ "role": "Positioning consultant and author",
+ "orgs": [],
+ "country": "Canada",
+ "kind": "operator",
+ "stance": "a future in which at least some work is done by agents rather than humans",
+ "why": "She works with software companies on how they sell, and reports what their buyers now ask about AI.",
+ "roleSource": "https://www.aprildunford.com/about",
+ "publishes": [
+  {
+   "medium": "substack",
+   "url": "https://aprildunford.substack.com/"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_9ed0379962f0",
+     "title": "In the Age of AI, You Need a Point of View",
+     "url": "https://aprildunford.substack.com/p/in-the-age-of-ai-you-need-a-point",
+     "medium": "substack",
+     "date": "2026-06-11"
+    },
+    {
+     "id": "c_5d42cce32f98",
+     "title": "Positioning in the Age of AI",
+     "url": "https://aprildunford.substack.com/p/positioning-in-the-age-of-ai",
+     "medium": "substack",
+     "date": "2026-05-21"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": 0,
+   "quote": "a future in which at least some work is done by agents rather than humans",
+   "why": "SaaS vendors stay in the race but have to answer the agent question.",
+   "content": "c_5d42cce32f98"
+  }
+ ]
+}

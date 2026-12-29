@@ -1,0 +1,26 @@
+{
+ "id": "c_543ceab1b50b",
+ "title": "Every Customer Gets the Same Software. That's Ending.",
+ "url": "https://julien.danjou.info/blog/every-customer-gets-the-same-software/",
+ "medium": "blog",
+ "date": "2026-09-08",
+ "host": "julien.danjou.info",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [
+  {
+   "id": "p_julien-danjou",
+   "slug": "julien-danjou",
+   "name": "Julien Danjou"
+  }
+ ],
+ "orgs": [],
+ "summary": "Selling one identical product to everyone was a cost limit, and cheap code now allows a version for each customer.",
+ "quote": "That was never a principle. It was a budget, and the budget just changed.",
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

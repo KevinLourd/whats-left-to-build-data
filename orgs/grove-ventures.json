@@ -1,0 +1,40 @@
+{
+ "id": "o_grove-ventures",
+ "slug": "grove-ventures",
+ "name": "Grove Ventures",
+ "kinds": [],
+ "domain": "grovevc.com",
+ "country": null,
+ "people": [
+  {
+   "id": "p_lotan-levkowitz",
+   "slug": "lotan-levkowitz",
+   "name": "Lotan Levkowitz",
+   "role": "Managing Partner"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_26ea81d26d4f",
+     "title": "The AI conversation we’re not having",
+     "url": "https://www.calcalistech.com/ctechnews/article/s1rj17vmmg",
+     "medium": "press",
+     "date": "2026-07-03"
+    },
+    {
+     "id": "c_37448bf9115a",
+     "title": "Services are the next software: Why the AI revolution will look different than you think",
+     "url": "https://www.calcalistech.com/ctechnews/article/s1g5bt2vgg",
+     "medium": "press",
+     "date": "2025-08-04"
+    }
+   ]
+  }
+ ]
+}

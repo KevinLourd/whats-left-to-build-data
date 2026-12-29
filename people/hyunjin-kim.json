@@ -1,0 +1,53 @@
+{
+ "id": "p_hyunjin-kim",
+ "slug": "hyunjin-kim",
+ "name": "Hyunjin Kim",
+ "role": "Assistant Professor of Strategy",
+ "orgs": [
+  {
+   "id": "o_insead",
+   "slug": "insead",
+   "name": "INSEAD"
+  }
+ ],
+ "country": "France",
+ "kind": "researcher",
+ "stance": "AI-native firms are about 25% smaller in the YC sample and 12% smaller in the broader PitchBook sample.",
+ "why": "She ran a field experiment showing that knowing where to use AI matters more than having it.",
+ "roleSource": "https://aiinstitute.hbs.edu/everyone-has-ai-which-firms-are-going-to-win/",
+ "publishes": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_3274e8b77b64",
+     "title": "Less Headcount, More Valuation: How AI-Native Firms Change the Game",
+     "url": "https://aiinstitute.hbs.edu/less-headcount-more-valuation-how-ai-native-firms-change-the-game/",
+     "medium": "official",
+     "date": "2026-06-23"
+    },
+    {
+     "id": "c_8cf4dd3a5d4b",
+     "title": "Everyone Has AI. Which Firms Are Going to Win?",
+     "url": "https://aiinstitute.hbs.edu/everyone-has-ai-which-firms-are-going-to-win/",
+     "medium": "official",
+     "date": "2026-04-07"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Can one person or a tiny team build a large company?",
+   "low": "No",
+   "high": "Yes",
+   "value": 1,
+   "quote": "AI-native firms are about 25% smaller in the YC sample and 12% smaller in the broader PitchBook sample.",
+   "why": "AI-native firms run with fewer people, by a measured and moderate margin.",
+   "content": "c_3274e8b77b64"
+  }
+ ]
+}

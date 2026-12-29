@@ -1,0 +1,47 @@
+{
+ "id": "o_sequoia-capital",
+ "slug": "sequoia-capital",
+ "name": "Sequoia Capital",
+ "kinds": [],
+ "domain": "sequoiacap.com",
+ "country": null,
+ "people": [
+  {
+   "id": "p_julien-bek",
+   "slug": "julien-bek",
+   "name": "Julien Bek",
+   "role": "Partner"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_859e3d9dd216",
+     "title": "Services: The New Software",
+     "url": "https://sequoiacap.com/article/services-the-new-software/",
+     "medium": "company",
+     "date": "2026-03-05"
+    }
+   ]
+  },
+  {
+   "medium": "podcast",
+   "mediumName": "Podcast",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_46b7bc95f9c9",
+     "title": "Sequoia’s Julien Bek: the next trillion-dollar company will be a software business masquerading as a services firm",
+     "url": "https://tbpn-digest.vercel.app/story/2026-03-09/sequoias-julien-bek-the-next-trillion-dollar-company-will-be-a-software-business-masquerading-as-a-services-firm",
+     "medium": "podcast",
+     "date": "2026-03-09"
+    }
+   ]
+  }
+ ]
+}

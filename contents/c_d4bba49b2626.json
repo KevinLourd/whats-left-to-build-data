@@ -1,0 +1,26 @@
+{
+ "id": "c_d4bba49b2626",
+ "title": "AI agents as 'first-class citizens' in software development",
+ "url": "https://nextbigteng.substack.com/p/ai-agents-as-first-class-citizens-in-software-development",
+ "medium": "substack",
+ "date": "2025-04-04",
+ "host": "nextbigteng.substack.com",
+ "mediumName": "Substack",
+ "authors": [],
+ "people": [
+  {
+   "id": "p_janelle-teng-wade",
+   "slug": "janelle-teng-wade",
+   "name": "Janelle Teng Wade"
+  }
+ ],
+ "orgs": [],
+ "summary": "Says developer tools now have to serve AI agents as users, alongside people.",
+ "quote": "AI coders are no longer subordinate co-pilots to human developers; they are now directly taking the wheel in software development.",
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

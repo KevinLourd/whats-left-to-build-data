@@ -1,0 +1,47 @@
+{
+ "id": "o_the-bootstrapped-founder",
+ "slug": "the-bootstrapped-founder",
+ "name": "The Bootstrapped Founder",
+ "kinds": [],
+ "domain": "thebootstrappedfounder.com",
+ "country": null,
+ "people": [
+  {
+   "id": "p_arvid-kahl",
+   "slug": "arvid-kahl",
+   "name": "Arvid Kahl",
+   "role": "Founder and writer, The Bootstrapped Founder"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_1844c623c0dc",
+     "title": "Data Is the Only Moat",
+     "url": "https://thebootstrappedfounder.com/data-is-the-only-moat/",
+     "medium": "blog",
+     "date": "2026-03-13"
+    },
+    {
+     "id": "c_21af1d47e886",
+     "title": "Vibe Coding Won’t Kill SaaS",
+     "url": "https://thebootstrappedfounder.com/vibe-coding-wont-kill-saas/",
+     "medium": "blog",
+     "date": "2025-12-12"
+    },
+    {
+     "id": "c_02a0836f8074",
+     "title": "AI is a Threat to SaaS Multiples",
+     "url": "https://thebootstrappedfounder.com/ai-is-a-threat-to-saas-multiples/",
+     "medium": "blog",
+     "date": "2025-06-06"
+    }
+   ]
+  }
+ ]
+}

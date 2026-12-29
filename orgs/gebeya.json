@@ -1,0 +1,40 @@
+{
+ "id": "o_gebeya",
+ "slug": "gebeya",
+ "name": "Gebeya",
+ "kinds": [],
+ "domain": "gebeya.com",
+ "country": null,
+ "people": [
+  {
+   "id": "p_amadou-daffe",
+   "slug": "amadou-daffe",
+   "name": "Amadou Daffe",
+   "role": "Co-founder and CEO"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_66ac31d272e2",
+     "title": "Why the “SaaSapocalypse” Shows Africa Must Own the AI Application Layer",
+     "url": "https://launchbaseafrica.com/2026/02/18/why-the-saasapocalypse-shows-africa-must-own-the-ai-application-layer/",
+     "medium": "press",
+     "date": "2026-02-18"
+    },
+    {
+     "id": "c_8d90a9f9e598",
+     "title": "From Global Tools to Local Intelligence: Why Africa Must Own Its AI Application Layer",
+     "url": "https://aijourn.com/?p=485999",
+     "medium": "press",
+     "date": "2026-02-10"
+    }
+   ]
+  }
+ ]
+}

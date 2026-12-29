@@ -1,0 +1,67 @@
+{
+ "id": "p_ed-zitron",
+ "slug": "ed-zitron",
+ "name": "Ed Zitron",
+ "role": "Writer of Where's Your Ed At and CEO of EZPR",
+ "orgs": [
+  {
+   "id": "o_ezpr",
+   "slug": "ezpr",
+   "name": "EZPR"
+  }
+ ],
+ "country": "United States",
+ "kind": "critic",
+ "stance": "it does not replace jobs because it is incapable of human work",
+ "why": "The best known sceptic of the AI business, he blames falling software shares on old overvaluation and not on AI.",
+ "roleSource": "https://www.wheresyoured.at/about/",
+ "publishes": [
+  {
+   "medium": "newsletter",
+   "url": "https://www.wheresyoured.at/"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "newsletter",
+   "mediumName": "Newsletter",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_a53418edcd90",
+     "title": "AI Doesn't Have ROI",
+     "url": "https://www.wheresyoured.at/ai-doesnt-have-roi/",
+     "medium": "newsletter",
+     "date": "2026-06-02"
+    },
+    {
+     "id": "c_bea750ca5d3f",
+     "title": "Premium: The Hater's Guide To The SaaSpocalypse",
+     "url": "https://www.wheresyoured.at/hatersguide-saas/",
+     "medium": "newsletter",
+     "date": "2026-03-13"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": 1,
+   "quote": "And yet, the myth that LLMs are an existential threat to existing software companies has taken root in the market",
+   "why": "The threat of AI to software companies is called a myth.",
+   "content": "c_bea750ca5d3f"
+  },
+  {
+   "question": "How much of building a company stays with people?",
+   "low": "Very little",
+   "high": "The essential part",
+   "value": 2,
+   "quote": "it does not replace jobs because it is incapable of human work",
+   "why": "AI is said to be unable to do human work.",
+   "content": "c_a53418edcd90"
+  }
+ ]
+}

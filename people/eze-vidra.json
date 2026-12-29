@@ -1,0 +1,67 @@
+{
+ "id": "p_eze-vidra",
+ "slug": "eze-vidra",
+ "name": "Eze Vidra",
+ "role": "Managing Partner",
+ "orgs": [
+  {
+   "id": "o_remagine-ventures",
+   "slug": "remagine-ventures",
+   "name": "Remagine Ventures"
+  }
+ ],
+ "country": "Israel",
+ "kind": "investor",
+ "stance": "Human experts are still required, especially in regulated or high-stakes categories.",
+ "why": "He tests coding agents himself, which makes him doubt the end of SaaS while backing AI-run services.",
+ "roleSource": "https://www.vccafe.com/about/",
+ "publishes": [
+  {
+   "medium": "blog",
+   "url": "https://www.vccafe.com"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_d5a017478be3",
+     "title": "AI-Native Services: The New Startup Playbook",
+     "url": "https://www.vccafe.com/ai-native-services-the-new-startup-playbook/",
+     "medium": "blog",
+     "date": "2026-05-06"
+    },
+    {
+     "id": "c_ad9687240d18",
+     "title": "Why the “SaaSpocalypse” Is More Hype Than Obituary",
+     "url": "https://www.vccafe.com/why-the-saaspocalypse-is-more-hype-than-obituary/",
+     "medium": "blog",
+     "date": "2026-04-28"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": 1,
+   "quote": "That firsthand experience is what made me sceptical of the loudest narrative in enterprise software right now: that AI agents have made SaaS obsolete.",
+   "why": "The claim that SaaS is obsolete is rejected.",
+   "content": "c_ad9687240d18"
+  },
+  {
+   "question": "How much of building a company stays with people?",
+   "low": "Very little",
+   "high": "The essential part",
+   "value": 1,
+   "quote": "Human experts are still required, especially in regulated or high-stakes categories.",
+   "why": "Experts keep supervision and accountability while agents do most of the workflow.",
+   "content": "c_d5a017478be3"
+  }
+ ]
+}

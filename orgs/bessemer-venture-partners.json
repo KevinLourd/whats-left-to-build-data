@@ -1,0 +1,67 @@
+{
+ "id": "o_bessemer-venture-partners",
+ "slug": "bessemer-venture-partners",
+ "name": "Bessemer Venture Partners",
+ "kinds": [],
+ "domain": "bvp.com",
+ "country": null,
+ "people": [
+  {
+   "id": "p_janelle-teng-wade",
+   "slug": "janelle-teng-wade",
+   "name": "Janelle Teng Wade",
+   "role": "Partner"
+  },
+  {
+   "id": "p_nithin-kaimal",
+   "slug": "nithin-kaimal",
+   "name": "Nithin Kaimal",
+   "role": "Partner and Chief Operating Officer, BVP India"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "report",
+   "mediumName": "Report",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_d590ee1f259e",
+     "title": "The rise of vertical AI-native services in India",
+     "url": "https://bvp.com/atlas/the-rise-of-vertical-ai-native-services-in-india",
+     "medium": "report",
+     "date": "2026-08-06"
+    },
+    {
+     "id": "c_d0f2fcb57af0",
+     "title": "Roadmap: Reinventing IT services in the age of AI",
+     "url": "https://www.bvp.com/atlas/roadmap-reinventing-indias-it-sector-with-ai-services",
+     "medium": "report",
+     "date": "2025-10-28"
+    }
+   ]
+  },
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_765093b3466b",
+     "title": "The SaaSacre of 2026",
+     "url": "https://nextbigteng.substack.com/p/the-saasacre-of-2026",
+     "medium": "substack",
+     "date": "2026-02-07"
+    },
+    {
+     "id": "c_d4bba49b2626",
+     "title": "AI agents as 'first-class citizens' in software development",
+     "url": "https://nextbigteng.substack.com/p/ai-agents-as-first-class-citizens-in-software-development",
+     "medium": "substack",
+     "date": "2025-04-04"
+    }
+   ]
+  }
+ ]
+}

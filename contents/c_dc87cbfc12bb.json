@@ -1,0 +1,26 @@
+{
+ "id": "c_dc87cbfc12bb",
+ "title": "Bob’s Company",
+ "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+ "medium": "blog",
+ "date": "2026-11-28",
+ "host": "lucumr.pocoo.org",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [
+  {
+   "id": "p_armin-ronacher",
+   "slug": "armin-ronacher",
+   "name": "Armin Ronacher"
+  }
+ ],
+ "orgs": [],
+ "summary": "The story of an owner who cuts sixteen engineers to three and may be replaced by the same tools.",
+ "quote": "Bob might end up with a leaner and better company, but he might also end up alone with fewer and fewer customers and no business at all.",
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

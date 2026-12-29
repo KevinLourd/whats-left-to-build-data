@@ -1,0 +1,26 @@
+{
+ "id": "c_bea750ca5d3f",
+ "title": "Premium: The Hater's Guide To The SaaSpocalypse",
+ "url": "https://www.wheresyoured.at/hatersguide-saas/",
+ "medium": "newsletter",
+ "date": "2026-03-13",
+ "host": "wheresyoured.at",
+ "mediumName": "Newsletter",
+ "authors": [],
+ "people": [
+  {
+   "id": "p_ed-zitron",
+   "slug": "ed-zitron",
+   "name": "Ed Zitron"
+  }
+ ],
+ "orgs": [],
+ "summary": "Software growth is slowing for financial reasons, and there is no sign of companies replacing their software with homemade AI versions.",
+ "quote": "Where are the stories of companies building their own SaaS replacements?",
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

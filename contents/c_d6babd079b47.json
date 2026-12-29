@@ -1,0 +1,26 @@
+{
+ "id": "c_d6babd079b47",
+ "title": "The Final Bottleneck",
+ "url": "https://lucumr.pocoo.org/2026/2/13/the-final-bottleneck/",
+ "medium": "blog",
+ "date": "2026-02-13",
+ "host": "lucumr.pocoo.org",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [
+  {
+   "id": "p_armin-ronacher",
+   "slug": "armin-ronacher",
+   "name": "Armin Ronacher"
+  }
+ ],
+ "orgs": [],
+ "summary": "Machines write code faster than people can review it, and responsibility for the result stays with people.",
+ "quote": "Non-sentient machines will never be able to carry responsibility",
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

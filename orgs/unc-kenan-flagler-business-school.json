@@ -1,0 +1,47 @@
+{
+ "id": "o_unc-kenan-flagler-business-school",
+ "slug": "unc-kenan-flagler-business-school",
+ "name": "UNC Kenan-Flagler Business School",
+ "kinds": [],
+ "domain": "unc.edu",
+ "country": null,
+ "people": [
+  {
+   "id": "p_elena-simintzi",
+   "slug": "elena-simintzi",
+   "name": "Elena Simintzi",
+   "role": "Professor of Finance"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_8e4e030b9aaa",
+     "title": "Generative AI is changing how startups scale",
+     "url": "https://www.kenan-flagler.unc.edu/news/generative-ai-is-changing-how-startups-scale/",
+     "medium": "official",
+     "date": "2026-02-12"
+    }
+   ]
+  },
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_2aabbc725c1f",
+     "title": "Generative AI and Entrepreneurship",
+     "url": "https://conference.nber.org/conf_papers/f232872.pdf",
+     "medium": "paper",
+     "date": "2026-04-14"
+    }
+   ]
+  }
+ ]
+}

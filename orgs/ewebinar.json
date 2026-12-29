@@ -1,0 +1,40 @@
+{
+ "id": "o_ewebinar",
+ "slug": "ewebinar",
+ "name": "eWebinar",
+ "kinds": [],
+ "domain": "ewebinar.com",
+ "country": null,
+ "people": [
+  {
+   "id": "p_melissa-kwan",
+   "slug": "melissa-kwan",
+   "name": "Melissa Kwan",
+   "role": "Co-founder and CEO"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_602cca830848",
+     "title": "7 reasons why self-service SaaS is the hardest thing I've ever built",
+     "url": "https://www.melissakwan.com/p/why-self-service-saas-is-hard",
+     "medium": "substack",
+     "date": "2026-03-03"
+    },
+    {
+     "id": "c_85b8aca93332",
+     "title": "You can’t vibe code a business",
+     "url": "https://www.melissakwan.com/p/you-cant-vibe-code-a-business",
+     "medium": "substack",
+     "date": "2026-02-17"
+    }
+   ]
+  }
+ ]
+}

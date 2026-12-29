@@ -1,0 +1,74 @@
+{
+ "id": "p_julien-danjou",
+ "slug": "julien-danjou",
+ "name": "Julien Danjou",
+ "role": "CEO",
+ "orgs": [
+  {
+   "id": "o_mergify",
+   "slug": "mergify",
+   "name": "Mergify"
+  }
+ ],
+ "country": "France",
+ "kind": "founder",
+ "stance": "The AI wrote the code. The judgment about what code to write came from running the product.",
+ "why": "He runs a small software company with many agents and reports where they stop being useful.",
+ "roleSource": "https://julien.danjou.info/about",
+ "publishes": [
+  {
+   "medium": "blog",
+   "url": "https://julien.danjou.info/blog/"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_543ceab1b50b",
+     "title": "Every Customer Gets the Same Software. That's Ending.",
+     "url": "https://julien.danjou.info/blog/every-customer-gets-the-same-software/",
+     "medium": "blog",
+     "date": "2026-09-08"
+    },
+    {
+     "id": "c_8436396d4568",
+     "title": "The Human Is the New Bottleneck",
+     "url": "https://julien.danjou.info/blog/the-human-is-the-new-bottleneck/",
+     "medium": "blog",
+     "date": "2026-08-04"
+    },
+    {
+     "id": "c_300beb4c3b86",
+     "title": "The SaaSpocalypse Won't Kill SaaS",
+     "url": "https://julien.danjou.info/blog/the-saaspocalypse-wont-kill-saas/",
+     "medium": "blog",
+     "date": "2026-03-31"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": 1,
+   "quote": "The SaaSpocalypse narrative confuses the death of lazy SaaS with the death of SaaS.",
+   "why": "Only weak SaaS is expected to die.",
+   "content": "c_300beb4c3b86"
+  },
+  {
+   "question": "How much of building a company stays with people?",
+   "low": "Very little",
+   "high": "The essential part",
+   "value": 1,
+   "quote": "The AI wrote the code. The judgment about what code to write came from running the product.",
+   "why": "Judgment comes from people who run the product.",
+   "content": "c_300beb4c3b86"
+  }
+ ]
+}

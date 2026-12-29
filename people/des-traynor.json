@@ -1,0 +1,48 @@
+{
+ "id": "p_des-traynor",
+ "slug": "des-traynor",
+ "name": "Des Traynor",
+ "role": "Co-founder",
+ "orgs": [
+  {
+   "id": "o_fin-formerly-intercom",
+   "slug": "fin-formerly-intercom",
+   "name": "Fin (formerly Intercom)"
+  }
+ ],
+ "country": null,
+ "kind": "founder",
+ "stance": null,
+ "why": "He turned a mature SaaS company into an AI agent business that charges for each solved request.",
+ "roleSource": "https://destraynor.com/",
+ "publishes": [
+  {
+   "medium": "blog",
+   "url": "https://destraynor.com/"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "podcast",
+   "mediumName": "Podcast",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_6f2a2dc7d28a",
+     "title": "Des Traynor (Intercom): How we rebuilt the company for the AI era",
+     "url": "https://shows.acast.com/pigment-perspectives/episodes/des-traynor-intercom-pivot-for-the-ai-era",
+     "medium": "podcast",
+     "date": "2026-01-14"
+    },
+    {
+     "id": "c_f0400d6f3e41",
+     "title": "Des Traynor on reinventing Intercom twice and how to avoid force-feeding users \"foie gras\" features",
+     "url": "https://cheekypint.substack.com/p/des-traynor-on-reinventing-intercom",
+     "medium": "podcast",
+     "date": "2025-09-24"
+    }
+   ]
+  }
+ ],
+ "positions": []
+}

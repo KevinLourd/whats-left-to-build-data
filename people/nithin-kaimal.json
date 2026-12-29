@@ -1,0 +1,58 @@
+{
+ "id": "p_nithin-kaimal",
+ "slug": "nithin-kaimal",
+ "name": "Nithin Kaimal",
+ "role": "Partner and Chief Operating Officer, BVP India",
+ "orgs": [
+  {
+   "id": "o_bessemer-venture-partners",
+   "slug": "bessemer-venture-partners",
+   "name": "Bessemer Venture Partners"
+  }
+ ],
+ "country": "India",
+ "kind": "investor",
+ "stance": "Skill density, not headcount, is what carries the work.",
+ "why": "He invests in the companies trying to replace India’s large IT services firms.",
+ "roleSource": "https://www.bvp.com/team/nithin-kaimal",
+ "publishes": [
+  {
+   "medium": "blog",
+   "url": "https://www.bvp.com/atlas"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "report",
+   "mediumName": "Report",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_d590ee1f259e",
+     "title": "The rise of vertical AI-native services in India",
+     "url": "https://bvp.com/atlas/the-rise-of-vertical-ai-native-services-in-india",
+     "medium": "report",
+     "date": "2026-08-06"
+    },
+    {
+     "id": "c_d0f2fcb57af0",
+     "title": "Roadmap: Reinventing IT services in the age of AI",
+     "url": "https://www.bvp.com/atlas/roadmap-reinventing-indias-it-sector-with-ai-services",
+     "medium": "report",
+     "date": "2025-10-28"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Can one person or a tiny team build a large company?",
+   "low": "No",
+   "high": "Yes",
+   "value": 1,
+   "quote": "Skill density, not headcount, is what carries the work.",
+   "why": "Small expert teams are said to deliver projects that once needed large ones.",
+   "content": "c_d590ee1f259e"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "o_point-nine",
+ "slug": "point-nine",
+ "name": "Point Nine",
+ "kinds": [],
+ "domain": "pointnine.com",
+ "country": null,
+ "people": [
+  {
+   "id": "p_christoph-janz",
+   "slug": "christoph-janz",
+   "name": "Christoph Janz",
+   "role": "Partner"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_dbe6e9042829",
+     "title": "What Investing in Software Looks Like in 2026",
+     "url": "https://writing.pointnine.com/p/what-investing-in-software-looks",
+     "medium": "substack",
+     "date": "2026-05-15"
+    },
+    {
+     "id": "c_610f78e2c710",
+     "title": "AI Killed My SaaS",
+     "url": "https://writing.pointnine.com/p/ai-killed-my-saas",
+     "medium": "substack",
+     "date": "2026-02-27"
+    }
+   ]
+  }
+ ]
+}

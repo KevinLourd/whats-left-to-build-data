@@ -1,0 +1,67 @@
+{
+ "id": "p_melissa-kwan",
+ "slug": "melissa-kwan",
+ "name": "Melissa Kwan",
+ "role": "Co-founder and CEO",
+ "orgs": [
+  {
+   "id": "o_ewebinar",
+   "slug": "ewebinar",
+   "name": "eWebinar"
+  }
+ ],
+ "country": null,
+ "kind": "founder",
+ "stance": "AI has made people more efficient. It has not made teams obsolete.",
+ "why": "A three-time bootstrapped founder who answers the one-person company story from daily practice.",
+ "roleSource": "https://www.melissakwan.com/about",
+ "publishes": [
+  {
+   "medium": "substack",
+   "url": "https://www.melissakwan.com/"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_602cca830848",
+     "title": "7 reasons why self-service SaaS is the hardest thing I've ever built",
+     "url": "https://www.melissakwan.com/p/why-self-service-saas-is-hard",
+     "medium": "substack",
+     "date": "2026-03-03"
+    },
+    {
+     "id": "c_85b8aca93332",
+     "title": "You can’t vibe code a business",
+     "url": "https://www.melissakwan.com/p/you-cant-vibe-code-a-business",
+     "medium": "substack",
+     "date": "2026-02-17"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "How much of building a company stays with people?",
+   "low": "Very little",
+   "high": "The essential part",
+   "value": 2,
+   "quote": "AI has made people more efficient. It has not made teams obsolete.",
+   "why": "People remain necessary to run the company.",
+   "content": "c_85b8aca93332"
+  },
+  {
+   "question": "Can one person or a tiny team build a large company?",
+   "low": "No",
+   "high": "Yes",
+   "value": -2,
+   "quote": "It is incredibly rare, if not impossible, for a startup to be successful without a team behind it.",
+   "why": "Success without a team is called close to impossible.",
+   "content": "c_85b8aca93332"
+  }
+ ]
+}

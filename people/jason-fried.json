@@ -1,0 +1,65 @@
+{
+ "id": "p_jason-fried",
+ "slug": "jason-fried",
+ "name": "Jason Fried",
+ "role": "Co-founder and CEO",
+ "orgs": [
+  {
+   "id": "o_37signals",
+   "slug": "37signals",
+   "name": "37signals"
+  }
+ ],
+ "country": "United States",
+ "kind": "founder",
+ "stance": "While Fried doesn’t see much evidence for declaring SaaS dead, he says established software providers need to think hard about pricing.",
+ "why": "He has sold bootstrapped software since 1999 and argues that most customers do not want to build their own.",
+ "roleSource": "https://world.hey.com/jason/the-bespoke-software-revolution-i-m-not-buying-it-4bfad9ec",
+ "publishes": [
+  {
+   "medium": "blog",
+   "url": "https://world.hey.com/jason"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_59b752eadc04",
+     "title": "The bespoke software revolution? I'm not buying it.",
+     "url": "https://world.hey.com/jason/the-bespoke-software-revolution-i-m-not-buying-it-4bfad9ec",
+     "medium": "blog",
+     "date": "2026-03-20"
+    }
+   ]
+  },
+  {
+   "medium": "podcast",
+   "mediumName": "Podcast",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_e7c00a4e41df",
+     "title": "Why Jason Fried Isn’t Buying the SaaSpocalypse",
+     "url": "https://every.to/podcast/why-jason-fried-isn-t-buying-the-saaspocalypse",
+     "medium": "podcast",
+     "date": "2026-12-04"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": 1,
+   "quote": "While Fried doesn’t see much evidence for declaring SaaS dead, he says established software providers need to think hard about pricing.",
+   "why": "SaaS survives, with pressure on price.",
+   "content": "c_e7c00a4e41df"
+  }
+ ]
+}

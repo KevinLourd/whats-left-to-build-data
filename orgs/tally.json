@@ -1,0 +1,47 @@
+{
+ "id": "o_tally",
+ "slug": "tally",
+ "name": "Tally",
+ "kinds": [],
+ "domain": "tally.so",
+ "country": null,
+ "people": [
+  {
+   "id": "p_marie-martens",
+   "slug": "marie-martens",
+   "name": "Marie Martens",
+   "role": "Co-founder"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_5464726ef3f0",
+     "title": "6 years in, $6 million far",
+     "url": "https://blog.tally.so/6-years-in-6-million-far/",
+     "medium": "blog",
+     "date": "2026-09-22"
+    },
+    {
+     "id": "c_d590826e6029",
+     "title": "The road from $4M to $5M ARR",
+     "url": "https://blog.tally.so/the-road-from-4m-to-5m-arr/",
+     "medium": "blog",
+     "date": "2026-04-15"
+    },
+    {
+     "id": "c_52e061db08d6",
+     "title": "From 2 to $3M ARR: How We Bootstrapped Tally With a Tiny Team",
+     "url": "https://blog.tally.so/from-2-to-3m-arr-how-we-bootstrapped-tally-with-a-tiny-team/",
+     "medium": "blog",
+     "date": "2025-06-10"
+    }
+   ]
+  }
+ ]
+}

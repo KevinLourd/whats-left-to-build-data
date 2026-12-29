@@ -1,0 +1,47 @@
+{
+ "id": "o_mercatus-center-george-mason-university",
+ "slug": "mercatus-center-george-mason-university",
+ "name": "Mercatus Center, George Mason University",
+ "kinds": [],
+ "domain": "mercatus.org",
+ "country": null,
+ "people": [
+  {
+   "id": "p_liya-palagashvili",
+   "slug": "liya-palagashvili",
+   "name": "Liya Palagashvili",
+   "role": "Senior Research Fellow"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_5b5ff32a6f51",
+     "title": "Artificial Intelligence and the Rise of Independent Work",
+     "url": "https://www.mercatus.org/media/186761/download",
+     "medium": "paper",
+     "date": null
+    }
+   ]
+  },
+  {
+   "medium": "podcast",
+   "mediumName": "Podcast",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_770d6659ee4c",
+     "title": "AI-Powered Business Formation",
+     "url": "https://www.hoover.org/research/ai-powered-business-formation",
+     "medium": "podcast",
+     "date": "2026-08-05"
+    }
+   ]
+  }
+ ]
+}

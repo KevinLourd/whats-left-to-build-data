@@ -1,0 +1,83 @@
+{
+ "id": "p_arvid-kahl",
+ "slug": "arvid-kahl",
+ "name": "Arvid Kahl",
+ "role": "Founder and writer, The Bootstrapped Founder",
+ "orgs": [
+  {
+   "id": "o_the-bootstrapped-founder",
+   "slug": "the-bootstrapped-founder",
+   "name": "The Bootstrapped Founder"
+  }
+ ],
+ "country": null,
+ "kind": "founder",
+ "stance": "Because it’s easy to vibe code a project, but it’s incredibly hard to vibe code a business.",
+ "why": "A bootstrapped founder who writes week by week about what AI does to small software businesses, his own included.",
+ "roleSource": "https://thebootstrappedfounder.com/about-me/",
+ "publishes": [
+  {
+   "medium": "blog",
+   "url": "https://thebootstrappedfounder.com/"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_1844c623c0dc",
+     "title": "Data Is the Only Moat",
+     "url": "https://thebootstrappedfounder.com/data-is-the-only-moat/",
+     "medium": "blog",
+     "date": "2026-03-13"
+    },
+    {
+     "id": "c_21af1d47e886",
+     "title": "Vibe Coding Won’t Kill SaaS",
+     "url": "https://thebootstrappedfounder.com/vibe-coding-wont-kill-saas/",
+     "medium": "blog",
+     "date": "2025-12-12"
+    },
+    {
+     "id": "c_02a0836f8074",
+     "title": "AI is a Threat to SaaS Multiples",
+     "url": "https://thebootstrappedfounder.com/ai-is-a-threat-to-saas-multiples/",
+     "medium": "blog",
+     "date": "2025-06-06"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": 2,
+   "quote": "Because it’s easy to vibe code a project, but it’s incredibly hard to vibe code a business.",
+   "why": "Cheap code does not replace the business behind a SaaS.",
+   "content": "c_21af1d47e886"
+  },
+  {
+   "question": "How much of building a company stays with people?",
+   "low": "Very little",
+   "high": "The essential part",
+   "value": 2,
+   "quote": "The technical moat is disappearing, but the human moat – that’s something AI can’t replicate.",
+   "why": "Human connection is named as the lasting advantage.",
+   "content": "c_02a0836f8074"
+  },
+  {
+   "question": "Can one person or a tiny team build a large company?",
+   "low": "No",
+   "high": "Yes",
+   "value": 1,
+   "quote": "it doesn’t require ten people anymore to build something meaningful. It might just require three, or two, or maybe just one.",
+   "why": "One to three people can now build something meaningful.",
+   "content": "c_1844c623c0dc"
+  }
+ ]
+}

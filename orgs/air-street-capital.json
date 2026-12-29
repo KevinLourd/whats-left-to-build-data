@@ -1,0 +1,47 @@
+{
+ "id": "o_air-street-capital",
+ "slug": "air-street-capital",
+ "name": "Air Street Capital",
+ "kinds": [],
+ "domain": "airstreet.com",
+ "country": null,
+ "people": [
+  {
+   "id": "p_nathan-benaich",
+   "slug": "nathan-benaich",
+   "name": "Nathan Benaich",
+   "role": "Founder and sole General Partner"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "podcast",
+   "mediumName": "Podcast",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_0c6f090bdd33",
+     "title": "Private equity roll-up strategies for AI, with Nathan Benaich",
+     "url": "https://feeds.buzzsprout.com/2261452/episodes/17636889-077-private-equity-roll-up-strategies-for-ai-with-nathan-benaich",
+     "medium": "podcast",
+     "date": "2025-08-08"
+    }
+   ]
+  },
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_1420b9ea28a4",
+     "title": "The AI rollup mirage and the risk of repeating old mistakes",
+     "url": "https://press.airstreet.com/p/ai-rollup-mirage-technology-2025",
+     "medium": "substack",
+     "date": "2025-06-27"
+    }
+   ]
+  }
+ ]
+}

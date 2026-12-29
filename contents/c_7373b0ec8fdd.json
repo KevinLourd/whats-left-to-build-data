@@ -1,0 +1,26 @@
+{
+ "id": "c_7373b0ec8fdd",
+ "title": "The value of software in a Fable world",
+ "url": "https://justinjackson.ca/software-fable",
+ "medium": "blog",
+ "date": "2026-07-11",
+ "host": "justinjackson.ca",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [
+  {
+   "id": "p_justin-jackson",
+   "slug": "justin-jackson",
+   "name": "Justin Jackson"
+  }
+ ],
+ "orgs": [],
+ "summary": "He built a product in a weekend and concludes that distribution, taste and trust now matter more than code.",
+ "quote": "increasingly \"coding\" won't be the advantage it once was",
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

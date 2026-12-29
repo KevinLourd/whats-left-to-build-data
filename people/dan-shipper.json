@@ -1,0 +1,76 @@
+{
+ "id": "p_dan-shipper",
+ "slug": "dan-shipper",
+ "name": "Dan Shipper",
+ "role": "Co-founder and CEO",
+ "orgs": [
+  {
+   "id": "o_every",
+   "slug": "every",
+   "name": "Every"
+  }
+ ],
+ "country": null,
+ "kind": "founder",
+ "stance": "rare and valuable work must come from a human",
+ "why": "He runs a company where agents write the code, and still reports more human work than before.",
+ "roleSource": "https://every.to/@danshipper",
+ "publishes": [
+  {
+   "medium": "newsletter",
+   "url": "https://every.to/chain-of-thought"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "newsletter",
+   "mediumName": "Newsletter",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_a0b223dc170b",
+     "title": "After Automation",
+     "url": "https://every.to/chain-of-thought/after-automation",
+     "medium": "newsletter",
+     "date": "2026-05-21"
+    },
+    {
+     "id": "c_ae68955814d7",
+     "title": "The Two-slice Team",
+     "url": "https://every.to/chain-of-thought/the-two-slice-team",
+     "medium": "newsletter",
+     "date": "2026-02-13"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": 1,
+   "quote": "We haven’t ditched software-as-a-service (SaaS) products in favor of vibe coded apps.",
+   "why": "A heavy AI user still buys SaaS.",
+   "content": "c_a0b223dc170b"
+  },
+  {
+   "question": "How much of building a company stays with people?",
+   "low": "Very little",
+   "high": "The essential part",
+   "value": 2,
+   "quote": "rare and valuable work must come from a human",
+   "why": "Valuable work is said to need a human.",
+   "content": "c_a0b223dc170b"
+  },
+  {
+   "question": "Can one person or a tiny team build a large company?",
+   "low": "No",
+   "high": "Yes",
+   "value": 2,
+   "quote": "We have four software products, each run by a single person. Ninety-nine percent of our code is written by AI agents.",
+   "why": "One person per product is already the way they work.",
+   "content": "c_ae68955814d7"
+  }
+ ]
+}

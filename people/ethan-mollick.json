@@ -1,0 +1,58 @@
+{
+ "id": "p_ethan-mollick",
+ "slug": "ethan-mollick",
+ "name": "Ethan Mollick",
+ "role": "Associate Professor of Management",
+ "orgs": [
+  {
+   "id": "o_the-wharton-school-university-of-pennsylvania",
+   "slug": "the-wharton-school-university-of-pennsylvania",
+   "name": "The Wharton School, University of Pennsylvania"
+  }
+ ],
+ "country": "United States",
+ "kind": "researcher",
+ "stance": "what I saw in a couple of days was an order of magnitude further along the path to a real startup than I had seen out of students working over a full semester before AI.",
+ "why": "He has taught entrepreneurship for about fifteen years and compares student startups before and after AI.",
+ "roleSource": "https://mgmt.wharton.upenn.edu/profile/emollick/",
+ "publishes": [
+  {
+   "medium": "substack",
+   "url": "https://www.oneusefulthing.org"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_fe25f5f4d8d3",
+     "title": "Management as AI superpower",
+     "url": "https://www.oneusefulthing.org/p/management-as-ai-superpower",
+     "medium": "substack",
+     "date": "2026-01-27"
+    },
+    {
+     "id": "c_586a0b9e4d01",
+     "title": "Claude Code and What Comes Next",
+     "url": "https://www.oneusefulthing.org/p/claude-code-and-what-comes-next",
+     "medium": "substack",
+     "date": "2026-01-07"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Can one person or a tiny team build a large company?",
+   "low": "No",
+   "high": "Yes",
+   "value": 1,
+   "quote": "what I saw in a couple of days was an order of magnitude further along the path to a real startup than I had seen out of students working over a full semester before AI.",
+   "why": "Small teams move much faster, although the text covers prototypes and not large companies.",
+   "content": "c_fe25f5f4d8d3"
+  }
+ ]
+}

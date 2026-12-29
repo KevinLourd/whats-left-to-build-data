@@ -1,0 +1,26 @@
+{
+ "id": "c_5cb60e3a2e70",
+ "title": "Death of Software. Nah.",
+ "url": "https://a16z.com/death-of-software-nah/",
+ "medium": "blog",
+ "date": "2026-02-06",
+ "host": "a16z.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [
+  {
+   "id": "p_steven-sinofsky",
+   "slug": "steven-sinofsky",
+   "name": "Steven Sinofsky"
+  }
+ ],
+ "orgs": [],
+ "summary": "Compares AI with the PC, online retail and streaming, and concludes that the amount of software needed will rise.",
+ "quote": "AI changes what we build and who builds it, but not how much needs to be built. We need vastly more software, not less.",
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

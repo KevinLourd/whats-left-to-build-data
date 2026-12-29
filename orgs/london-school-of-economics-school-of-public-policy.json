@@ -1,0 +1,54 @@
+{
+ "id": "o_london-school-of-economics-school-of-public-policy",
+ "slug": "london-school-of-economics-school-of-public-policy",
+ "name": "London School of Economics, School of Public Policy",
+ "kinds": [],
+ "domain": "lse.ac.uk",
+ "country": null,
+ "people": [
+  {
+   "id": "p_luis-garicano",
+   "slug": "luis-garicano",
+   "name": "Luis Garicano",
+   "role": "Professor of Public Policy"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_0d86e94dbd83",
+     "title": "Three theses on AI value capture",
+     "url": "https://www.siliconcontinent.com/p/three-theses-on-ai-value-capture",
+     "medium": "substack",
+     "date": "2026-05-22"
+    },
+    {
+     "id": "c_2fb9cc3a8d71",
+     "title": "The task is not the job",
+     "url": "https://www.siliconcontinent.com/p/why-desk-jobs-survive-and-amodei",
+     "medium": "substack",
+     "date": "2026-04-24"
+    }
+   ]
+  },
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_1d7f745ab159",
+     "title": "The Vanishing Advantage of Specialization: AI, Knowledge Utilization, and the Boundary of the Firm",
+     "url": "https://www.brookings.edu/wp-content/uploads/2026/09/4b_Garicano.pdf",
+     "medium": "paper",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

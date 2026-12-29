@@ -1,0 +1,47 @@
+{
+ "id": "o_37signals",
+ "slug": "37signals",
+ "name": "37signals",
+ "kinds": [],
+ "domain": "37signals.com",
+ "country": null,
+ "people": [
+  {
+   "id": "p_jason-fried",
+   "slug": "jason-fried",
+   "name": "Jason Fried",
+   "role": "Co-founder and CEO"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_59b752eadc04",
+     "title": "The bespoke software revolution? I'm not buying it.",
+     "url": "https://world.hey.com/jason/the-bespoke-software-revolution-i-m-not-buying-it-4bfad9ec",
+     "medium": "blog",
+     "date": "2026-03-20"
+    }
+   ]
+  },
+  {
+   "medium": "podcast",
+   "mediumName": "Podcast",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_e7c00a4e41df",
+     "title": "Why Jason Fried Isn’t Buying the SaaSpocalypse",
+     "url": "https://every.to/podcast/why-jason-fried-isn-t-buying-the-saaspocalypse",
+     "medium": "podcast",
+     "date": "2026-12-04"
+    }
+   ]
+  }
+ ]
+}

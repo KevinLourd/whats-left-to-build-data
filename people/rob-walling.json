@@ -1,0 +1,58 @@
+{
+ "id": "p_rob-walling",
+ "slug": "rob-walling",
+ "name": "Rob Walling",
+ "role": "Founder of MicroConf and TinySeed",
+ "orgs": [
+  {
+   "id": "o_microconf",
+   "slug": "microconf",
+   "name": "MicroConf"
+  }
+ ],
+ "country": null,
+ "kind": "founder",
+ "stance": "the biggest opportunity may be to stop selling the tool and start doing the work",
+ "why": "He has followed hundreds of bootstrapped software companies and answers the doom story with cases.",
+ "roleSource": "https://robwalling.com/about",
+ "publishes": [
+  {
+   "medium": "podcast",
+   "url": "https://www.startupsfortherestofus.com/"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "podcast",
+   "mediumName": "Podcast",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_d23a4c4cb1f2",
+     "title": "Episode 855 | The Eight SaaS Moats that Still Work in the Age of AI",
+     "url": "https://www.startupsfortherestofus.com/episodes/episode-855-the-eight-saas-moats-that-still-work-in-the-age-of-ai",
+     "medium": "podcast",
+     "date": "2026-10-20"
+    },
+    {
+     "id": "c_1a64a6bc9a22",
+     "title": "Episode 842 | What is the Future of SaaS in an AI World? (Rob Solo)",
+     "url": "https://www.startupsfortherestofus.com/episodes/episode-842-what-is-the-future-of-saas-in-an-ai-world-rob-solo",
+     "medium": "podcast",
+     "date": "2026-07-21"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": 0,
+   "quote": "the biggest opportunity may be to stop selling the tool and start doing the work",
+   "why": "Protections remain, but the offer may have to change.",
+   "content": "c_d23a4c4cb1f2"
+  }
+ ]
+}

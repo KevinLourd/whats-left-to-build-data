@@ -1,0 +1,40 @@
+{
+ "id": "o_remagine-ventures",
+ "slug": "remagine-ventures",
+ "name": "Remagine Ventures",
+ "kinds": [],
+ "domain": "remagineventures.com",
+ "country": null,
+ "people": [
+  {
+   "id": "p_eze-vidra",
+   "slug": "eze-vidra",
+   "name": "Eze Vidra",
+   "role": "Managing Partner"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_d5a017478be3",
+     "title": "AI-Native Services: The New Startup Playbook",
+     "url": "https://www.vccafe.com/ai-native-services-the-new-startup-playbook/",
+     "medium": "blog",
+     "date": "2026-05-06"
+    },
+    {
+     "id": "c_ad9687240d18",
+     "title": "Why the “SaaSpocalypse” Is More Hype Than Obituary",
+     "url": "https://www.vccafe.com/why-the-saaspocalypse-is-more-hype-than-obituary/",
+     "medium": "blog",
+     "date": "2026-04-28"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": "p_christoph-janz",
+ "slug": "christoph-janz",
+ "name": "Christoph Janz",
+ "role": "Partner",
+ "orgs": [
+  {
+   "id": "o_point-nine",
+   "slug": "point-nine",
+   "name": "Point Nine"
+  }
+ ],
+ "country": "Germany",
+ "kind": "investor",
+ "stance": "2010-style SaaS investing is dead.",
+ "why": "A long-time SaaS investor who states plainly that the old SaaS investing model is over.",
+ "roleSource": "https://www.pointnine.com/team",
+ "publishes": [
+  {
+   "medium": "substack",
+   "url": "https://writing.pointnine.com"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_dbe6e9042829",
+     "title": "What Investing in Software Looks Like in 2026",
+     "url": "https://writing.pointnine.com/p/what-investing-in-software-looks",
+     "medium": "substack",
+     "date": "2026-05-15"
+    },
+    {
+     "id": "c_610f78e2c710",
+     "title": "AI Killed My SaaS",
+     "url": "https://writing.pointnine.com/p/ai-killed-my-saas",
+     "medium": "substack",
+     "date": "2026-02-27"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": -1,
+   "quote": "2010-style SaaS investing is dead.",
+   "why": "The old investment model is declared over, although the text says many products remain sold as a service.",
+   "content": "c_dbe6e9042829"
+  }
+ ]
+}

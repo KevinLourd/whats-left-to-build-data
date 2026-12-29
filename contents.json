@@ -1,0 +1,942 @@
+{
+ "schema": 1,
+ "count": 117,
+ "contents": [
+  {
+   "id": "c_6b5f839bddcf",
+   "title": "There is a SaaSpocalypse due to AGI and denying it is wishful thinking",
+   "url": "https://levels.io/saaspocalypse-due-to-agi",
+   "medium": "blog",
+   "date": "2026-12-15",
+   "about": "Pieter Levels, levels.io"
+  },
+  {
+   "id": "c_e7c00a4e41df",
+   "title": "Why Jason Fried Isn’t Buying the SaaSpocalypse",
+   "url": "https://every.to/podcast/why-jason-fried-isn-t-buying-the-saaspocalypse",
+   "medium": "podcast",
+   "date": "2026-12-04",
+   "about": "Jason Fried, every.to"
+  },
+  {
+   "id": "c_dc87cbfc12bb",
+   "title": "Bob’s Company",
+   "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+   "medium": "blog",
+   "date": "2026-11-28",
+   "about": "Armin Ronacher, lucumr.pocoo.org"
+  },
+  {
+   "id": "c_d77240bc7e8e",
+   "title": "Prompted to Start: How Generative AI is Transforming Entrepreneurship (November 2026 version)",
+   "url": "https://www.aeaweb.org/conference/2027/program/paper/ka2BYz3G",
+   "medium": "paper",
+   "date": "2026-11-26",
+   "about": "Mariassunta Giannetti, Bena, Bian and Giannetti, working paper, aeaweb.org"
+  },
+  {
+   "id": "c_865a9af9c7bd",
+   "title": "How I automated my bookkeeping with AI and replaced the work I outsourced to an admin assistant",
+   "url": "https://www.devas.life/how-i-automated-my-bookkeeping-with-ai-and-replaced-the-work-i-outsourced-to-an-admin-assistant/",
+   "medium": "blog",
+   "date": "2026-11-26",
+   "about": "Takuya Matsuyama, devas.life"
+  },
+  {
+   "id": "c_869c12ad7df2",
+   "title": "Generative AI can empower entrepreneurs, but also entrap them",
+   "url": "https://mitsloan.mit.edu/press/generative-ai-can-empower-entrepreneurs-also-entrap-them",
+   "medium": "official",
+   "date": "2026-11-17",
+   "about": "Jackson G. Lu, mitsloan.mit.edu"
+  },
+  {
+   "id": "c_4b33bd5043ed",
+   "title": "There is no real way for most SaaS companies to survive AI",
+   "url": "https://levels.io/saas-companies-cannot-survive-ai",
+   "medium": "blog",
+   "date": "2026-11-17",
+   "about": "Pieter Levels, levels.io"
+  },
+  {
+   "id": "c_d23a4c4cb1f2",
+   "title": "Episode 855 | The Eight SaaS Moats that Still Work in the Age of AI",
+   "url": "https://www.startupsfortherestofus.com/episodes/episode-855-the-eight-saas-moats-that-still-work-in-the-age-of-ai",
+   "medium": "podcast",
+   "date": "2026-10-20",
+   "about": "Rob Walling, startupsfortherestofus.com"
+  },
+  {
+   "id": "c_34d0dee1ccee",
+   "title": "Layoffs are ‘normal in SaaS’: Sridhar Vembu says there’s a lot of pressure on the cost side",
+   "url": "https://www.businesstoday.in/latest/corporate/story/layoffs-are-normal-in-saas-sridhar-vembu-says-theres-a-lot-of-pressure-on-the-cost-side-561720-2026-10-15",
+   "medium": "press",
+   "date": "2026-10-15",
+   "about": "Sridhar Vembu, businesstoday.in"
+  },
+  {
+   "id": "c_6f968270581c",
+   "title": "nobody should type code by hand anymore. here's what's left.",
+   "url": "https://ghuntley.com/agency/",
+   "medium": "blog",
+   "date": "2026-10-13",
+   "about": "Geoffrey Huntley, ghuntley.com"
+  },
+  {
+   "id": "c_77223d09a79d",
+   "title": "to Kodak yourself out of business",
+   "url": "https://ghuntley.com/kodak/",
+   "medium": "blog",
+   "date": "2026-10-08",
+   "about": "Geoffrey Huntley, ghuntley.com"
+  },
+  {
+   "id": "c_30b722c5b04f",
+   "title": "Africa's start-ups are building on Chinese AI",
+   "url": "https://techcentral.co.za/tcs-lexi-novitske-norrsken22-chinese-ai/286444/",
+   "medium": "press",
+   "date": "2026-09-23",
+   "about": "Lexi Novitske, techcentral.co.za"
+  },
+  {
+   "id": "c_5464726ef3f0",
+   "title": "6 years in, $6 million far",
+   "url": "https://blog.tally.so/6-years-in-6-million-far/",
+   "medium": "blog",
+   "date": "2026-09-22",
+   "about": "Marie Martens, blog.tally.so"
+  },
+  {
+   "id": "c_bb3038419740",
+   "title": "I replaced all these SaaS with my own vibe coded services, so about $25,000/mo savings",
+   "url": "https://levels.io/replaced-saas-with-vibe-coded-services",
+   "medium": "blog",
+   "date": "2026-09-09",
+   "about": "Pieter Levels, levels.io"
+  },
+  {
+   "id": "c_031eb2727742",
+   "title": "How to Stop Complaining About Your Software",
+   "url": "https://lg.substack.com/p/i-never-want-to-use-third-party-software",
+   "medium": "substack",
+   "date": "2026-09-09",
+   "about": "Julie Zhuo, lg.substack.com"
+  },
+  {
+   "id": "c_543ceab1b50b",
+   "title": "Every Customer Gets the Same Software. That's Ending.",
+   "url": "https://julien.danjou.info/blog/every-customer-gets-the-same-software/",
+   "medium": "blog",
+   "date": "2026-09-08",
+   "about": "Julien Danjou, julien.danjou.info"
+  },
+  {
+   "id": "c_4bff9357fa92",
+   "title": "AI, tools and transformation",
+   "url": "https://www.ben-evans.com/benedictevans/2026/9/3/ai-tools-and-transformation",
+   "medium": "blog",
+   "date": "2026-09-03",
+   "about": "Benedict Evans, ben-evans.com"
+  },
+  {
+   "id": "c_7222b6a1d6a8",
+   "title": "How agents transform the workflow, the organization, and the competitive landscape",
+   "url": "https://platforms.substack.com/p/how-agents-transform-the-workflow",
+   "medium": "substack",
+   "date": "2026-08-30",
+   "about": "Sangeet Paul Choudary, platforms.substack.com"
+  },
+  {
+   "id": "c_7c028d9a21ef",
+   "title": "There will be no god model",
+   "url": "https://foundationcapital.com/ideas/there-will-be-no-god-model",
+   "medium": "blog",
+   "date": "2026-08-28",
+   "about": "Ashu Garg, foundationcapital.com"
+  },
+  {
+   "id": "c_6d70d6699ec8",
+   "title": "Lessons from the world of AI startups",
+   "url": "https://www.hbs.edu/bigs/rembrand-koning-interview-lessons-from-ai-startups",
+   "medium": "official",
+   "date": "2026-08-11",
+   "about": "Rembrand Koning, hbs.edu"
+  },
+  {
+   "id": "c_fbab25849b51",
+   "title": "The ‘SaaSpocalypse’ Is Reshaping Venture Capital",
+   "url": "https://www.forbes.com.au/news/innovation/the-saaspocalypse-is-reshaping-venture-capital-australia-should-take-notice/",
+   "medium": "press",
+   "date": "2026-08-10",
+   "about": "Daniel Petre, forbes.com.au"
+  },
+  {
+   "id": "c_a272dc0961a8",
+   "title": "Conviction: What 1.5 years and one burnout taught me about coding with AI agents",
+   "url": "https://www.devas.life/conviction-what-1-5-years-and-one-burnout-taught-me-about-coding-with-ai-agents/",
+   "medium": "blog",
+   "date": "2026-08-09",
+   "about": "Takuya Matsuyama, devas.life"
+  },
+  {
+   "id": "c_1d33892ead9b",
+   "title": "Scarcity and strategy - Misreading AI the way Hollywood misread streaming",
+   "url": "https://platforms.substack.com/p/scarcity-and-strategy-misreading",
+   "medium": "substack",
+   "date": "2026-08-09",
+   "about": "Sangeet Paul Choudary, platforms.substack.com"
+  },
+  {
+   "id": "c_d590ee1f259e",
+   "title": "The rise of vertical AI-native services in India",
+   "url": "https://bvp.com/atlas/the-rise-of-vertical-ai-native-services-in-india",
+   "medium": "report",
+   "date": "2026-08-06",
+   "about": "Nithin Kaimal, bvp.com"
+  },
+  {
+   "id": "c_770d6659ee4c",
+   "title": "AI-Powered Business Formation",
+   "url": "https://www.hoover.org/research/ai-powered-business-formation",
+   "medium": "podcast",
+   "date": "2026-08-05",
+   "about": "Liya Palagashvili, hoover.org"
+  },
+  {
+   "id": "c_8436396d4568",
+   "title": "The Human Is the New Bottleneck",
+   "url": "https://julien.danjou.info/blog/the-human-is-the-new-bottleneck/",
+   "medium": "blog",
+   "date": "2026-08-04",
+   "about": "Julien Danjou, julien.danjou.info"
+  },
+  {
+   "id": "c_9737277308d9",
+   "title": "Australia Can’t Compete With The US And China On AI",
+   "url": "https://www.forbes.com.au/news/innovation/australia-wont-win-the-ai-arms-race-we-dont-need-to/",
+   "medium": "press",
+   "date": "2026-07-27",
+   "about": "Daniel Petre, forbes.com.au"
+  },
+  {
+   "id": "c_7cb7464ea7ea",
+   "title": "The Company of Tomorrow (You Can't Fake AI-Native)",
+   "url": "https://seanblanchfield.com/2026/07/you-cant-fake-ai-native",
+   "medium": "blog",
+   "date": "2026-07-22",
+   "about": "Sean Blanchfield, seanblanchfield.com"
+  },
+  {
+   "id": "c_1a64a6bc9a22",
+   "title": "Episode 842 | What is the Future of SaaS in an AI World? (Rob Solo)",
+   "url": "https://www.startupsfortherestofus.com/episodes/episode-842-what-is-the-future-of-saas-in-an-ai-world-rob-solo",
+   "medium": "podcast",
+   "date": "2026-07-21",
+   "about": "Rob Walling, startupsfortherestofus.com"
+  },
+  {
+   "id": "c_7373b0ec8fdd",
+   "title": "The value of software in a Fable world",
+   "url": "https://justinjackson.ca/software-fable",
+   "medium": "blog",
+   "date": "2026-07-11",
+   "about": "Justin Jackson, justinjackson.ca"
+  },
+  {
+   "id": "c_4a0c2bcf29d6",
+   "title": "Ways to think about token pricing",
+   "url": "https://www.ben-evans.com/benedictevans/2026/7/9/ways-to-think-about-token-pricing",
+   "medium": "blog",
+   "date": "2026-07-09",
+   "about": "Benedict Evans, ben-evans.com"
+  },
+  {
+   "id": "c_b029aa3e151a",
+   "title": "Prompted to Start: How Generative AI is Transforming Entrepreneurship",
+   "url": "https://conference.nber.org/conf_papers/f238865.pdf",
+   "medium": "paper",
+   "date": "2026-07-08",
+   "about": "Mariassunta Giannetti, conference.nber.org"
+  },
+  {
+   "id": "c_55d5a9010130",
+   "title": "Is Software Losing Its Head?",
+   "url": "https://pod.wave.co/podcast/a16z-podcast/is-software-losing-its-head",
+   "medium": "podcast",
+   "date": "2026-07-07",
+   "about": "Steven Sinofsky, pod.wave.co"
+  },
+  {
+   "id": "c_26ea81d26d4f",
+   "title": "The AI conversation we’re not having",
+   "url": "https://www.calcalistech.com/ctechnews/article/s1rj17vmmg",
+   "medium": "press",
+   "date": "2026-07-03",
+   "about": "Lotan Levkowitz, calcalistech.com"
+  },
+  {
+   "id": "c_3274e8b77b64",
+   "title": "Less Headcount, More Valuation: How AI-Native Firms Change the Game",
+   "url": "https://aiinstitute.hbs.edu/less-headcount-more-valuation-how-ai-native-firms-change-the-game/",
+   "medium": "official",
+   "date": "2026-06-23",
+   "about": "Hyunjin Kim, aiinstitute.hbs.edu"
+  },
+  {
+   "id": "c_4e7a05893ed7",
+   "title": "The Mom-and-Pop SaaS era has arrived",
+   "url": "https://www.elenaverna.com/p/the-mom-and-pop-saas-era-has-arrived",
+   "medium": "substack",
+   "date": "2026-06-18",
+   "about": "Elena Verna, elenaverna.com"
+  },
+  {
+   "id": "c_e12724fda620",
+   "title": "AI demands more engineering discipline. Not less",
+   "url": "https://charity.wtf/p/ai-demands-more-engineering-discipline",
+   "medium": "substack",
+   "date": "2026-06-15",
+   "about": "Charity Majors, charity.wtf"
+  },
+  {
+   "id": "c_9ed0379962f0",
+   "title": "In the Age of AI, You Need a Point of View",
+   "url": "https://aprildunford.substack.com/p/in-the-age-of-ai-you-need-a-point",
+   "medium": "substack",
+   "date": "2026-06-11",
+   "about": "April Dunford, aprildunford.substack.com"
+  },
+  {
+   "id": "c_917847bbe16f",
+   "title": "The AI Roll-Up Trap",
+   "url": "https://emcap.substack.com/p/the-ai-roll-up-trap",
+   "medium": "newsletter",
+   "date": "2026-06-10",
+   "about": "Lotti Siniscalco, emcap.substack.com"
+  },
+  {
+   "id": "c_a53418edcd90",
+   "title": "AI Doesn't Have ROI",
+   "url": "https://www.wheresyoured.at/ai-doesnt-have-roi/",
+   "medium": "newsletter",
+   "date": "2026-06-02",
+   "about": "Ed Zitron, wheresyoured.at"
+  },
+  {
+   "id": "c_a0447fb8e94c",
+   "title": "AI enthusiasts are in a race against time, AI skeptics are in a race against entropy",
+   "url": "https://charity.wtf/p/ai-enthusiasts-are-in-a-race-against",
+   "medium": "substack",
+   "date": "2026-06-02",
+   "about": "Charity Majors, charity.wtf"
+  },
+  {
+   "id": "c_c3b532c26801",
+   "title": "AI-Native Services: Roll-Up or Build Organically?",
+   "url": "https://www.emcap.com/thoughts/roll-up-or-build-why-the-fastest-path-to-a-venture-scale-ains-business-is-the-one-founders-keep-avoiding",
+   "medium": "blog",
+   "date": "2026-06-01",
+   "about": "Lotti Siniscalco, emcap.com"
+  },
+  {
+   "id": "c_0d86e94dbd83",
+   "title": "Three theses on AI value capture",
+   "url": "https://www.siliconcontinent.com/p/three-theses-on-ai-value-capture",
+   "medium": "substack",
+   "date": "2026-05-22",
+   "about": "Luis Garicano, siliconcontinent.com"
+  },
+  {
+   "id": "c_a0b223dc170b",
+   "title": "After Automation",
+   "url": "https://every.to/chain-of-thought/after-automation",
+   "medium": "newsletter",
+   "date": "2026-05-21",
+   "about": "Dan Shipper, every.to"
+  },
+  {
+   "id": "c_5d42cce32f98",
+   "title": "Positioning in the Age of AI",
+   "url": "https://aprildunford.substack.com/p/positioning-in-the-age-of-ai",
+   "medium": "substack",
+   "date": "2026-05-21",
+   "about": "April Dunford, aprildunford.substack.com"
+  },
+  {
+   "id": "c_dbe6e9042829",
+   "title": "What Investing in Software Looks Like in 2026",
+   "url": "https://writing.pointnine.com/p/what-investing-in-software-looks",
+   "medium": "substack",
+   "date": "2026-05-15",
+   "about": "Christoph Janz, writing.pointnine.com"
+  },
+  {
+   "id": "c_d5a017478be3",
+   "title": "AI-Native Services: The New Startup Playbook",
+   "url": "https://www.vccafe.com/ai-native-services-the-new-startup-playbook/",
+   "medium": "blog",
+   "date": "2026-05-06",
+   "about": "Eze Vidra, vccafe.com"
+  },
+  {
+   "id": "c_ad9687240d18",
+   "title": "Why the “SaaSpocalypse” Is More Hype Than Obituary",
+   "url": "https://www.vccafe.com/why-the-saaspocalypse-is-more-hype-than-obituary/",
+   "medium": "blog",
+   "date": "2026-04-28",
+   "about": "Eze Vidra, vccafe.com"
+  },
+  {
+   "id": "c_42d91969e956",
+   "title": "End of the SaaSpalooza",
+   "url": "https://seanblanchfield.com/2026/04/end-of-the-saaspalooza",
+   "medium": "blog",
+   "date": "2026-04-28",
+   "about": "Sean Blanchfield, seanblanchfield.com"
+  },
+  {
+   "id": "c_2fb9cc3a8d71",
+   "title": "The task is not the job",
+   "url": "https://www.siliconcontinent.com/p/why-desk-jobs-survive-and-amodei",
+   "medium": "substack",
+   "date": "2026-04-24",
+   "about": "Luis Garicano, siliconcontinent.com"
+  },
+  {
+   "id": "c_742d45bed3e4",
+   "title": "Como sobreviver ao SaaSpocalypse? Investidores e fundadores opinam",
+   "url": "https://startups.com.br/negocios/saas/como-sobreviver-ao-saaspocalypse-investidores-e-fundadores-opinam/",
+   "medium": "press",
+   "date": "2026-04-17",
+   "about": "Guta Tolmasquim, startups.com.br"
+  },
+  {
+   "id": "c_d590826e6029",
+   "title": "The road from $4M to $5M ARR",
+   "url": "https://blog.tally.so/the-road-from-4m-to-5m-arr/",
+   "medium": "blog",
+   "date": "2026-04-15",
+   "about": "Marie Martens, blog.tally.so"
+  },
+  {
+   "id": "c_2aabbc725c1f",
+   "title": "Generative AI and Entrepreneurship",
+   "url": "https://conference.nber.org/conf_papers/f232872.pdf",
+   "medium": "paper",
+   "date": "2026-04-14",
+   "about": "Elena Simintzi, conference.nber.org"
+  },
+  {
+   "id": "c_8cf4dd3a5d4b",
+   "title": "Everyone Has AI. Which Firms Are Going to Win?",
+   "url": "https://aiinstitute.hbs.edu/everyone-has-ai-which-firms-are-going-to-win/",
+   "medium": "official",
+   "date": "2026-04-07",
+   "about": "Hyunjin Kim, aiinstitute.hbs.edu"
+  },
+  {
+   "id": "c_f5fa6120b432",
+   "title": "I’m a VC who bets on AI. What keeps me up at night isn’t the idea of these companies failing, quite the opposite",
+   "url": "https://fortune.com/2026/04/05/vc-ai-investing-saaspocalypse-emerging-markets-africa-novitske/",
+   "medium": "press",
+   "date": "2026-04-05",
+   "about": "Lexi Novitske, fortune.com"
+  },
+  {
+   "id": "c_e427fa6f9cc9",
+   "title": "Generative AI Use in Entrepreneurship: An Integrative Review and an Empowerment-Entrapment Framework",
+   "url": "https://arxiv.org/abs/2604.02567",
+   "medium": "paper",
+   "date": "2026-04-02",
+   "about": "Jackson G. Lu, arxiv.org"
+  },
+  {
+   "id": "c_300beb4c3b86",
+   "title": "The SaaSpocalypse Won't Kill SaaS",
+   "url": "https://julien.danjou.info/blog/the-saaspocalypse-wont-kill-saas/",
+   "medium": "blog",
+   "date": "2026-03-31",
+   "about": "Julien Danjou, julien.danjou.info"
+  },
+  {
+   "id": "c_59b752eadc04",
+   "title": "The bespoke software revolution? I'm not buying it.",
+   "url": "https://world.hey.com/jason/the-bespoke-software-revolution-i-m-not-buying-it-4bfad9ec",
+   "medium": "blog",
+   "date": "2026-03-20",
+   "about": "Jason Fried, world.hey.com"
+  },
+  {
+   "id": "c_bea750ca5d3f",
+   "title": "Premium: The Hater's Guide To The SaaSpocalypse",
+   "url": "https://www.wheresyoured.at/hatersguide-saas/",
+   "medium": "newsletter",
+   "date": "2026-03-13",
+   "about": "Ed Zitron, wheresyoured.at"
+  },
+  {
+   "id": "c_1844c623c0dc",
+   "title": "Data Is the Only Moat",
+   "url": "https://thebootstrappedfounder.com/data-is-the-only-moat/",
+   "medium": "blog",
+   "date": "2026-03-13",
+   "about": "Arvid Kahl, thebootstrappedfounder.com"
+  },
+  {
+   "id": "c_648eec81917f",
+   "title": "Is AI destroying SaaS?",
+   "url": "https://www.cityam.com/is-ai-destroying-saas/",
+   "medium": "press",
+   "date": "2026-03-10",
+   "about": "Shamillah Bankiya, cityam.com"
+  },
+  {
+   "id": "c_46b7bc95f9c9",
+   "title": "Sequoia’s Julien Bek: the next trillion-dollar company will be a software business masquerading as a services firm",
+   "url": "https://tbpn-digest.vercel.app/story/2026-03-09/sequoias-julien-bek-the-next-trillion-dollar-company-will-be-a-software-business-masquerading-as-a-services-firm",
+   "medium": "podcast",
+   "date": "2026-03-09",
+   "about": "Julien Bek, tbpn-digest.vercel.app"
+  },
+  {
+   "id": "c_c44fb352395e",
+   "title": "Beyond vibe coding: crossing the chasm to enterprise-grade AI apps",
+   "url": "https://www.dawncapital.com/content-hub/beyond-vibe-coding-crossing-the-chasm-to-enterprise-grade-ai-apps",
+   "medium": "blog",
+   "date": "2026-03-05",
+   "about": "Shamillah Bankiya, dawncapital.com"
+  },
+  {
+   "id": "c_859e3d9dd216",
+   "title": "Services: The New Software",
+   "url": "https://sequoiacap.com/article/services-the-new-software/",
+   "medium": "company",
+   "date": "2026-03-05",
+   "about": "Julien Bek, Sequoia Capital, sequoiacap.com"
+  },
+  {
+   "id": "c_234a225888f4",
+   "title": "Will Claude Code ruin our team?",
+   "url": "https://justinjackson.ca/claude-code-ruin",
+   "medium": "blog",
+   "date": "2026-03-04",
+   "about": "Justin Jackson, justinjackson.ca"
+  },
+  {
+   "id": "c_602cca830848",
+   "title": "7 reasons why self-service SaaS is the hardest thing I've ever built",
+   "url": "https://www.melissakwan.com/p/why-self-service-saas-is-hard",
+   "medium": "substack",
+   "date": "2026-03-03",
+   "about": "Melissa Kwan, melissakwan.com"
+  },
+  {
+   "id": "c_6feea1cf4d68",
+   "title": "Taking stock of the SaaSpocalypse",
+   "url": "https://foundationcapital.com/taking-stock-of-the-saaspocalypse/",
+   "medium": "blog",
+   "date": "2026-02-28",
+   "about": "Ashu Garg, foundationcapital.com"
+  },
+  {
+   "id": "c_610f78e2c710",
+   "title": "AI Killed My SaaS",
+   "url": "https://writing.pointnine.com/p/ai-killed-my-saas",
+   "medium": "substack",
+   "date": "2026-02-27",
+   "about": "Christoph Janz, writing.pointnine.com"
+  },
+  {
+   "id": "c_66ac31d272e2",
+   "title": "Why the “SaaSapocalypse” Shows Africa Must Own the AI Application Layer",
+   "url": "https://launchbaseafrica.com/2026/02/18/why-the-saasapocalypse-shows-africa-must-own-the-ai-application-layer/",
+   "medium": "press",
+   "date": "2026-02-18",
+   "about": "Amadou Daffe, launchbaseafrica.com"
+  },
+  {
+   "id": "c_f4d7d2699ec3",
+   "title": "The Data Job isn't Dying Because the Trust Problem is Exploding",
+   "url": "https://lg.substack.com/p/the-data-job-isnt-dying-because-the",
+   "medium": "substack",
+   "date": "2026-02-17",
+   "about": "Julie Zhuo, lg.substack.com"
+  },
+  {
+   "id": "c_85b8aca93332",
+   "title": "You can’t vibe code a business",
+   "url": "https://www.melissakwan.com/p/you-cant-vibe-code-a-business",
+   "medium": "substack",
+   "date": "2026-02-17",
+   "about": "Melissa Kwan, melissakwan.com"
+  },
+  {
+   "id": "c_d6babd079b47",
+   "title": "The Final Bottleneck",
+   "url": "https://lucumr.pocoo.org/2026/2/13/the-final-bottleneck/",
+   "medium": "blog",
+   "date": "2026-02-13",
+   "about": "Armin Ronacher, lucumr.pocoo.org"
+  },
+  {
+   "id": "c_ae68955814d7",
+   "title": "The Two-slice Team",
+   "url": "https://every.to/chain-of-thought/the-two-slice-team",
+   "medium": "newsletter",
+   "date": "2026-02-13",
+   "about": "Dan Shipper, every.to"
+  },
+  {
+   "id": "c_26a62886a73f",
+   "title": "Clouded Judgement 2.13.26 - Build vs Buy",
+   "url": "https://cloudedjudgement.substack.com/p/clouded-judgement-21326-build-vs",
+   "medium": "substack",
+   "date": "2026-02-13",
+   "about": "Jamin Ball, cloudedjudgement.substack.com"
+  },
+  {
+   "id": "c_8e4e030b9aaa",
+   "title": "Generative AI is changing how startups scale",
+   "url": "https://www.kenan-flagler.unc.edu/news/generative-ai-is-changing-how-startups-scale/",
+   "medium": "official",
+   "date": "2026-02-12",
+   "about": "Elena Simintzi, kenan-flagler.unc.edu"
+  },
+  {
+   "id": "c_8d90a9f9e598",
+   "title": "From Global Tools to Local Intelligence: Why Africa Must Own Its AI Application Layer",
+   "url": "https://aijourn.com/?p=485999",
+   "medium": "press",
+   "date": "2026-02-10",
+   "about": "Amadou Daffe, aijourn.com"
+  },
+  {
+   "id": "c_765093b3466b",
+   "title": "The SaaSacre of 2026",
+   "url": "https://nextbigteng.substack.com/p/the-saasacre-of-2026",
+   "medium": "substack",
+   "date": "2026-02-07",
+   "about": "Janelle Teng Wade, nextbigteng.substack.com"
+  },
+  {
+   "id": "c_9a19b608385d",
+   "title": "Clouded Judgement 2.6.26 - Software Is Dead...Again...For Real this Time...Maybe?",
+   "url": "https://cloudedjudgement.substack.com/p/clouded-judgement-2626-software-is",
+   "medium": "substack",
+   "date": "2026-02-06",
+   "about": "Jamin Ball, cloudedjudgement.substack.com"
+  },
+  {
+   "id": "c_5cb60e3a2e70",
+   "title": "Death of Software. Nah.",
+   "url": "https://a16z.com/death-of-software-nah/",
+   "medium": "blog",
+   "date": "2026-02-06",
+   "about": "Steven Sinofsky, a16z.com"
+  },
+  {
+   "id": "c_d1d12d708943",
+   "title": "'More marketing than engineering': Zoho's Sridhar Vembu on why SaaS is cracking under AI",
+   "url": "https://www.businesstoday.in/technology/story/more-marketing-than-engineering-zohos-sridhar-vembu-on-why-saas-is-cracking-under-ai-514569-2026-02-04",
+   "medium": "press",
+   "date": "2026-02-04",
+   "about": "Sridhar Vembu, businesstoday.in"
+  },
+  {
+   "id": "c_d0748fe7e561",
+   "title": "Code is cheap. Show me the talk.",
+   "url": "https://nadh.in/blog/code-is-cheap/",
+   "medium": "blog",
+   "date": "2026-01-30",
+   "about": "Kailash Nadh, nadh.in"
+  },
+  {
+   "id": "c_fe25f5f4d8d3",
+   "title": "Management as AI superpower",
+   "url": "https://www.oneusefulthing.org/p/management-as-ai-superpower",
+   "medium": "substack",
+   "date": "2026-01-27",
+   "about": "Ethan Mollick, oneusefulthing.org"
+  },
+  {
+   "id": "c_6f2a2dc7d28a",
+   "title": "Des Traynor (Intercom): How we rebuilt the company for the AI era",
+   "url": "https://shows.acast.com/pigment-perspectives/episodes/des-traynor-intercom-pivot-for-the-ai-era",
+   "medium": "podcast",
+   "date": "2026-01-14",
+   "about": "Des Traynor, shows.acast.com"
+  },
+  {
+   "id": "c_6cf155c81972",
+   "title": "‘Machine looms have arrived’: Zoho’s Sridhar Vembu on AI transforming software development",
+   "url": "https://www.businesstoday.in/technology/news/story/machine-looms-have-arrived-zohos-sridhar-vembu-on-ai-transforming-software-development-510054-2026-01-08",
+   "medium": "press",
+   "date": "2026-01-08",
+   "about": "Sridhar Vembu, businesstoday.in"
+  },
+  {
+   "id": "c_586a0b9e4d01",
+   "title": "Claude Code and What Comes Next",
+   "url": "https://www.oneusefulthing.org/p/claude-code-and-what-comes-next",
+   "medium": "substack",
+   "date": "2026-01-07",
+   "about": "Ethan Mollick, oneusefulthing.org"
+  },
+  {
+   "id": "c_21af1d47e886",
+   "title": "Vibe Coding Won’t Kill SaaS",
+   "url": "https://thebootstrappedfounder.com/vibe-coding-wont-kill-saas/",
+   "medium": "blog",
+   "date": "2025-12-12",
+   "about": "Arvid Kahl, thebootstrappedfounder.com"
+  },
+  {
+   "id": "c_0f36993731e2",
+   "title": "Clouded Judgement 12.12.25 - Long Live Systems of Record",
+   "url": "https://cloudedjudgement.substack.com/p/clouded-judgement-121225-long-live",
+   "medium": "substack",
+   "date": "2025-12-12",
+   "about": "Jamin Ball, cloudedjudgement.substack.com"
+  },
+  {
+   "id": "c_d0f2fcb57af0",
+   "title": "Roadmap: Reinventing IT services in the age of AI",
+   "url": "https://www.bvp.com/atlas/roadmap-reinventing-indias-it-sector-with-ai-services",
+   "medium": "report",
+   "date": "2025-10-28",
+   "about": "Nithin Kaimal, bvp.com"
+  },
+  {
+   "id": "c_f0400d6f3e41",
+   "title": "Des Traynor on reinventing Intercom twice and how to avoid force-feeding users \"foie gras\" features",
+   "url": "https://cheekypint.substack.com/p/des-traynor-on-reinventing-intercom",
+   "medium": "podcast",
+   "date": "2025-09-24",
+   "about": "Des Traynor, cheekypint.substack.com"
+  },
+  {
+   "id": "c_5dcd2d84a483",
+   "title": "\"I achieved the Holy Grail: I built software that builds software\"",
+   "url": "https://www.calcalistech.com/ctechnews/article/y0kdgmw7a",
+   "medium": "press",
+   "date": "2025-08-24",
+   "about": "Maor Shlomo, calcalistech.com"
+  },
+  {
+   "id": "c_0c6f090bdd33",
+   "title": "Private equity roll-up strategies for AI, with Nathan Benaich",
+   "url": "https://feeds.buzzsprout.com/2261452/episodes/17636889-077-private-equity-roll-up-strategies-for-ai-with-nathan-benaich",
+   "medium": "podcast",
+   "date": "2025-08-08",
+   "about": "Nathan Benaich, feeds.buzzsprout.com"
+  },
+  {
+   "id": "c_37448bf9115a",
+   "title": "Services are the next software: Why the AI revolution will look different than you think",
+   "url": "https://www.calcalistech.com/ctechnews/article/s1g5bt2vgg",
+   "medium": "press",
+   "date": "2025-08-04",
+   "about": "Lotan Levkowitz, calcalistech.com"
+  },
+  {
+   "id": "c_2e63a591dd4a",
+   "title": "I want to eliminate my own job",
+   "url": "https://www.elenaverna.com/p/i-want-to-eliminate-my-own-job",
+   "medium": "substack",
+   "date": "2025-08-01",
+   "about": "Elena Verna, elenaverna.com"
+  },
+  {
+   "id": "c_bbdf08ab9cfe",
+   "title": "Solo founder, $80M exit, 6 months: The Base44 bootstrapped startup success story | Maor Shlomo",
+   "url": "https://www.lennysnewsletter.com/p/the-base44-bootstrapped-startup-success-story-maor-shlomo",
+   "medium": "podcast",
+   "date": "2025-07-06",
+   "about": "Maor Shlomo, lennysnewsletter.com"
+  },
+  {
+   "id": "c_990a8bc87d1c",
+   "title": "The $4.6T Services-as-Software opportunity: Lessons from the first year",
+   "url": "https://foundationcapital.com/the-4-6t-service-as-software-opportunity-lessons-from-year-one/",
+   "medium": "blog",
+   "date": "2025-07-03",
+   "about": "Ashu Garg, foundationcapital.com"
+  },
+  {
+   "id": "c_f9cdf34a3b19",
+   "title": "The rise of the AI-native employee",
+   "url": "https://www.elenaverna.com/p/the-rise-of-the-ai-native-employee",
+   "medium": "substack",
+   "date": "2025-06-28",
+   "about": "Elena Verna, elenaverna.com"
+  },
+  {
+   "id": "c_1420b9ea28a4",
+   "title": "The AI rollup mirage and the risk of repeating old mistakes",
+   "url": "https://press.airstreet.com/p/ai-rollup-mirage-technology-2025",
+   "medium": "substack",
+   "date": "2025-06-27",
+   "about": "Nathan Benaich, press.airstreet.com"
+  },
+  {
+   "id": "c_52e061db08d6",
+   "title": "From 2 to $3M ARR: How We Bootstrapped Tally With a Tiny Team",
+   "url": "https://blog.tally.so/from-2-to-3m-arr-how-we-bootstrapped-tally-with-a-tiny-team/",
+   "medium": "blog",
+   "date": "2025-06-10",
+   "about": "Marie Martens, blog.tally.so"
+  },
+  {
+   "id": "c_299dec478946",
+   "title": "No, AI Won't Turn Everyone Into App Developers",
+   "url": "https://justinjackson.ca/ai-app-devs",
+   "medium": "blog",
+   "date": "2025-06-09",
+   "about": "Justin Jackson, justinjackson.ca"
+  },
+  {
+   "id": "c_02a0836f8074",
+   "title": "AI is a Threat to SaaS Multiples",
+   "url": "https://thebootstrappedfounder.com/ai-is-a-threat-to-saas-multiples/",
+   "medium": "blog",
+   "date": "2025-06-06",
+   "about": "Arvid Kahl, thebootstrappedfounder.com"
+  },
+  {
+   "id": "c_3bb5f3bd4e10",
+   "title": "Humans as 'luxury goods' in the age of AI",
+   "url": "https://platforms.substack.com/p/humans-as-luxury-goods-in-the-age",
+   "medium": "substack",
+   "date": "2025-04-27",
+   "about": "Sangeet Paul Choudary, platforms.substack.com"
+  },
+  {
+   "id": "c_c45d1b2b3e4c",
+   "title": "Vibe-coding and the future of software agencies",
+   "url": "https://www.dawncapital.com/content-hub/vibe-coding-and-the-future-of-software-agencies",
+   "medium": "blog",
+   "date": "2025-04-22",
+   "about": "Shamillah Bankiya, dawncapital.com"
+  },
+  {
+   "id": "c_a0aad677773f",
+   "title": "The vibe coding paradox",
+   "url": "https://platforms.substack.com/p/the-vibe-coding-paradox",
+   "medium": "substack",
+   "date": "2025-04-20",
+   "about": "Sangeet Paul Choudary, platforms.substack.com"
+  },
+  {
+   "id": "c_d4bba49b2626",
+   "title": "AI agents as 'first-class citizens' in software development",
+   "url": "https://nextbigteng.substack.com/p/ai-agents-as-first-class-citizens-in-software-development",
+   "medium": "substack",
+   "date": "2025-04-04",
+   "about": "Janelle Teng Wade, nextbigteng.substack.com"
+  },
+  {
+   "id": "c_b480474f9476",
+   "title": "Those shutting down Salesforce and Workday rumors from Klarna...no, we didn't replace SaaS with an LLM, admits CEO Sebastian Siemiatkowski",
+   "url": "https://www.diginomica.com/those-shutting-down-salesforce-and-workday-rumors-klarna-no-we-didnt-replace-saas-llm-admits-ceo",
+   "medium": "press",
+   "date": "2025-03-07",
+   "about": "Sebastian Siemiatkowski, diginomica.com"
+  },
+  {
+   "id": "c_f3d2a509f4ab",
+   "title": "Klarna CEO doubts that other companies will replace Salesforce with AI | TechCrunch",
+   "url": "https://techcrunch.com/2025/03/04/klarna-ceo-doubts-that-other-companies-will-replace-salesforce-with-ai",
+   "medium": "press",
+   "date": "2025-03-04",
+   "about": "Sebastian Siemiatkowski, TechCrunch, techcrunch.com"
+  },
+  {
+   "id": "c_33dddba0ad21",
+   "title": "AI isn't going to build your startup",
+   "url": "https://justinjackson.ca/ai-build-saas",
+   "medium": "blog",
+   "date": "2025-02-14",
+   "about": "Justin Jackson, justinjackson.ca"
+  },
+  {
+   "id": "c_29e0da69c46d",
+   "title": "My minimal solo founder setup with 100% automation and 99% profit margins",
+   "url": "https://levels.io/minimal-solo-founder-100-automation",
+   "medium": "blog",
+   "date": "2024-11-22",
+   "about": "Pieter Levels, levels.io"
+  },
+  {
+   "id": "c_71abebfdde58",
+   "title": "Thinking through the future for LLM companies... and what this means for B2B AI startups",
+   "url": "https://www.sarahtavel.com/p/thinking-through-the-future-for-llm",
+   "medium": "substack",
+   "date": "2024-09-26",
+   "about": "Sarah Tavel, sarahtavel.com"
+  },
+  {
+   "id": "c_d0f9633d425a",
+   "title": "Generative AI is not going to build your engineering team for you",
+   "url": "https://charity.wtf/p/generative-ai-is-not-going-to-build-your-engineering-team-for-you",
+   "medium": "substack",
+   "date": "2024-06-10",
+   "about": "Charity Majors, charity.wtf"
+  },
+  {
+   "id": "c_16c41ad1eecb",
+   "title": "Café, código e papo em Stanford: decifrando o estado de SaaS e IA",
+   "url": "https://startups.com.br/artigo/cafe-codigo-e-papo-em-stanford-decifrando-o-estado-de-saas-e-ia/",
+   "medium": "press",
+   "date": "2024-04-10",
+   "about": "Guta Tolmasquim, startups.com.br"
+  },
+  {
+   "id": "c_a11cd68ee9f0",
+   "title": "Gen AI field experiment shows mixed results in helping small businesses grow",
+   "url": "https://newsroom.haas.berkeley.edu/?p=33596",
+   "medium": "official",
+   "date": "2024-04-02",
+   "about": "Rembrand Koning, newsroom.haas.berkeley.edu"
+  },
+  {
+   "id": "c_b9576d9518fd",
+   "title": "My strategy to survive the generative AI era as an indie developer",
+   "url": "https://www.devas.life/im-trying-to-sell-my-productive-vibes/",
+   "medium": "blog",
+   "date": "2024-02-02",
+   "about": "Takuya Matsuyama, devas.life"
+  },
+  {
+   "id": "c_cea034ff97fc",
+   "title": "AI startups: Sell work, not software",
+   "url": "https://www.sarahtavel.com/p/ai-startups-sell-work-not-software",
+   "medium": "substack",
+   "date": "2023-08-21",
+   "about": "Sarah Tavel, sarahtavel.com"
+  },
+  {
+   "id": "c_fcd4bb246773",
+   "title": "This time, it feels different",
+   "url": "https://nadh.in/blog/this-time-it-feels-different/",
+   "medium": "blog",
+   "date": "2023-05-13",
+   "about": "Kailash Nadh, nadh.in"
+  },
+  {
+   "id": "c_5b5ff32a6f51",
+   "title": "Artificial Intelligence and the Rise of Independent Work",
+   "url": "https://www.mercatus.org/media/186761/download",
+   "medium": "paper",
+   "date": null,
+   "about": "Liya Palagashvili, mercatus.org"
+  },
+  {
+   "id": "c_1d7f745ab159",
+   "title": "The Vanishing Advantage of Specialization: AI, Knowledge Utilization, and the Boundary of the Firm",
+   "url": "https://www.brookings.edu/wp-content/uploads/2026/09/4b_Garicano.pdf",
+   "medium": "paper",
+   "date": null,
+   "about": "Luis Garicano, brookings.edu"
+  }
+ ]
+}

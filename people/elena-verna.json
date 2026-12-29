@@ -1,0 +1,74 @@
+{
+ "id": "p_elena-verna",
+ "slug": "elena-verna",
+ "name": "Elena Verna",
+ "role": "Growth operator and writer, has held a leadership role at Lovable",
+ "orgs": [
+  {
+   "id": "o_elena-s-growth-scoop",
+   "slug": "elena-s-growth-scoop",
+   "name": "Elena's Growth Scoop"
+  }
+ ],
+ "country": null,
+ "kind": "operator",
+ "stance": "$80M ARR in just 7 months. With ~35 people. That’s not a typo. That’s the new normal - if you’re AI-native.",
+ "why": "She describes from the inside how a fast-growing AI company works with very few people.",
+ "roleSource": "https://www.elenaverna.com/about",
+ "publishes": [
+  {
+   "medium": "substack",
+   "url": "https://www.elenaverna.com/"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_4e7a05893ed7",
+     "title": "The Mom-and-Pop SaaS era has arrived",
+     "url": "https://www.elenaverna.com/p/the-mom-and-pop-saas-era-has-arrived",
+     "medium": "substack",
+     "date": "2026-06-18"
+    },
+    {
+     "id": "c_2e63a591dd4a",
+     "title": "I want to eliminate my own job",
+     "url": "https://www.elenaverna.com/p/i-want-to-eliminate-my-own-job",
+     "medium": "substack",
+     "date": "2025-08-01"
+    },
+    {
+     "id": "c_f9cdf34a3b19",
+     "title": "The rise of the AI-native employee",
+     "url": "https://www.elenaverna.com/p/the-rise-of-the-ai-native-employee",
+     "medium": "substack",
+     "date": "2025-06-28"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "How much of building a company stays with people?",
+   "low": "Very little",
+   "high": "The essential part",
+   "value": 0,
+   "quote": "That’s the real shift that’s happening: not AI replacing humans, but AI replacing people who choose to keep doing the work AI can replace.",
+   "why": "Humans stay, but only outside the tasks AI can take.",
+   "content": "c_2e63a591dd4a"
+  },
+  {
+   "question": "Can one person or a tiny team build a large company?",
+   "low": "No",
+   "high": "Yes",
+   "value": 2,
+   "quote": "$80M ARR in just 7 months. With ~35 people. That’s not a typo. That’s the new normal - if you’re AI-native.",
+   "why": "A very small team with large revenue is called the new normal.",
+   "content": "c_f9cdf34a3b19"
+  }
+ ]
+}

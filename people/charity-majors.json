@@ -1,0 +1,65 @@
+{
+ "id": "p_charity-majors",
+ "slug": "charity-majors",
+ "name": "Charity Majors",
+ "role": "Co-founder and CTO",
+ "orgs": [
+  {
+   "id": "o_honeycomb",
+   "slug": "honeycomb",
+   "name": "Honeycomb"
+  }
+ ],
+ "country": null,
+ "kind": "founder",
+ "stance": "My money’s on humans for a good long time when it comes to creativity, inspiration, leaps of logic, and a lot of other things",
+ "why": "An engineer and founder who takes both the AI enthusiasts and the sceptics seriously.",
+ "roleSource": "https://www.honeycomb.io/teammember/charity-majors",
+ "publishes": [
+  {
+   "medium": "substack",
+   "url": "https://charity.wtf/"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_e12724fda620",
+     "title": "AI demands more engineering discipline. Not less",
+     "url": "https://charity.wtf/p/ai-demands-more-engineering-discipline",
+     "medium": "substack",
+     "date": "2026-06-15"
+    },
+    {
+     "id": "c_a0447fb8e94c",
+     "title": "AI enthusiasts are in a race against time, AI skeptics are in a race against entropy",
+     "url": "https://charity.wtf/p/ai-enthusiasts-are-in-a-race-against",
+     "medium": "substack",
+     "date": "2026-06-02"
+    },
+    {
+     "id": "c_d0f9633d425a",
+     "title": "Generative AI is not going to build your engineering team for you",
+     "url": "https://charity.wtf/p/generative-ai-is-not-going-to-build-your-engineering-team-for-you",
+     "medium": "substack",
+     "date": "2024-06-10"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "How much of building a company stays with people?",
+   "low": "Very little",
+   "high": "The essential part",
+   "value": 1,
+   "quote": "My money’s on humans for a good long time when it comes to creativity, inspiration, leaps of logic, and a lot of other things",
+   "why": "Creativity and leaps of logic are expected to stay human.",
+   "content": "c_e12724fda620"
+  }
+ ]
+}

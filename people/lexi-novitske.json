@@ -1,0 +1,53 @@
+{
+ "id": "p_lexi-novitske",
+ "slug": "lexi-novitske",
+ "name": "Lexi Novitske",
+ "role": "General Partner",
+ "orgs": [
+  {
+   "id": "o_norrsken22",
+   "slug": "norrsken22",
+   "name": "Norrsken22"
+  }
+ ],
+ "country": "Nigeria",
+ "kind": "investor",
+ "stance": "It’s that AI as a technology will succeed so much that it makes the business models of the companies I back completely irrelevant.",
+ "why": "She brings an African growth investor’s view to a debate held mostly in the United States.",
+ "roleSource": "https://www.norrsken22.com/team",
+ "publishes": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_30b722c5b04f",
+     "title": "Africa's start-ups are building on Chinese AI",
+     "url": "https://techcentral.co.za/tcs-lexi-novitske-norrsken22-chinese-ai/286444/",
+     "medium": "press",
+     "date": "2026-09-23"
+    },
+    {
+     "id": "c_f5fa6120b432",
+     "title": "I’m a VC who bets on AI. What keeps me up at night isn’t the idea of these companies failing, quite the opposite",
+     "url": "https://fortune.com/2026/04/05/vc-ai-investing-saaspocalypse-emerging-markets-africa-novitske/",
+     "medium": "press",
+     "date": "2026-04-05"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": -1,
+   "quote": "It’s that AI as a technology will succeed so much that it makes the business models of the companies I back completely irrelevant.",
+   "why": "The success of AI is named as the main threat to existing software business models.",
+   "content": "c_f5fa6120b432"
+  }
+ ]
+}

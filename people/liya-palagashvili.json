@@ -1,0 +1,60 @@
+{
+ "id": "p_liya-palagashvili",
+ "slug": "liya-palagashvili",
+ "name": "Liya Palagashvili",
+ "role": "Senior Research Fellow",
+ "orgs": [
+  {
+   "id": "o_mercatus-center-george-mason-university",
+   "slug": "mercatus-center-george-mason-university",
+   "name": "Mercatus Center, George Mason University"
+  }
+ ],
+ "country": "United States",
+ "kind": "researcher",
+ "stance": "AI may be lowering the cost of working independently rather than",
+ "why": "She tracks one-person businesses in official data and says clearly what the evidence cannot prove.",
+ "roleSource": "https://www.hoover.org/research/ai-powered-business-formation",
+ "publishes": [],
+ "contents": [
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_5b5ff32a6f51",
+     "title": "Artificial Intelligence and the Rise of Independent Work",
+     "url": "https://www.mercatus.org/media/186761/download",
+     "medium": "paper",
+     "date": null
+    }
+   ]
+  },
+  {
+   "medium": "podcast",
+   "mediumName": "Podcast",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_770d6659ee4c",
+     "title": "AI-Powered Business Formation",
+     "url": "https://www.hoover.org/research/ai-powered-business-formation",
+     "medium": "podcast",
+     "date": "2026-08-05"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Can one person or a tiny team build a large company?",
+   "low": "No",
+   "high": "Yes",
+   "value": 1,
+   "quote": "AI may be lowering the cost of working independently rather than",
+   "why": "One person can more easily run a business, with no claim about large companies.",
+   "content": "c_770d6659ee4c"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "p_sangeet-paul-choudary",
+ "slug": "sangeet-paul-choudary",
+ "name": "Sangeet Paul Choudary",
+ "role": "Author of Reshuffle; Senior Fellow",
+ "orgs": [
+  {
+   "id": "o_university-of-california-berkeley",
+   "slug": "university-of-california-berkeley",
+   "name": "University of California, Berkeley"
+  }
+ ],
+ "country": null,
+ "kind": "researcher",
+ "stance": "What looks like a permanent human bottleneck may merely be the next temporary inefficiency.",
+ "why": "He attacks the comforting claim that human judgment is a safe place to stand.",
+ "roleSource": "https://platforms.substack.com/about",
+ "publishes": [
+  {
+   "medium": "substack",
+   "url": "https://platforms.substack.com"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 4,
+   "contents": [
+    {
+     "id": "c_7222b6a1d6a8",
+     "title": "How agents transform the workflow, the organization, and the competitive landscape",
+     "url": "https://platforms.substack.com/p/how-agents-transform-the-workflow",
+     "medium": "substack",
+     "date": "2026-08-30"
+    },
+    {
+     "id": "c_1d33892ead9b",
+     "title": "Scarcity and strategy - Misreading AI the way Hollywood misread streaming",
+     "url": "https://platforms.substack.com/p/scarcity-and-strategy-misreading",
+     "medium": "substack",
+     "date": "2026-08-09"
+    },
+    {
+     "id": "c_3bb5f3bd4e10",
+     "title": "Humans as 'luxury goods' in the age of AI",
+     "url": "https://platforms.substack.com/p/humans-as-luxury-goods-in-the-age",
+     "medium": "substack",
+     "date": "2025-04-27"
+    },
+    {
+     "id": "c_a0aad677773f",
+     "title": "The vibe coding paradox",
+     "url": "https://platforms.substack.com/p/the-vibe-coding-paradox",
+     "medium": "substack",
+     "date": "2025-04-20"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "How much of building a company stays with people?",
+   "low": "Very little",
+   "high": "The essential part",
+   "value": -1,
+   "quote": "What looks like a permanent human bottleneck may merely be the next temporary inefficiency.",
+   "why": "The human advantage in judgment is described as possibly temporary.",
+   "content": "c_1d33892ead9b"
+  }
+ ]
+}

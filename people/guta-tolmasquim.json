@@ -1,0 +1,62 @@
+{
+ "id": "p_guta-tolmasquim",
+ "slug": "guta-tolmasquim",
+ "name": "Guta Tolmasquim",
+ "role": "Founder and CEO",
+ "orgs": [
+  {
+   "id": "o_purple-metrics",
+   "slug": "purple-metrics",
+   "name": "Purple Metrics"
+  }
+ ],
+ "country": "Brazil",
+ "kind": "founder",
+ "stance": "deixando o humano mais para um papel de editor",
+ "why": "A Brazilian software founder who says a tool that leaves the work to the employee will not last.",
+ "roleSource": "https://startups.com.br/negocios/saas/como-sobreviver-ao-saaspocalypse-investidores-e-fundadores-opinam/",
+ "publishes": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_742d45bed3e4",
+     "title": "Como sobreviver ao SaaSpocalypse? Investidores e fundadores opinam",
+     "url": "https://startups.com.br/negocios/saas/como-sobreviver-ao-saaspocalypse-investidores-e-fundadores-opinam/",
+     "medium": "press",
+     "date": "2026-04-17"
+    },
+    {
+     "id": "c_16c41ad1eecb",
+     "title": "Café, código e papo em Stanford: decifrando o estado de SaaS e IA",
+     "url": "https://startups.com.br/artigo/cafe-codigo-e-papo-em-stanford-decifrando-o-estado-de-saas-e-ia/",
+     "medium": "press",
+     "date": "2024-04-10"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": -1,
+   "quote": "não será possível “sobreviver” ao tal apocalypse do SaaS se o software ficar apenas como uma ferramenta que se abre",
+   "why": "Software that stays a simple tool is not expected to survive.",
+   "content": "c_742d45bed3e4"
+  },
+  {
+   "question": "How much of building a company stays with people?",
+   "low": "Very little",
+   "high": "The essential part",
+   "value": -1,
+   "quote": "deixando o humano mais para um papel de editor",
+   "why": "The person's part shrinks to editing.",
+   "content": "c_742d45bed3e4"
+  }
+ ]
+}

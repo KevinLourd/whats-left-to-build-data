@@ -1,0 +1,32 @@
+{
+ "id": "c_d77240bc7e8e",
+ "title": "Prompted to Start: How Generative AI is Transforming Entrepreneurship (November 2026 version)",
+ "url": "https://www.aeaweb.org/conference/2027/program/paper/ka2BYz3G",
+ "medium": "paper",
+ "date": "2026-11-26",
+ "host": "aeaweb.org",
+ "mediumName": "Paper",
+ "authors": [],
+ "people": [
+  {
+   "id": "p_mariassunta-giannetti",
+   "slug": "mariassunta-giannetti",
+   "name": "Mariassunta Giannetti"
+  }
+ ],
+ "orgs": [
+  {
+   "id": "o_bena-bian-and-giannetti-working-paper",
+   "slug": "bena-bian-and-giannetti-working-paper",
+   "name": "Bena, Bian and Giannetti, working paper"
+  }
+ ],
+ "summary": "Later version of the same paper. Adds that founders bring more industry experience and stress technical skills over fundraising.",
+ "quote": "We conjecture that GenAI enables specialists to become entrepreneurs by automating support",
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

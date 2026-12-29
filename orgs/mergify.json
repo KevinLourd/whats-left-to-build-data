@@ -1,0 +1,47 @@
+{
+ "id": "o_mergify",
+ "slug": "mergify",
+ "name": "Mergify",
+ "kinds": [],
+ "domain": "mergify.com",
+ "country": null,
+ "people": [
+  {
+   "id": "p_julien-danjou",
+   "slug": "julien-danjou",
+   "name": "Julien Danjou",
+   "role": "CEO"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_543ceab1b50b",
+     "title": "Every Customer Gets the Same Software. That's Ending.",
+     "url": "https://julien.danjou.info/blog/every-customer-gets-the-same-software/",
+     "medium": "blog",
+     "date": "2026-09-08"
+    },
+    {
+     "id": "c_8436396d4568",
+     "title": "The Human Is the New Bottleneck",
+     "url": "https://julien.danjou.info/blog/the-human-is-the-new-bottleneck/",
+     "medium": "blog",
+     "date": "2026-08-04"
+    },
+    {
+     "id": "c_300beb4c3b86",
+     "title": "The SaaSpocalypse Won't Kill SaaS",
+     "url": "https://julien.danjou.info/blog/the-saaspocalypse-wont-kill-saas/",
+     "medium": "blog",
+     "date": "2026-03-31"
+    }
+   ]
+  }
+ ]
+}

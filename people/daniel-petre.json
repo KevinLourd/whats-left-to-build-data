@@ -1,0 +1,62 @@
+{
+ "id": "p_daniel-petre",
+ "slug": "daniel-petre",
+ "name": "Daniel Petre",
+ "role": "Co-founder and Partner Emeritus",
+ "orgs": [
+  {
+   "id": "o_airtree-ventures",
+   "slug": "airtree-ventures",
+   "name": "AirTree Ventures"
+  }
+ ],
+ "country": "Australia",
+ "kind": "investor",
+ "stance": "The term is overblown, but the underlying threat is real.",
+ "why": "He helped build an Australian venture firm and now says the moats of large SaaS companies were overrated.",
+ "roleSource": "https://www.forbes.com.au/news/innovation/australia-wont-win-the-ai-arms-race-we-dont-need-to/",
+ "publishes": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_fbab25849b51",
+     "title": "The ‘SaaSpocalypse’ Is Reshaping Venture Capital",
+     "url": "https://www.forbes.com.au/news/innovation/the-saaspocalypse-is-reshaping-venture-capital-australia-should-take-notice/",
+     "medium": "press",
+     "date": "2026-08-10"
+    },
+    {
+     "id": "c_9737277308d9",
+     "title": "Australia Can’t Compete With The US And China On AI",
+     "url": "https://www.forbes.com.au/news/innovation/australia-wont-win-the-ai-arms-race-we-dont-need-to/",
+     "medium": "press",
+     "date": "2026-07-27"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": -1,
+   "quote": "The term is overblown, but the underlying threat is real.",
+   "why": "The threat to SaaS is taken as real even though the word for it is called exaggerated.",
+   "content": "c_fbab25849b51"
+  },
+  {
+   "question": "Can one person or a tiny team build a large company?",
+   "low": "No",
+   "high": "Yes",
+   "value": 1,
+   "quote": "A three-person team with API access can spin up something that is competitive with a supposedly defensible incumbent in months, not years.",
+   "why": "A team of three is said to be able to challenge an incumbent within months.",
+   "content": "c_fbab25849b51"
+  }
+ ]
+}

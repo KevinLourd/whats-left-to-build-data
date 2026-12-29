@@ -1,0 +1,40 @@
+{
+ "id": "o_stockholm-school-of-economics",
+ "slug": "stockholm-school-of-economics",
+ "name": "Stockholm School of Economics",
+ "kinds": [],
+ "domain": "hhs.se",
+ "country": null,
+ "people": [
+  {
+   "id": "p_mariassunta-giannetti",
+   "slug": "mariassunta-giannetti",
+   "name": "Mariassunta Giannetti",
+   "role": "Researcher"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_d77240bc7e8e",
+     "title": "Prompted to Start: How Generative AI is Transforming Entrepreneurship (November 2026 version)",
+     "url": "https://www.aeaweb.org/conference/2027/program/paper/ka2BYz3G",
+     "medium": "paper",
+     "date": "2026-11-26"
+    },
+    {
+     "id": "c_b029aa3e151a",
+     "title": "Prompted to Start: How Generative AI is Transforming Entrepreneurship",
+     "url": "https://conference.nber.org/conf_papers/f238865.pdf",
+     "medium": "paper",
+     "date": "2026-07-08"
+    }
+   ]
+  }
+ ]
+}

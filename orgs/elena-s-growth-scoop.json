@@ -1,0 +1,47 @@
+{
+ "id": "o_elena-s-growth-scoop",
+ "slug": "elena-s-growth-scoop",
+ "name": "Elena's Growth Scoop",
+ "kinds": [],
+ "domain": "elenaverna.com",
+ "country": null,
+ "people": [
+  {
+   "id": "p_elena-verna",
+   "slug": "elena-verna",
+   "name": "Elena Verna",
+   "role": "Growth operator and writer, has held a leadership role at Lovable"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_4e7a05893ed7",
+     "title": "The Mom-and-Pop SaaS era has arrived",
+     "url": "https://www.elenaverna.com/p/the-mom-and-pop-saas-era-has-arrived",
+     "medium": "substack",
+     "date": "2026-06-18"
+    },
+    {
+     "id": "c_2e63a591dd4a",
+     "title": "I want to eliminate my own job",
+     "url": "https://www.elenaverna.com/p/i-want-to-eliminate-my-own-job",
+     "medium": "substack",
+     "date": "2025-08-01"
+    },
+    {
+     "id": "c_f9cdf34a3b19",
+     "title": "The rise of the AI-native employee",
+     "url": "https://www.elenaverna.com/p/the-rise-of-the-ai-native-employee",
+     "medium": "substack",
+     "date": "2025-06-28"
+    }
+   ]
+  }
+ ]
+}

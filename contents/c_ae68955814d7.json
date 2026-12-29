@@ -1,0 +1,26 @@
+{
+ "id": "c_ae68955814d7",
+ "title": "The Two-slice Team",
+ "url": "https://every.to/chain-of-thought/the-two-slice-team",
+ "medium": "newsletter",
+ "date": "2026-02-13",
+ "host": "every.to",
+ "mediumName": "Newsletter",
+ "authors": [],
+ "people": [
+  {
+   "id": "p_dan-shipper",
+   "slug": "dan-shipper",
+   "name": "Dan Shipper"
+  }
+ ],
+ "orgs": [],
+ "summary": "Each of the company's four software products is run by one person working with agents.",
+ "quote": "We have four software products, each run by a single person. Ninety-nine percent of our code is written by AI agents.",
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

@@ -1,0 +1,26 @@
+{
+ "id": "c_610f78e2c710",
+ "title": "AI Killed My SaaS",
+ "url": "https://writing.pointnine.com/p/ai-killed-my-saas",
+ "medium": "substack",
+ "date": "2026-02-27",
+ "host": "writing.pointnine.com",
+ "mediumName": "Substack",
+ "authors": [],
+ "people": [
+  {
+   "id": "p_christoph-janz",
+   "slug": "christoph-janz",
+   "name": "Christoph Janz"
+  }
+ ],
+ "orgs": [],
+ "summary": "Tells how a 43,800-line internal tool built with AI was replaced by plugging data sources straight into a coding agent.",
+ "quote": "I could probably get 90–95% of the value for about 10% of the effort.",
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

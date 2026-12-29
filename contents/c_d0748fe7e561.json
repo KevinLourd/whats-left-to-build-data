@@ -1,0 +1,26 @@
+{
+ "id": "c_d0748fe7e561",
+ "title": "Code is cheap. Show me the talk.",
+ "url": "https://nadh.in/blog/code-is-cheap/",
+ "medium": "blog",
+ "date": "2026-01-30",
+ "host": "nadh.in",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [
+  {
+   "id": "p_kailash-nadh",
+   "slug": "kailash-nadh",
+   "name": "Kailash Nadh"
+  }
+ ],
+ "orgs": [],
+ "summary": "AI has changed software work for good, and the ability to think and explain clearly is now worth more than code.",
+ "quote": "Software development, as it has been done for decades, is over.",
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

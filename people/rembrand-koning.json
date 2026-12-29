@@ -1,0 +1,53 @@
+{
+ "id": "p_rembrand-koning",
+ "slug": "rembrand-koning",
+ "name": "Rembrand Koning",
+ "role": "Associate Professor of Business Administration",
+ "orgs": [
+  {
+   "id": "o_harvard-business-school",
+   "slug": "harvard-business-school",
+   "name": "Harvard Business School"
+  }
+ ],
+ "country": "United States",
+ "kind": "researcher",
+ "stance": "they need roughly 20% to 30% fewer workers than non-AI startups, which really surprised us.",
+ "why": "He measures what AI does to startups with field experiments and company data.",
+ "roleSource": "https://www.hbs.edu/bigs/rembrand-koning-interview-lessons-from-ai-startups",
+ "publishes": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_6d70d6699ec8",
+     "title": "Lessons from the world of AI startups",
+     "url": "https://www.hbs.edu/bigs/rembrand-koning-interview-lessons-from-ai-startups",
+     "medium": "official",
+     "date": "2026-08-11"
+    },
+    {
+     "id": "c_a11cd68ee9f0",
+     "title": "Gen AI field experiment shows mixed results in helping small businesses grow",
+     "url": "https://newsroom.haas.berkeley.edu/?p=33596",
+     "medium": "official",
+     "date": "2024-04-02"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Can one person or a tiny team build a large company?",
+   "low": "No",
+   "high": "Yes",
+   "value": 1,
+   "quote": "they need roughly 20% to 30% fewer workers than non-AI startups, which really surprised us.",
+   "why": "AI-native startups are measured as smaller, not as one-person companies.",
+   "content": "c_6d70d6699ec8"
+  }
+ ]
+}

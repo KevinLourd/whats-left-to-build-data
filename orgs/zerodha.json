@@ -1,0 +1,40 @@
+{
+ "id": "o_zerodha",
+ "slug": "zerodha",
+ "name": "Zerodha",
+ "kinds": [],
+ "domain": "zerodha.com",
+ "country": null,
+ "people": [
+  {
+   "id": "p_kailash-nadh",
+   "slug": "kailash-nadh",
+   "name": "Kailash Nadh",
+   "role": "CTO"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_d0748fe7e561",
+     "title": "Code is cheap. Show me the talk.",
+     "url": "https://nadh.in/blog/code-is-cheap/",
+     "medium": "blog",
+     "date": "2026-01-30"
+    },
+    {
+     "id": "c_fcd4bb246773",
+     "title": "This time, it feels different",
+     "url": "https://nadh.in/blog/this-time-it-feels-different/",
+     "medium": "blog",
+     "date": "2023-05-13"
+    }
+   ]
+  }
+ ]
+}

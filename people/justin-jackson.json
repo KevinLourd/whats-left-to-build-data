@@ -1,0 +1,85 @@
+{
+ "id": "p_justin-jackson",
+ "slug": "justin-jackson",
+ "name": "Justin Jackson",
+ "role": "Co-founder",
+ "orgs": [
+  {
+   "id": "o_transistor-fm",
+   "slug": "transistor-fm",
+   "name": "Transistor.fm"
+  }
+ ],
+ "country": null,
+ "kind": "founder",
+ "stance": "Producing good software still requires skilled developers and product people",
+ "why": "The co-founder of a small profitable podcast host, he moved from doubt to building with AI and kept notes on it.",
+ "roleSource": "https://justinjackson.ca/about",
+ "publishes": [
+  {
+   "medium": "blog",
+   "url": "https://justinjackson.ca/articles"
+  },
+  {
+   "medium": "newsletter",
+   "url": "https://justinjackson.ca/newsletter"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 4,
+   "contents": [
+    {
+     "id": "c_7373b0ec8fdd",
+     "title": "The value of software in a Fable world",
+     "url": "https://justinjackson.ca/software-fable",
+     "medium": "blog",
+     "date": "2026-07-11"
+    },
+    {
+     "id": "c_234a225888f4",
+     "title": "Will Claude Code ruin our team?",
+     "url": "https://justinjackson.ca/claude-code-ruin",
+     "medium": "blog",
+     "date": "2026-03-04"
+    },
+    {
+     "id": "c_299dec478946",
+     "title": "No, AI Won't Turn Everyone Into App Developers",
+     "url": "https://justinjackson.ca/ai-app-devs",
+     "medium": "blog",
+     "date": "2025-06-09"
+    },
+    {
+     "id": "c_33dddba0ad21",
+     "title": "AI isn't going to build your startup",
+     "url": "https://justinjackson.ca/ai-build-saas",
+     "medium": "blog",
+     "date": "2025-02-14"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": 0,
+   "quote": "My guess is that people will still want to buy certain types of software and tools \"off-the-shelf.\"",
+   "why": "People keep buying some software, in a more crowded market.",
+   "content": "c_7373b0ec8fdd"
+  },
+  {
+   "question": "How much of building a company stays with people?",
+   "low": "Very little",
+   "high": "The essential part",
+   "value": 1,
+   "quote": "Producing good software still requires skilled developers and product people",
+   "why": "Skilled people are still required.",
+   "content": "c_33dddba0ad21"
+  }
+ ]
+}

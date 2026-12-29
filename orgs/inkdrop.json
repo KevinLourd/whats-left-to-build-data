@@ -1,0 +1,47 @@
+{
+ "id": "o_inkdrop",
+ "slug": "inkdrop",
+ "name": "Inkdrop",
+ "kinds": [],
+ "domain": "inkdrop.app",
+ "country": null,
+ "people": [
+  {
+   "id": "p_takuya-matsuyama",
+   "slug": "takuya-matsuyama",
+   "name": "Takuya Matsuyama",
+   "role": "Solo developer of Inkdrop"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_865a9af9c7bd",
+     "title": "How I automated my bookkeeping with AI and replaced the work I outsourced to an admin assistant",
+     "url": "https://www.devas.life/how-i-automated-my-bookkeeping-with-ai-and-replaced-the-work-i-outsourced-to-an-admin-assistant/",
+     "medium": "blog",
+     "date": "2026-11-26"
+    },
+    {
+     "id": "c_a272dc0961a8",
+     "title": "Conviction: What 1.5 years and one burnout taught me about coding with AI agents",
+     "url": "https://www.devas.life/conviction-what-1-5-years-and-one-burnout-taught-me-about-coding-with-ai-agents/",
+     "medium": "blog",
+     "date": "2026-08-09"
+    },
+    {
+     "id": "c_b9576d9518fd",
+     "title": "My strategy to survive the generative AI era as an indie developer",
+     "url": "https://www.devas.life/im-trying-to-sell-my-productive-vibes/",
+     "medium": "blog",
+     "date": "2024-02-02"
+    }
+   ]
+  }
+ ]
+}

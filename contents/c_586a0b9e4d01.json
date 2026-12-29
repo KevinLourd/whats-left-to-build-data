@@ -1,0 +1,26 @@
+{
+ "id": "c_586a0b9e4d01",
+ "title": "Claude Code and What Comes Next",
+ "url": "https://www.oneusefulthing.org/p/claude-code-and-what-comes-next",
+ "medium": "substack",
+ "date": "2026-01-07",
+ "host": "oneusefulthing.org",
+ "mediumName": "Substack",
+ "authors": [],
+ "people": [
+  {
+   "id": "p_ethan-mollick",
+   "slug": "ethan-mollick",
+   "name": "Ethan Mollick"
+  }
+ ],
+ "orgs": [],
+ "summary": "Describes a coding agent that invented and shipped a small online business after three questions, with fake marketing claims in it.",
+ "quote": "Without any further input, it then worked independently",
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

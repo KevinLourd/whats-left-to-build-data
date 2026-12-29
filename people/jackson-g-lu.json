@@ -1,0 +1,60 @@
+{
+ "id": "p_jackson-g-lu",
+ "slug": "jackson-g-lu",
+ "name": "Jackson G. Lu",
+ "role": "General Motors Professor of Management",
+ "orgs": [
+  {
+   "id": "o_mit-sloan-school-of-management",
+   "slug": "mit-sloan-school-of-management",
+   "name": "MIT Sloan School of Management"
+  }
+ ],
+ "country": "United States",
+ "kind": "researcher",
+ "stance": "retain human judgment when making important decisions.",
+ "why": "His review of 113 papers sets the gains of AI for founders beside the traps.",
+ "roleSource": "https://mitsloan.mit.edu/press/generative-ai-can-empower-entrepreneurs-also-entrap-them",
+ "publishes": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_869c12ad7df2",
+     "title": "Generative AI can empower entrepreneurs, but also entrap them",
+     "url": "https://mitsloan.mit.edu/press/generative-ai-can-empower-entrepreneurs-also-entrap-them",
+     "medium": "official",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_e427fa6f9cc9",
+     "title": "Generative AI Use in Entrepreneurship: An Integrative Review and an Empowerment-Entrapment Framework",
+     "url": "https://arxiv.org/abs/2604.02567",
+     "medium": "paper",
+     "date": "2026-04-02"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "How much of building a company stays with people?",
+   "low": "Very little",
+   "high": "The essential part",
+   "value": 1,
+   "quote": "retain human judgment when making important decisions.",
+   "why": "Founders are advised to keep important decisions for themselves.",
+   "content": "c_869c12ad7df2"
+  }
+ ]
+}

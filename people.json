@@ -1,0 +1,838 @@
+{
+ "schema": 1,
+ "count": 50,
+ "people": [
+  {
+   "id": "p_amadou-daffe",
+   "slug": "amadou-daffe",
+   "name": "Amadou Daffe",
+   "role": "Co-founder and CEO",
+   "orgs": [
+    {
+     "id": "o_gebeya",
+     "slug": "gebeya",
+     "name": "Gebeya"
+    }
+   ],
+   "country": "Ethiopia",
+   "kind": "founder",
+   "stance": "The future is not about software that you use. It is about agents that do.",
+   "contents": 2
+  },
+  {
+   "id": "p_april-dunford",
+   "slug": "april-dunford",
+   "name": "April Dunford",
+   "role": "Positioning consultant and author",
+   "orgs": [],
+   "country": "Canada",
+   "kind": "operator",
+   "stance": "a future in which at least some work is done by agents rather than humans",
+   "contents": 2
+  },
+  {
+   "id": "p_armin-ronacher",
+   "slug": "armin-ronacher",
+   "name": "Armin Ronacher",
+   "role": "Founder",
+   "orgs": [
+    {
+     "id": "o_earendil",
+     "slug": "earendil",
+     "name": "Earendil"
+    }
+   ],
+   "country": "Austria",
+   "kind": "founder",
+   "stance": "Bob might end up with a leaner and better company, but he might also end up alone with fewer and fewer customers and no business at all.",
+   "contents": 2
+  },
+  {
+   "id": "p_arvid-kahl",
+   "slug": "arvid-kahl",
+   "name": "Arvid Kahl",
+   "role": "Founder and writer, The Bootstrapped Founder",
+   "orgs": [
+    {
+     "id": "o_the-bootstrapped-founder",
+     "slug": "the-bootstrapped-founder",
+     "name": "The Bootstrapped Founder"
+    }
+   ],
+   "country": null,
+   "kind": "founder",
+   "stance": "Because it’s easy to vibe code a project, but it’s incredibly hard to vibe code a business.",
+   "contents": 3
+  },
+  {
+   "id": "p_ashu-garg",
+   "slug": "ashu-garg",
+   "name": "Ashu Garg",
+   "role": "General Partner",
+   "orgs": [
+    {
+     "id": "o_foundation-capital",
+     "slug": "foundation-capital",
+     "name": "Foundation Capital"
+    }
+   ],
+   "country": "United States",
+   "kind": "investor",
+   "stance": "Intelligence matters enormously, but so do context, judgment, trust, incentives, taste, relationships",
+   "contents": 3
+  },
+  {
+   "id": "p_benedict-evans",
+   "slug": "benedict-evans",
+   "name": "Benedict Evans",
+   "role": "Independent analyst",
+   "orgs": [],
+   "country": null,
+   "kind": "researcher",
+   "stance": "First of all, most people are not tool builders",
+   "contents": 2
+  },
+  {
+   "id": "p_charity-majors",
+   "slug": "charity-majors",
+   "name": "Charity Majors",
+   "role": "Co-founder and CTO",
+   "orgs": [
+    {
+     "id": "o_honeycomb",
+     "slug": "honeycomb",
+     "name": "Honeycomb"
+    }
+   ],
+   "country": null,
+   "kind": "founder",
+   "stance": "My money’s on humans for a good long time when it comes to creativity, inspiration, leaps of logic, and a lot of other things",
+   "contents": 3
+  },
+  {
+   "id": "p_christoph-janz",
+   "slug": "christoph-janz",
+   "name": "Christoph Janz",
+   "role": "Partner",
+   "orgs": [
+    {
+     "id": "o_point-nine",
+     "slug": "point-nine",
+     "name": "Point Nine"
+    }
+   ],
+   "country": "Germany",
+   "kind": "investor",
+   "stance": "2010-style SaaS investing is dead.",
+   "contents": 2
+  },
+  {
+   "id": "p_dan-shipper",
+   "slug": "dan-shipper",
+   "name": "Dan Shipper",
+   "role": "Co-founder and CEO",
+   "orgs": [
+    {
+     "id": "o_every",
+     "slug": "every",
+     "name": "Every"
+    }
+   ],
+   "country": null,
+   "kind": "founder",
+   "stance": "rare and valuable work must come from a human",
+   "contents": 2
+  },
+  {
+   "id": "p_daniel-petre",
+   "slug": "daniel-petre",
+   "name": "Daniel Petre",
+   "role": "Co-founder and Partner Emeritus",
+   "orgs": [
+    {
+     "id": "o_airtree-ventures",
+     "slug": "airtree-ventures",
+     "name": "AirTree Ventures"
+    }
+   ],
+   "country": "Australia",
+   "kind": "investor",
+   "stance": "The term is overblown, but the underlying threat is real.",
+   "contents": 2
+  },
+  {
+   "id": "p_des-traynor",
+   "slug": "des-traynor",
+   "name": "Des Traynor",
+   "role": "Co-founder",
+   "orgs": [
+    {
+     "id": "o_fin-formerly-intercom",
+     "slug": "fin-formerly-intercom",
+     "name": "Fin (formerly Intercom)"
+    }
+   ],
+   "country": null,
+   "kind": "founder",
+   "stance": null,
+   "contents": 2
+  },
+  {
+   "id": "p_ed-zitron",
+   "slug": "ed-zitron",
+   "name": "Ed Zitron",
+   "role": "Writer of Where's Your Ed At and CEO of EZPR",
+   "orgs": [
+    {
+     "id": "o_ezpr",
+     "slug": "ezpr",
+     "name": "EZPR"
+    }
+   ],
+   "country": "United States",
+   "kind": "critic",
+   "stance": "it does not replace jobs because it is incapable of human work",
+   "contents": 2
+  },
+  {
+   "id": "p_elena-simintzi",
+   "slug": "elena-simintzi",
+   "name": "Elena Simintzi",
+   "role": "Professor of Finance",
+   "orgs": [
+    {
+     "id": "o_unc-kenan-flagler-business-school",
+     "slug": "unc-kenan-flagler-business-school",
+     "name": "UNC Kenan-Flagler Business School"
+    }
+   ],
+   "country": "United States",
+   "kind": "researcher",
+   "stance": "With generative AI, startups are both leaner and successful.",
+   "contents": 2
+  },
+  {
+   "id": "p_elena-verna",
+   "slug": "elena-verna",
+   "name": "Elena Verna",
+   "role": "Growth operator and writer, has held a leadership role at Lovable",
+   "orgs": [
+    {
+     "id": "o_elena-s-growth-scoop",
+     "slug": "elena-s-growth-scoop",
+     "name": "Elena's Growth Scoop"
+    }
+   ],
+   "country": null,
+   "kind": "operator",
+   "stance": "$80M ARR in just 7 months. With ~35 people. That’s not a typo. That’s the new normal - if you’re AI-native.",
+   "contents": 3
+  },
+  {
+   "id": "p_ethan-mollick",
+   "slug": "ethan-mollick",
+   "name": "Ethan Mollick",
+   "role": "Associate Professor of Management",
+   "orgs": [
+    {
+     "id": "o_the-wharton-school-university-of-pennsylvania",
+     "slug": "the-wharton-school-university-of-pennsylvania",
+     "name": "The Wharton School, University of Pennsylvania"
+    }
+   ],
+   "country": "United States",
+   "kind": "researcher",
+   "stance": "what I saw in a couple of days was an order of magnitude further along the path to a real startup than I had seen out of students working over a full semester before AI.",
+   "contents": 2
+  },
+  {
+   "id": "p_eze-vidra",
+   "slug": "eze-vidra",
+   "name": "Eze Vidra",
+   "role": "Managing Partner",
+   "orgs": [
+    {
+     "id": "o_remagine-ventures",
+     "slug": "remagine-ventures",
+     "name": "Remagine Ventures"
+    }
+   ],
+   "country": "Israel",
+   "kind": "investor",
+   "stance": "Human experts are still required, especially in regulated or high-stakes categories.",
+   "contents": 2
+  },
+  {
+   "id": "p_geoffrey-huntley",
+   "slug": "geoffrey-huntley",
+   "name": "Geoffrey Huntley",
+   "role": "Independent engineer and writer, former tech lead at Canva",
+   "orgs": [],
+   "country": "Australia",
+   "kind": "operator",
+   "stance": "If you're selling software without infrastructure or some other lock-in, you're hosed.",
+   "contents": 2
+  },
+  {
+   "id": "p_guta-tolmasquim",
+   "slug": "guta-tolmasquim",
+   "name": "Guta Tolmasquim",
+   "role": "Founder and CEO",
+   "orgs": [
+    {
+     "id": "o_purple-metrics",
+     "slug": "purple-metrics",
+     "name": "Purple Metrics"
+    }
+   ],
+   "country": "Brazil",
+   "kind": "founder",
+   "stance": "deixando o humano mais para um papel de editor",
+   "contents": 2
+  },
+  {
+   "id": "p_hyunjin-kim",
+   "slug": "hyunjin-kim",
+   "name": "Hyunjin Kim",
+   "role": "Assistant Professor of Strategy",
+   "orgs": [
+    {
+     "id": "o_insead",
+     "slug": "insead",
+     "name": "INSEAD"
+    }
+   ],
+   "country": "France",
+   "kind": "researcher",
+   "stance": "AI-native firms are about 25% smaller in the YC sample and 12% smaller in the broader PitchBook sample.",
+   "contents": 2
+  },
+  {
+   "id": "p_jackson-g-lu",
+   "slug": "jackson-g-lu",
+   "name": "Jackson G. Lu",
+   "role": "General Motors Professor of Management",
+   "orgs": [
+    {
+     "id": "o_mit-sloan-school-of-management",
+     "slug": "mit-sloan-school-of-management",
+     "name": "MIT Sloan School of Management"
+    }
+   ],
+   "country": "United States",
+   "kind": "researcher",
+   "stance": "retain human judgment when making important decisions.",
+   "contents": 2
+  },
+  {
+   "id": "p_jamin-ball",
+   "slug": "jamin-ball",
+   "name": "Jamin Ball",
+   "role": "Partner",
+   "orgs": [
+    {
+     "id": "o_altimeter-capital",
+     "slug": "altimeter-capital",
+     "name": "Altimeter Capital"
+    }
+   ],
+   "country": "United States",
+   "kind": "investor",
+   "stance": "most (vast majority, I think) of the incremental AI value created in software will go to agents.",
+   "contents": 3
+  },
+  {
+   "id": "p_janelle-teng-wade",
+   "slug": "janelle-teng-wade",
+   "name": "Janelle Teng Wade",
+   "role": "Partner",
+   "orgs": [
+    {
+     "id": "o_bessemer-venture-partners",
+     "slug": "bessemer-venture-partners",
+     "name": "Bessemer Venture Partners"
+    }
+   ],
+   "country": "United States",
+   "kind": "investor",
+   "stance": "Simply proclaiming that “AI is killing SaaS” does not capture the full nuances of the debate.",
+   "contents": 2
+  },
+  {
+   "id": "p_jason-fried",
+   "slug": "jason-fried",
+   "name": "Jason Fried",
+   "role": "Co-founder and CEO",
+   "orgs": [
+    {
+     "id": "o_37signals",
+     "slug": "37signals",
+     "name": "37signals"
+    }
+   ],
+   "country": "United States",
+   "kind": "founder",
+   "stance": "While Fried doesn’t see much evidence for declaring SaaS dead, he says established software providers need to think hard about pricing.",
+   "contents": 2
+  },
+  {
+   "id": "p_julie-zhuo",
+   "slug": "julie-zhuo",
+   "name": "Julie Zhuo",
+   "role": "Co-founder",
+   "orgs": [
+    {
+     "id": "o_sundial",
+     "slug": "sundial",
+     "name": "Sundial"
+    }
+   ],
+   "country": null,
+   "kind": "founder",
+   "stance": "After this, I thought to myself, I never want to use third-party software again.",
+   "contents": 2
+  },
+  {
+   "id": "p_julien-bek",
+   "slug": "julien-bek",
+   "name": "Julien Bek",
+   "role": "Partner",
+   "orgs": [
+    {
+     "id": "o_sequoia-capital",
+     "slug": "sequoia-capital",
+     "name": "Sequoia Capital"
+    }
+   ],
+   "country": "United Kingdom",
+   "kind": "investor",
+   "stance": "Today’s judgement will become tomorrow’s intelligence.",
+   "contents": 2
+  },
+  {
+   "id": "p_julien-danjou",
+   "slug": "julien-danjou",
+   "name": "Julien Danjou",
+   "role": "CEO",
+   "orgs": [
+    {
+     "id": "o_mergify",
+     "slug": "mergify",
+     "name": "Mergify"
+    }
+   ],
+   "country": "France",
+   "kind": "founder",
+   "stance": "The AI wrote the code. The judgment about what code to write came from running the product.",
+   "contents": 3
+  },
+  {
+   "id": "p_justin-jackson",
+   "slug": "justin-jackson",
+   "name": "Justin Jackson",
+   "role": "Co-founder",
+   "orgs": [
+    {
+     "id": "o_transistor-fm",
+     "slug": "transistor-fm",
+     "name": "Transistor.fm"
+    }
+   ],
+   "country": null,
+   "kind": "founder",
+   "stance": "Producing good software still requires skilled developers and product people",
+   "contents": 4
+  },
+  {
+   "id": "p_kailash-nadh",
+   "slug": "kailash-nadh",
+   "name": "Kailash Nadh",
+   "role": "CTO",
+   "orgs": [
+    {
+     "id": "o_zerodha",
+     "slug": "zerodha",
+     "name": "Zerodha"
+    }
+   ],
+   "country": "India",
+   "kind": "operator",
+   "stance": "expert governance, curation, and trust are likely to become more valuable than the code itself",
+   "contents": 2
+  },
+  {
+   "id": "p_lexi-novitske",
+   "slug": "lexi-novitske",
+   "name": "Lexi Novitske",
+   "role": "General Partner",
+   "orgs": [
+    {
+     "id": "o_norrsken22",
+     "slug": "norrsken22",
+     "name": "Norrsken22"
+    }
+   ],
+   "country": "Nigeria",
+   "kind": "investor",
+   "stance": "It’s that AI as a technology will succeed so much that it makes the business models of the companies I back completely irrelevant.",
+   "contents": 2
+  },
+  {
+   "id": "p_liya-palagashvili",
+   "slug": "liya-palagashvili",
+   "name": "Liya Palagashvili",
+   "role": "Senior Research Fellow",
+   "orgs": [
+    {
+     "id": "o_mercatus-center-george-mason-university",
+     "slug": "mercatus-center-george-mason-university",
+     "name": "Mercatus Center, George Mason University"
+    }
+   ],
+   "country": "United States",
+   "kind": "researcher",
+   "stance": "AI may be lowering the cost of working independently rather than",
+   "contents": 2
+  },
+  {
+   "id": "p_lotan-levkowitz",
+   "slug": "lotan-levkowitz",
+   "name": "Lotan Levkowitz",
+   "role": "Managing Partner",
+   "orgs": [
+    {
+     "id": "o_grove-ventures",
+     "slug": "grove-ventures",
+     "name": "Grove Ventures"
+    }
+   ],
+   "country": "Israel",
+   "kind": "investor",
+   "stance": "But anyone expecting this shift to mirror the success of SaaS is mistaken.",
+   "contents": 2
+  },
+  {
+   "id": "p_lotti-siniscalco",
+   "slug": "lotti-siniscalco",
+   "name": "Lotti Siniscalco",
+   "role": "General Partner",
+   "orgs": [
+    {
+     "id": "o_emergence-capital",
+     "slug": "emergence-capital",
+     "name": "Emergence Capital"
+    }
+   ],
+   "country": "United States",
+   "kind": "investor",
+   "stance": null,
+   "contents": 2
+  },
+  {
+   "id": "p_luis-garicano",
+   "slug": "luis-garicano",
+   "name": "Luis Garicano",
+   "role": "Professor of Public Policy",
+   "orgs": [
+    {
+     "id": "o_london-school-of-economics-school-of-public-policy",
+     "slug": "london-school-of-economics-school-of-public-policy",
+     "name": "London School of Economics, School of Public Policy"
+    }
+   ],
+   "country": "United Kingdom",
+   "kind": "researcher",
+   "stance": "An AI agent cannot be sued and cannot be fired.",
+   "contents": 3
+  },
+  {
+   "id": "p_maor-shlomo",
+   "slug": "maor-shlomo",
+   "name": "Maor Shlomo",
+   "role": "Founder",
+   "orgs": [
+    {
+     "id": "o_base44",
+     "slug": "base44",
+     "name": "Base44"
+    }
+   ],
+   "country": "Israel",
+   "kind": "founder",
+   "stance": "There will even be one-person unicorns.",
+   "contents": 2
+  },
+  {
+   "id": "p_mariassunta-giannetti",
+   "slug": "mariassunta-giannetti",
+   "name": "Mariassunta Giannetti",
+   "role": "Researcher",
+   "orgs": [
+    {
+     "id": "o_stockholm-school-of-economics",
+     "slug": "stockholm-school-of-economics",
+     "name": "Stockholm School of Economics"
+    }
+   ],
+   "country": "Sweden",
+   "kind": "researcher",
+   "stance": "individual entrants are smaller in scale, aggregate entry generates net employment",
+   "contents": 2
+  },
+  {
+   "id": "p_marie-martens",
+   "slug": "marie-martens",
+   "name": "Marie Martens",
+   "role": "Co-founder",
+   "orgs": [
+    {
+     "id": "o_tally",
+     "slug": "tally",
+     "name": "Tally"
+    }
+   ],
+   "country": "Belgium",
+   "kind": "founder",
+   "stance": "To be clear: none of this replaces anyone. AI gives us a head start. We still check, iterate, and decide.",
+   "contents": 3
+  },
+  {
+   "id": "p_melissa-kwan",
+   "slug": "melissa-kwan",
+   "name": "Melissa Kwan",
+   "role": "Co-founder and CEO",
+   "orgs": [
+    {
+     "id": "o_ewebinar",
+     "slug": "ewebinar",
+     "name": "eWebinar"
+    }
+   ],
+   "country": null,
+   "kind": "founder",
+   "stance": "AI has made people more efficient. It has not made teams obsolete.",
+   "contents": 2
+  },
+  {
+   "id": "p_nathan-benaich",
+   "slug": "nathan-benaich",
+   "name": "Nathan Benaich",
+   "role": "Founder and sole General Partner",
+   "orgs": [
+    {
+     "id": "o_air-street-capital",
+     "slug": "air-street-capital",
+     "name": "Air Street Capital"
+    }
+   ],
+   "country": null,
+   "kind": "investor",
+   "stance": "Yes, AI can make workflows more efficient. No, that doesn’t turn a services company into a software company.",
+   "contents": 2
+  },
+  {
+   "id": "p_nithin-kaimal",
+   "slug": "nithin-kaimal",
+   "name": "Nithin Kaimal",
+   "role": "Partner and Chief Operating Officer, BVP India",
+   "orgs": [
+    {
+     "id": "o_bessemer-venture-partners",
+     "slug": "bessemer-venture-partners",
+     "name": "Bessemer Venture Partners"
+    }
+   ],
+   "country": "India",
+   "kind": "investor",
+   "stance": "Skill density, not headcount, is what carries the work.",
+   "contents": 2
+  },
+  {
+   "id": "p_pieter-levels",
+   "slug": "pieter-levels",
+   "name": "Pieter Levels",
+   "role": "Solo founder of Nomads and Photo AI",
+   "orgs": [
+    {
+     "id": "o_nomads",
+     "slug": "nomads",
+     "name": "Nomads"
+    }
+   ],
+   "country": null,
+   "kind": "founder",
+   "stance": "There is a SaaSpocalypse due to AGI and denying it is wishful thinking",
+   "contents": 4
+  },
+  {
+   "id": "p_rembrand-koning",
+   "slug": "rembrand-koning",
+   "name": "Rembrand Koning",
+   "role": "Associate Professor of Business Administration",
+   "orgs": [
+    {
+     "id": "o_harvard-business-school",
+     "slug": "harvard-business-school",
+     "name": "Harvard Business School"
+    }
+   ],
+   "country": "United States",
+   "kind": "researcher",
+   "stance": "they need roughly 20% to 30% fewer workers than non-AI startups, which really surprised us.",
+   "contents": 2
+  },
+  {
+   "id": "p_rob-walling",
+   "slug": "rob-walling",
+   "name": "Rob Walling",
+   "role": "Founder of MicroConf and TinySeed",
+   "orgs": [
+    {
+     "id": "o_microconf",
+     "slug": "microconf",
+     "name": "MicroConf"
+    }
+   ],
+   "country": null,
+   "kind": "founder",
+   "stance": "the biggest opportunity may be to stop selling the tool and start doing the work",
+   "contents": 2
+  },
+  {
+   "id": "p_sangeet-paul-choudary",
+   "slug": "sangeet-paul-choudary",
+   "name": "Sangeet Paul Choudary",
+   "role": "Author of Reshuffle; Senior Fellow",
+   "orgs": [
+    {
+     "id": "o_university-of-california-berkeley",
+     "slug": "university-of-california-berkeley",
+     "name": "University of California, Berkeley"
+    }
+   ],
+   "country": null,
+   "kind": "researcher",
+   "stance": "What looks like a permanent human bottleneck may merely be the next temporary inefficiency.",
+   "contents": 4
+  },
+  {
+   "id": "p_sarah-tavel",
+   "slug": "sarah-tavel",
+   "name": "Sarah Tavel",
+   "role": "Venture Partner",
+   "orgs": [
+    {
+     "id": "o_benchmark",
+     "slug": "benchmark",
+     "name": "Benchmark"
+    }
+   ],
+   "country": "United States",
+   "kind": "investor",
+   "stance": "rather than sell software to improve an end-user's productivity, founders should consider what it would look like to sell the work itself.",
+   "contents": 2
+  },
+  {
+   "id": "p_sean-blanchfield",
+   "slug": "sean-blanchfield",
+   "name": "Sean Blanchfield",
+   "role": "Co-founder and CEO",
+   "orgs": [
+    {
+     "id": "o_jentic",
+     "slug": "jentic",
+     "name": "Jentic"
+    }
+   ],
+   "country": "Ireland",
+   "kind": "founder",
+   "stance": "Software products are collapsing into AI agents, and professional services are collapsing into AI agents too.",
+   "contents": 2
+  },
+  {
+   "id": "p_sebastian-siemiatkowski",
+   "slug": "sebastian-siemiatkowski",
+   "name": "Sebastian Siemiatkowski",
+   "role": "Co-founder and CEO",
+   "orgs": [
+    {
+     "id": "o_klarna",
+     "slug": "klarna",
+     "name": "Klarna"
+    }
+   ],
+   "country": "Sweden",
+   "kind": "founder",
+   "stance": "much more likely is that we will see fewer SaaS consolidate the market",
+   "contents": 2
+  },
+  {
+   "id": "p_shamillah-bankiya",
+   "slug": "shamillah-bankiya",
+   "name": "Shamillah Bankiya",
+   "role": "Partner",
+   "orgs": [
+    {
+     "id": "o_dawn-capital",
+     "slug": "dawn-capital",
+     "name": "Dawn Capital"
+    }
+   ],
+   "country": "United Kingdom",
+   "kind": "investor",
+   "stance": "In these greenfield categories, AI is not competing with entrenched SaaS, rather it is filling gaps that SaaS never closed.",
+   "contents": 3
+  },
+  {
+   "id": "p_sridhar-vembu",
+   "slug": "sridhar-vembu",
+   "name": "Sridhar Vembu",
+   "role": "Founder and chief scientist",
+   "orgs": [
+    {
+     "id": "o_zoho",
+     "slug": "zoho",
+     "name": "Zoho"
+    }
+   ],
+   "country": "India",
+   "kind": "founder",
+   "stance": "AI is the pin that is popping this inflated balloon.",
+   "contents": 3
+  },
+  {
+   "id": "p_steven-sinofsky",
+   "slug": "steven-sinofsky",
+   "name": "Steven Sinofsky",
+   "role": "Board Partner",
+   "orgs": [
+    {
+     "id": "o_andreessen-horowitz",
+     "slug": "andreessen-horowitz",
+     "name": "Andreessen Horowitz"
+    }
+   ],
+   "country": "United States",
+   "kind": "investor",
+   "stance": "We need vastly more software, not less.",
+   "contents": 2
+  },
+  {
+   "id": "p_takuya-matsuyama",
+   "slug": "takuya-matsuyama",
+   "name": "Takuya Matsuyama",
+   "role": "Solo developer of Inkdrop",
+   "orgs": [
+    {
+     "id": "o_inkdrop",
+     "slug": "inkdrop",
+     "name": "Inkdrop"
+    }
+   ],
+   "country": "Japan",
+   "kind": "founder",
+   "stance": "You are the only one who can build your own conviction.",
+   "contents": 3
+  }
+ ]
+}

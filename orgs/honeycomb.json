@@ -1,0 +1,47 @@
+{
+ "id": "o_honeycomb",
+ "slug": "honeycomb",
+ "name": "Honeycomb",
+ "kinds": [],
+ "domain": "honeycomb.io",
+ "country": null,
+ "people": [
+  {
+   "id": "p_charity-majors",
+   "slug": "charity-majors",
+   "name": "Charity Majors",
+   "role": "Co-founder and CTO"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_e12724fda620",
+     "title": "AI demands more engineering discipline. Not less",
+     "url": "https://charity.wtf/p/ai-demands-more-engineering-discipline",
+     "medium": "substack",
+     "date": "2026-06-15"
+    },
+    {
+     "id": "c_a0447fb8e94c",
+     "title": "AI enthusiasts are in a race against time, AI skeptics are in a race against entropy",
+     "url": "https://charity.wtf/p/ai-enthusiasts-are-in-a-race-against",
+     "medium": "substack",
+     "date": "2026-06-02"
+    },
+    {
+     "id": "c_d0f9633d425a",
+     "title": "Generative AI is not going to build your engineering team for you",
+     "url": "https://charity.wtf/p/generative-ai-is-not-going-to-build-your-engineering-team-for-you",
+     "medium": "substack",
+     "date": "2024-06-10"
+    }
+   ]
+  }
+ ]
+}

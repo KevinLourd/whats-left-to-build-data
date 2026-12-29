@@ -1,0 +1,47 @@
+{
+ "id": "o_base44",
+ "slug": "base44",
+ "name": "Base44",
+ "kinds": [],
+ "domain": "base44.com",
+ "country": null,
+ "people": [
+  {
+   "id": "p_maor-shlomo",
+   "slug": "maor-shlomo",
+   "name": "Maor Shlomo",
+   "role": "Founder"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "podcast",
+   "mediumName": "Podcast",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_bbdf08ab9cfe",
+     "title": "Solo founder, $80M exit, 6 months: The Base44 bootstrapped startup success story | Maor Shlomo",
+     "url": "https://www.lennysnewsletter.com/p/the-base44-bootstrapped-startup-success-story-maor-shlomo",
+     "medium": "podcast",
+     "date": "2025-07-06"
+    }
+   ]
+  },
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_5dcd2d84a483",
+     "title": "\"I achieved the Holy Grail: I built software that builds software\"",
+     "url": "https://www.calcalistech.com/ctechnews/article/y0kdgmw7a",
+     "medium": "press",
+     "date": "2025-08-24"
+    }
+   ]
+  }
+ ]
+}

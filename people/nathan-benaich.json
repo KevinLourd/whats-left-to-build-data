@@ -1,0 +1,65 @@
+{
+ "id": "p_nathan-benaich",
+ "slug": "nathan-benaich",
+ "name": "Nathan Benaich",
+ "role": "Founder and sole General Partner",
+ "orgs": [
+  {
+   "id": "o_air-street-capital",
+   "slug": "air-street-capital",
+   "name": "Air Street Capital"
+  }
+ ],
+ "country": null,
+ "kind": "investor",
+ "stance": "Yes, AI can make workflows more efficient. No, that doesn’t turn a services company into a software company.",
+ "why": "An AI investor who argues that buying services firms and adding AI does not create software companies.",
+ "roleSource": "https://www.nathanbenaich.com",
+ "publishes": [
+  {
+   "medium": "substack",
+   "url": "https://press.airstreet.com"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "podcast",
+   "mediumName": "Podcast",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_0c6f090bdd33",
+     "title": "Private equity roll-up strategies for AI, with Nathan Benaich",
+     "url": "https://feeds.buzzsprout.com/2261452/episodes/17636889-077-private-equity-roll-up-strategies-for-ai-with-nathan-benaich",
+     "medium": "podcast",
+     "date": "2025-08-08"
+    }
+   ]
+  },
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_1420b9ea28a4",
+     "title": "The AI rollup mirage and the risk of repeating old mistakes",
+     "url": "https://press.airstreet.com/p/ai-rollup-mirage-technology-2025",
+     "medium": "substack",
+     "date": "2025-06-27"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": 1,
+   "quote": "Yes, AI can make workflows more efficient. No, that doesn’t turn a services company into a software company.",
+   "why": "Owning software is judged a better business than owning an automated service.",
+   "content": "c_1420b9ea28a4"
+  }
+ ]
+}

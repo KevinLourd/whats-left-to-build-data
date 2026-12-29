@@ -1,0 +1,58 @@
+{
+ "id": "p_kailash-nadh",
+ "slug": "kailash-nadh",
+ "name": "Kailash Nadh",
+ "role": "CTO",
+ "orgs": [
+  {
+   "id": "o_zerodha",
+   "slug": "zerodha",
+   "name": "Zerodha"
+  }
+ ],
+ "country": "India",
+ "kind": "operator",
+ "stance": "expert governance, curation, and trust are likely to become more valuable than the code itself",
+ "why": "He runs technology at a large bootstrapped Indian broker and wrote its rule that no one loses a job to automation.",
+ "roleSource": "https://nadh.in/",
+ "publishes": [
+  {
+   "medium": "blog",
+   "url": "https://nadh.in/blog/"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_d0748fe7e561",
+     "title": "Code is cheap. Show me the talk.",
+     "url": "https://nadh.in/blog/code-is-cheap/",
+     "medium": "blog",
+     "date": "2026-01-30"
+    },
+    {
+     "id": "c_fcd4bb246773",
+     "title": "This time, it feels different",
+     "url": "https://nadh.in/blog/this-time-it-feels-different/",
+     "medium": "blog",
+     "date": "2023-05-13"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "How much of building a company stays with people?",
+   "low": "Very little",
+   "high": "The essential part",
+   "value": 1,
+   "quote": "expert governance, curation, and trust are likely to become more valuable than the code itself",
+   "why": "Expert judgment and trust gain value over code.",
+   "content": "c_d0748fe7e561"
+  }
+ ]
+}

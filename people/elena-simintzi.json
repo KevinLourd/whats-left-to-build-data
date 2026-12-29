@@ -1,0 +1,60 @@
+{
+ "id": "p_elena-simintzi",
+ "slug": "elena-simintzi",
+ "name": "Elena Simintzi",
+ "role": "Professor of Finance",
+ "orgs": [
+  {
+   "id": "o_unc-kenan-flagler-business-school",
+   "slug": "unc-kenan-flagler-business-school",
+   "name": "UNC Kenan-Flagler Business School"
+  }
+ ],
+ "country": "United States",
+ "kind": "researcher",
+ "stance": "With generative AI, startups are both leaner and successful.",
+ "why": "Her study of nearly 95,000 United States startups separates growth from headcount.",
+ "roleSource": "https://www.kenan-flagler.unc.edu/faculty/directory/elena-simintzi/",
+ "publishes": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_8e4e030b9aaa",
+     "title": "Generative AI is changing how startups scale",
+     "url": "https://www.kenan-flagler.unc.edu/news/generative-ai-is-changing-how-startups-scale/",
+     "medium": "official",
+     "date": "2026-02-12"
+    }
+   ]
+  },
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_2aabbc725c1f",
+     "title": "Generative AI and Entrepreneurship",
+     "url": "https://conference.nber.org/conf_papers/f232872.pdf",
+     "medium": "paper",
+     "date": "2026-04-14"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Can one person or a tiny team build a large company?",
+   "low": "No",
+   "high": "Yes",
+   "value": 1,
+   "quote": "With generative AI, startups are both leaner and successful.",
+   "why": "Success is said to no longer require adding staff.",
+   "content": "c_8e4e030b9aaa"
+  }
+ ]
+}

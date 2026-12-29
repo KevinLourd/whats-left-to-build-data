@@ -1,0 +1,65 @@
+{
+ "id": "p_steven-sinofsky",
+ "slug": "steven-sinofsky",
+ "name": "Steven Sinofsky",
+ "role": "Board Partner",
+ "orgs": [
+  {
+   "id": "o_andreessen-horowitz",
+   "slug": "andreessen-horowitz",
+   "name": "Andreessen Horowitz"
+  }
+ ],
+ "country": "United States",
+ "kind": "investor",
+ "stance": "We need vastly more software, not less.",
+ "why": "A former Microsoft executive who uses past platform shifts to argue that demand for software will grow.",
+ "roleSource": "https://a16z.com/author/steven-sinofsky/",
+ "publishes": [
+  {
+   "medium": "substack",
+   "url": "https://hardcoresoftware.learningbyshipping.com"
+  }
+ ],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_5cb60e3a2e70",
+     "title": "Death of Software. Nah.",
+     "url": "https://a16z.com/death-of-software-nah/",
+     "medium": "blog",
+     "date": "2026-02-06"
+    }
+   ]
+  },
+  {
+   "medium": "podcast",
+   "mediumName": "Podcast",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_55d5a9010130",
+     "title": "Is Software Losing Its Head?",
+     "url": "https://pod.wave.co/podcast/a16z-podcast/is-software-losing-its-head",
+     "medium": "podcast",
+     "date": "2026-07-07"
+    }
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "question": "Do AI agents replace software sold by subscription (SaaS)?",
+   "low": "Agents replace it",
+   "high": "It gets stronger",
+   "value": 2,
+   "quote": "We need vastly more software, not less.",
+   "why": "The text predicts a larger software market.",
+   "content": "c_5cb60e3a2e70"
+  }
+ ]
+}

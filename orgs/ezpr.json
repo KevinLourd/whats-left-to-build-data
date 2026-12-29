@@ -1,0 +1,40 @@
+{
+ "id": "o_ezpr",
+ "slug": "ezpr",
+ "name": "EZPR",
+ "kinds": [],
+ "domain": "ezpr.com",
+ "country": null,
+ "people": [
+  {
+   "id": "p_ed-zitron",
+   "slug": "ed-zitron",
+   "name": "Ed Zitron",
+   "role": "Writer of Where's Your Ed At and CEO of EZPR"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "newsletter",
+   "mediumName": "Newsletter",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_a53418edcd90",
+     "title": "AI Doesn't Have ROI",
+     "url": "https://www.wheresyoured.at/ai-doesnt-have-roi/",
+     "medium": "newsletter",
+     "date": "2026-06-02"
+    },
+    {
+     "id": "c_bea750ca5d3f",
+     "title": "Premium: The Hater's Guide To The SaaSpocalypse",
+     "url": "https://www.wheresyoured.at/hatersguide-saas/",
+     "medium": "newsletter",
+     "date": "2026-03-13"
+    }
+   ]
+  }
+ ]
+}

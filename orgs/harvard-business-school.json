@@ -1,0 +1,40 @@
+{
+ "id": "o_harvard-business-school",
+ "slug": "harvard-business-school",
+ "name": "Harvard Business School",
+ "kinds": [],
+ "domain": "hbs.edu",
+ "country": null,
+ "people": [
+  {
+   "id": "p_rembrand-koning",
+   "slug": "rembrand-koning",
+   "name": "Rembrand Koning",
+   "role": "Associate Professor of Business Administration"
+  }
+ ],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_6d70d6699ec8",
+     "title": "Lessons from the world of AI startups",
+     "url": "https://www.hbs.edu/bigs/rembrand-koning-interview-lessons-from-ai-startups",
+     "medium": "official",
+     "date": "2026-08-11"
+    },
+    {
+     "id": "c_a11cd68ee9f0",
+     "title": "Gen AI field experiment shows mixed results in helping small businesses grow",
+     "url": "https://newsroom.haas.berkeley.edu/?p=33596",
+     "medium": "official",
+     "date": "2024-04-02"
+    }
+   ]
+  }
+ ]
+}

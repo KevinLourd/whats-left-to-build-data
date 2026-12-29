@@ -1,0 +1,26 @@
+{
+ "id": "c_29e0da69c46d",
+ "title": "My minimal solo founder setup with 100% automation and 99% profit margins",
+ "url": "https://levels.io/minimal-solo-founder-100-automation",
+ "medium": "blog",
+ "date": "2024-11-22",
+ "host": "levels.io",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [
+  {
+   "id": "p_pieter-levels",
+   "slug": "pieter-levels",
+   "name": "Pieter Levels"
+  }
+ ],
+ "orgs": [],
+ "summary": "His recipe is one founder, no employees and scripts that do the tasks people would do.",
+ "quote": "Worker robot scripts that use ChatGPT API to do stuff regularly that humans would do normally",
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}
