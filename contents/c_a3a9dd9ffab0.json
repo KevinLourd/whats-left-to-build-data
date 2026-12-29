@@ -1,0 +1,26 @@
+{
+ "id": "c_a3a9dd9ffab0",
+ "title": "TechStars demo day, class of 2007",
+ "url": "https://techcrunch.com/2007/08/17/techstars-demo-day-class-of-2007/",
+ "medium": "press",
+ "date": "2007-08-17",
+ "host": "techcrunch.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_techcrunch",
+   "slug": "techcrunch",
+   "name": "TechCrunch"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

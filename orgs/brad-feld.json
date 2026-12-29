@@ -1,0 +1,33 @@
+{
+ "id": "o_brad-feld",
+ "slug": "brad-feld",
+ "name": "Brad Feld",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_fbc004e7527a",
+     "title": "Book: No Vision All Drive",
+     "url": "https://feld.com/archives/2019/12/book-no-vision-all-drive-2/",
+     "medium": "blog",
+     "date": "2019-12"
+    },
+    {
+     "id": "c_ed5fcfe6ace8",
+     "title": "#GivingThanks: David Cohen",
+     "url": "https://feld.com/archives/2016/11/givingthanks-david-cohen-techstars-foundation/",
+     "medium": "blog",
+     "date": "2016-11"
+    }
+   ]
+  }
+ ]
+}

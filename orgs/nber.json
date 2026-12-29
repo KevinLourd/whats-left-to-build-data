@@ -1,0 +1,26 @@
+{
+ "id": "o_nber",
+ "slug": "nber",
+ "name": "NBER",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_83c7a040aa96",
+     "title": "What Do Startup Accelerators Accelerate?",
+     "url": "https://www.nber.org/papers/w35063",
+     "medium": "paper",
+     "date": "2026-12"
+    }
+   ]
+  }
+ ]
+}

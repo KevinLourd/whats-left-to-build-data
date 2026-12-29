@@ -1,0 +1,75 @@
+{
+ "id": "o_techstars",
+ "slug": "techstars",
+ "name": "Techstars",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 4,
+   "contents": [
+    {
+     "id": "c_c3dff996eb90",
+     "title": "Investment terms",
+     "url": "https://www.techstars.com/investment-terms",
+     "medium": "company",
+     "date": "2025-04-17"
+    },
+    {
+     "id": "c_f9167979a696",
+     "title": "Techstars portfolio",
+     "url": "https://www.techstars.com/portfolio",
+     "medium": "company",
+     "date": null
+    },
+    {
+     "id": "c_2f3832a0c927",
+     "title": "Techstars FAQ",
+     "url": "https://www.techstars.com/faq",
+     "medium": "company",
+     "date": null
+    },
+    {
+     "id": "c_1ec8f0a1b33a",
+     "title": "About Techstars",
+     "url": "https://www.techstars.com/about",
+     "medium": "company",
+     "date": null
+    }
+   ]
+  },
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_67e1e3edb369",
+     "title": "Techstars Boulder graduates its first class since its return",
+     "url": "https://www.techstars.com/newsroom/techstars-boulder-graduates-its-first-class-since-its-return-as-techstars-turns-20",
+     "medium": "press",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "c_b04d4f7ff5d8",
+     "title": "Introducing the Techstars Fall 2026 accelerator class",
+     "url": "https://www.techstars.com/newsroom/introducing-techstars-fall-2026-accelerator-class",
+     "medium": "press",
+     "date": "2026-09-08"
+    },
+    {
+     "id": "c_e4066c985875",
+     "title": "Better for founders, better for Colorado",
+     "url": "https://www.techstars.com/newsroom/better-for-founders-better-for-colorado",
+     "medium": "press",
+     "date": "2024-10-29"
+    }
+   ]
+  }
+ ]
+}

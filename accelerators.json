@@ -1,5 +1,23 @@
 {
  "schema": 1,
- "count": 0,
- "accelerators": []
+ "count": 1,
+ "accelerators": [
+  {
+   "slug": "techstars",
+   "title": "Techstars: 5% for $15,000 in 2007, 5% for $20,000 today",
+   "summary": "Techstars has funded more than 5,000 startups since 2007. How its deal changed, what its companies became, who founded it, why it shrank in 2024 and what it runs now.",
+   "date": "2026-12-29",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/techstars-4aa6244b8f75bf4b.jpg",
+    "alt": "Three figures on Techstars: companies funded, money per company, share of Boulder startups acquired"
+   },
+   "name": "Techstars",
+   "about": {
+    "status": "active",
+    "country": "United States",
+    "city": "New York",
+    "founded": 2006
+   }
+  }
+ ]
 }

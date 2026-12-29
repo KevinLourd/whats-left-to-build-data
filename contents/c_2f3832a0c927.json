@@ -1,0 +1,26 @@
+{
+ "id": "c_2f3832a0c927",
+ "title": "Techstars FAQ",
+ "url": "https://www.techstars.com/faq",
+ "medium": "company",
+ "date": null,
+ "host": "techstars.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_techstars",
+   "slug": "techstars",
+   "name": "Techstars"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

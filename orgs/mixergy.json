@@ -1,0 +1,26 @@
+{
+ "id": "o_mixergy",
+ "slug": "mixergy",
+ "name": "Mixergy",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "podcast",
+   "mediumName": "Podcast",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_a41e6b60ed2b",
+     "title": "Interview with David Cohen",
+     "url": "https://mixergy.com/?p=6715",
+     "medium": "podcast",
+     "date": "2010-03-22"
+    }
+   ]
+  }
+ ]
+}

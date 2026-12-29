@@ -1,0 +1,26 @@
+{
+ "id": "o_founders-co-op",
+ "slug": "founders-co-op",
+ "name": "Founders' Co-op",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_ffa98e4cd0e1",
+     "title": "What Went Wrong at Techstars",
+     "url": "https://www.founderscoop.com/2024/what-went-wrong-at-techstars/",
+     "medium": "blog",
+     "date": "2024"
+    }
+   ]
+  }
+ ]
+}

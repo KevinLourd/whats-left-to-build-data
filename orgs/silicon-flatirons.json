@@ -1,0 +1,26 @@
+{
+ "id": "o_silicon-flatirons",
+ "slug": "silicon-flatirons",
+ "name": "Silicon Flatirons",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_595e520eac6b",
+     "title": "David Brown",
+     "url": "https://siliconflatirons.org/?p=65037",
+     "medium": "official",
+     "date": null
+    }
+   ]
+  }
+ ]
+}
