@@ -1,0 +1,26 @@
+{
+ "id": "o_edoardo-marchesi-university-of-chicago-dissertation",
+ "slug": "edoardo-marchesi-university-of-chicago-dissertation",
+ "name": "Edoardo Marchesi, University of Chicago dissertation",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_b679231ae56f",
+     "title": "When AI Meets Entrepreneurship: Evidence from the Commercialization of ChatGPT",
+     "url": "https://knowledge.uchicago.edu/record/16975",
+     "medium": "company",
+     "date": "2026-06-01"
+    }
+   ]
+  }
+ ]
+}

@@ -1,7 +1,31 @@
 {
  "schema": 1,
- "count": 117,
+ "count": 138,
  "contents": [
+  {
+   "id": "c_eb3bbaf1174c",
+   "title": "Plans and pricing",
+   "url": "https://claude.com/pricing",
+   "medium": "company",
+   "date": "2026-12-29",
+   "about": "Anthropic, claude.com"
+  },
+  {
+   "id": "c_2466503b575a",
+   "title": "Freelance full stack developer rates, 2026",
+   "url": "https://golance.com/hiring/best-freelance-full-stack-developers-hourly-rate",
+   "medium": "company",
+   "date": "2026-12-29",
+   "about": "goLance, golance.com"
+  },
+  {
+   "id": "c_4bb5ff4347fc",
+   "title": "Créations d'entreprises, novembre 2026, Informations rapides 311",
+   "url": "https://www.insee.fr/fr/statistiques/9193578",
+   "medium": "official",
+   "date": "2026-12-18",
+   "about": "INSEE, insee.fr"
+  },
   {
    "id": "c_6b5f839bddcf",
    "title": "There is a SaaSpocalypse due to AGI and denying it is wishful thinking",
@@ -9,6 +33,14 @@
    "medium": "blog",
    "date": "2026-12-15",
    "about": "Pieter Levels, levels.io"
+  },
+  {
+   "id": "c_f4f3ff4f82d1",
+   "title": "Business Formation Statistics, monthly data file",
+   "url": "https://www.census.gov/econ/bfs/csv/bfs_monthly.csv",
+   "medium": "official",
+   "date": "2026-12-11",
+   "about": "U.S. Census Bureau, census.gov"
   },
   {
    "id": "c_e7c00a4e41df",
@@ -57,6 +89,14 @@
    "medium": "blog",
    "date": "2026-11-17",
    "about": "Pieter Levels, levels.io"
+  },
+  {
+   "id": "c_460c1ec62c14",
+   "title": "Incorporated companies in the UK: July to September 2026",
+   "url": "https://www.gov.uk/government/statistics/incorporated-companies-in-the-uk-july-to-september-2026/incorporated-companies-in-the-uk-july-to-september-2026",
+   "medium": "official",
+   "date": "2026-10-29",
+   "about": "Companies House, gov.uk"
   },
   {
    "id": "c_d23a4c4cb1f2",
@@ -219,6 +259,14 @@
    "about": "Daniel Petre, forbes.com.au"
   },
   {
+   "id": "c_1e85cad98ac5",
+   "title": "The Labor Market Is Tilting Toward Seniority",
+   "url": "https://www.hiringlab.org/2026/07/23/the-labor-market-is-tilting-toward-seniority/",
+   "medium": "company",
+   "date": "2026-07-23",
+   "about": "Indeed Hiring Lab, hiringlab.org"
+  },
+  {
    "id": "c_7cb7464ea7ea",
    "title": "The Company of Tomorrow (You Can't Fake AI-Native)",
    "url": "https://seanblanchfield.com/2026/07/you-cant-fake-ai-native",
@@ -235,12 +283,28 @@
    "about": "Rob Walling, startupsfortherestofus.com"
   },
   {
+   "id": "c_00d013ed6f23",
+   "title": "App Store added nearly as many new apps in H1 2026 as in all of 2025",
+   "url": "https://9to5mac.com/2026/07/20/report-app-store-added-nearly-as-many-new-apps-in-h1-2026-as-in-all-of-2025",
+   "medium": "company",
+   "date": "2026-07-20",
+   "about": "9to5Mac, reporting The New York Times and Sensor Tower, 9to5mac.com"
+  },
+  {
    "id": "c_7373b0ec8fdd",
    "title": "The value of software in a Fable world",
    "url": "https://justinjackson.ca/software-fable",
    "medium": "blog",
    "date": "2026-07-11",
    "about": "Justin Jackson, justinjackson.ca"
+  },
+  {
+   "id": "c_3f7b7495f81e",
+   "title": "The Uneven Impact of Generative AI on Entrepreneurial Performance",
+   "url": "https://escholarship.org/content/qt0fb001r8/qt0fb001r8.pdf",
+   "medium": "company",
+   "date": "2026-07-10",
+   "about": "Otis, Clarke, Delecourt, Holtz and Koning, Management Science, escholarship.org"
   },
   {
    "id": "c_4a0c2bcf29d6",
@@ -339,6 +403,22 @@
    "about": "Lotti Siniscalco, emcap.com"
   },
   {
+   "id": "c_b679231ae56f",
+   "title": "When AI Meets Entrepreneurship: Evidence from the Commercialization of ChatGPT",
+   "url": "https://knowledge.uchicago.edu/record/16975",
+   "medium": "company",
+   "date": "2026-06-01",
+   "about": "Edoardo Marchesi, University of Chicago dissertation, knowledge.uchicago.edu"
+  },
+  {
+   "id": "c_f422255fd0b9",
+   "title": "Solo founding is at an all-time high: Top performers have these traits in common",
+   "url": "https://stripe.com/blog/top-solo-founder-traits",
+   "medium": "company",
+   "date": "2026-05-28",
+   "about": "Stripe, stripe.com"
+  },
+  {
    "id": "c_0d86e94dbd83",
    "title": "Three theses on AI value capture",
    "url": "https://www.siliconcontinent.com/p/three-theses-on-ai-value-capture",
@@ -401,6 +481,14 @@
    "medium": "substack",
    "date": "2026-04-24",
    "about": "Luis Garicano, siliconcontinent.com"
+  },
+  {
+   "id": "c_598d1e2e5892",
+   "title": "The App Store is booming again, and AI may be why",
+   "url": "https://techcrunch.com/2026/04/18/the-app-store-is-booming-again-and-ai-may-be-why/",
+   "medium": "company",
+   "date": "2026-04-18",
+   "about": "TechCrunch, techcrunch.com"
   },
   {
    "id": "c_742d45bed3e4",
@@ -515,6 +603,14 @@
    "about": "Julien Bek, Sequoia Capital, sequoiacap.com"
   },
   {
+   "id": "c_83d1309b0517",
+   "title": "Why Startups Fail: Top 9 Reasons",
+   "url": "https://www.cbinsights.com/research/report/startup-failure-reasons-top/",
+   "medium": "company",
+   "date": "2026-03-05",
+   "about": "CB Insights, cbinsights.com"
+  },
+  {
    "id": "c_234a225888f4",
    "title": "Will Claude Code ruin our team?",
    "url": "https://justinjackson.ca/claude-code-ruin",
@@ -545,6 +641,14 @@
    "medium": "substack",
    "date": "2026-02-27",
    "about": "Christoph Janz, writing.pointnine.com"
+  },
+  {
+   "id": "c_fd8a08d6031b",
+   "title": "GEM 2025/2026 Global Report: From Uncertainty To Opportunity",
+   "url": "https://assets.pulsefoundation.be/docs/2026/01/gem-2025-2026-global-report.pdf",
+   "medium": "company",
+   "date": "2026-02-26",
+   "about": "Global Entrepreneurship Monitor, assets.pulsefoundation.be"
   },
   {
    "id": "c_66ac31d272e2",
@@ -915,6 +1019,14 @@
    "about": "Sarah Tavel, sarahtavel.com"
   },
   {
+   "id": "c_5653f0e30f94",
+   "title": "Self-employed people in the U.S. are more likely than other workers to be highly satisfied with their jobs",
+   "url": "https://www.pewresearch.org/short-reads/2023/06/30/self-employed-people-in-the-us-are-more-likely-than-other-workers-to-be-highly-satisfied-with-their-jobs/",
+   "medium": "company",
+   "date": "2023-06-30",
+   "about": "Pew Research Center, pewresearch.org"
+  },
+  {
    "id": "c_fcd4bb246773",
    "title": "This time, it feels different",
    "url": "https://nadh.in/blog/this-time-it-feels-different/",
@@ -923,12 +1035,68 @@
    "about": "Kailash Nadh, nadh.in"
   },
   {
+   "id": "c_5a901eea8993",
+   "title": "Comparative well-being of the self-employed and paid employees in the USA",
+   "url": "https://link.springer.com/article/10.1007/s11187-019-00221-1",
+   "medium": "company",
+   "date": "2019-07-01",
+   "about": "Bencsik and Chuluun, Small Business Economics, link.springer.com"
+  },
+  {
+   "id": "c_a165754ab2ab",
+   "title": "2027 release schedule",
+   "url": "https://www.census.gov/econ/bfs/release_schedule.html",
+   "medium": "company",
+   "date": null,
+   "about": "U.S. Census Bureau, census.gov"
+  },
+  {
+   "id": "c_95a7a561e0c8",
+   "title": "The Earnings of Self-Employed Workers",
+   "url": "https://www.nber.org/be/20251/earnings-self-employed-workers",
+   "medium": "company",
+   "date": null,
+   "about": "National Bureau of Economic Research, nber.org"
+  },
+  {
+   "id": "c_89919df4d031",
+   "title": "2025 B2B SaaS Performance Metrics Benchmarks",
+   "url": "https://www.benchmarkit.ai/2025benchmarks",
+   "medium": "company",
+   "date": null,
+   "about": "Benchmarkit, benchmarkit.ai"
+  },
+  {
+   "id": "c_64493cf1e893",
+   "title": "Table 7. Survival of private sector establishments by opening year",
+   "url": "https://www.bls.gov/bdm/us_age_naics_00_table7.txt",
+   "medium": "company",
+   "date": null,
+   "about": "U.S. Bureau of Labor Statistics, bls.gov"
+  },
+  {
+   "id": "c_6367f2f5f421",
+   "title": "Tax data reveal rewards and risks of self-employment",
+   "url": "https://www.minneapolisfed.org/article/2025/tax-data-reveal-rewards-and-risks-of-self-employment",
+   "medium": "company",
+   "date": null,
+   "about": "Federal Reserve Bank of Minneapolis, minneapolisfed.org"
+  },
+  {
    "id": "c_5b5ff32a6f51",
    "title": "Artificial Intelligence and the Rise of Independent Work",
    "url": "https://www.mercatus.org/media/186761/download",
    "medium": "paper",
    "date": null,
    "about": "Liya Palagashvili, mercatus.org"
+  },
+  {
+   "id": "c_448057150a60",
+   "title": "Business Formation Statistics: definitions",
+   "url": "https://www.census.gov/econ/bfs/definitions.html",
+   "medium": "company",
+   "date": null,
+   "about": "U.S. Census Bureau, census.gov"
   },
   {
    "id": "c_1d7f745ab159",

@@ -1,0 +1,28 @@
+{
+ "id": "c_95a7a561e0c8",
+ "title": "The Earnings of Self-Employed Workers",
+ "url": "https://www.nber.org/be/20251/earnings-self-employed-workers",
+ "medium": "company",
+ "date": null,
+ "host": "nber.org",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_national-bureau-of-economic-research",
+   "slug": "national-bureau-of-economic-research",
+   "name": "National Bureau of Economic Research"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "why-start-a-company-now"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "o_national-bureau-of-economic-research",
+ "slug": "national-bureau-of-economic-research",
+ "name": "National Bureau of Economic Research",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_95a7a561e0c8",
+     "title": "The Earnings of Self-Employed Workers",
+     "url": "https://www.nber.org/be/20251/earnings-self-employed-workers",
+     "medium": "company",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

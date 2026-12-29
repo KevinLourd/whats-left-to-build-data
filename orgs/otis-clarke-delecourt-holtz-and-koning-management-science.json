@@ -1,0 +1,26 @@
+{
+ "id": "o_otis-clarke-delecourt-holtz-and-koning-management-science",
+ "slug": "otis-clarke-delecourt-holtz-and-koning-management-science",
+ "name": "Otis, Clarke, Delecourt, Holtz and Koning, Management Science",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_3f7b7495f81e",
+     "title": "The Uneven Impact of Generative AI on Entrepreneurial Performance",
+     "url": "https://escholarship.org/content/qt0fb001r8/qt0fb001r8.pdf",
+     "medium": "company",
+     "date": "2026-07-10"
+    }
+   ]
+  }
+ ]
+}

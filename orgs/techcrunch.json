@@ -9,6 +9,20 @@
  "maps": [],
  "contents": [
   {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_598d1e2e5892",
+     "title": "The App Store is booming again, and AI may be why",
+     "url": "https://techcrunch.com/2026/04/18/the-app-store-is-booming-again-and-ai-may-be-why/",
+     "medium": "company",
+     "date": "2026-04-18"
+    }
+   ]
+  },
+  {
    "medium": "press",
    "mediumName": "Press",
    "count": 1,

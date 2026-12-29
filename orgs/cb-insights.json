@@ -1,0 +1,26 @@
+{
+ "id": "o_cb-insights",
+ "slug": "cb-insights",
+ "name": "CB Insights",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_83d1309b0517",
+     "title": "Why Startups Fail: Top 9 Reasons",
+     "url": "https://www.cbinsights.com/research/report/startup-failure-reasons-top/",
+     "medium": "company",
+     "date": "2026-03-05"
+    }
+   ]
+  }
+ ]
+}

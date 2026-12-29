@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 48,
+ "count": 66,
  "orgs": [
   {
    "id": "o_37signals",
@@ -11,6 +11,17 @@
    "country": null,
    "people": 1,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_9to5mac-reporting-the-new-york-times-and-sensor-tower",
+   "slug": "9to5mac-reporting-the-new-york-times-and-sensor-tower",
+   "name": "9to5Mac, reporting The New York Times and Sensor Tower",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -58,6 +69,17 @@
    "maps": []
   },
   {
+   "id": "o_anthropic",
+   "slug": "anthropic",
+   "name": "Anthropic",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_base44",
    "slug": "base44",
    "name": "Base44",
@@ -91,6 +113,28 @@
    "maps": []
   },
   {
+   "id": "o_benchmarkit",
+   "slug": "benchmarkit",
+   "name": "Benchmarkit",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_bencsik-and-chuluun-small-business-economics",
+   "slug": "bencsik-and-chuluun-small-business-economics",
+   "name": "Bencsik and Chuluun, Small Business Economics",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_bessemer-venture-partners",
    "slug": "bessemer-venture-partners",
    "name": "Bessemer Venture Partners",
@@ -99,6 +143,28 @@
    "country": null,
    "people": 2,
    "contents": 4,
+   "maps": []
+  },
+  {
+   "id": "o_cb-insights",
+   "slug": "cb-insights",
+   "name": "CB Insights",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_companies-house",
+   "slug": "companies-house",
+   "name": "Companies House",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -121,6 +187,17 @@
    "country": null,
    "people": 1,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_edoardo-marchesi-university-of-chicago-dissertation",
+   "slug": "edoardo-marchesi-university-of-chicago-dissertation",
+   "name": "Edoardo Marchesi, University of Chicago dissertation",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -179,6 +256,17 @@
    "maps": []
   },
   {
+   "id": "o_federal-reserve-bank-of-minneapolis",
+   "slug": "federal-reserve-bank-of-minneapolis",
+   "name": "Federal Reserve Bank of Minneapolis",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_fin-formerly-intercom",
    "slug": "fin-formerly-intercom",
    "name": "Fin (formerly Intercom)",
@@ -209,6 +297,28 @@
    "country": null,
    "people": 1,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_global-entrepreneurship-monitor",
+   "slug": "global-entrepreneurship-monitor",
+   "name": "Global Entrepreneurship Monitor",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_golance",
+   "slug": "golance",
+   "name": "goLance",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -245,6 +355,17 @@
    "maps": []
   },
   {
+   "id": "o_indeed-hiring-lab",
+   "slug": "indeed-hiring-lab",
+   "name": "Indeed Hiring Lab",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_inkdrop",
    "slug": "inkdrop",
    "name": "Inkdrop",
@@ -264,6 +385,17 @@
    "country": null,
    "people": 1,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_insee",
+   "slug": "insee",
+   "name": "INSEE",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -344,6 +476,17 @@
    "maps": []
   },
   {
+   "id": "o_national-bureau-of-economic-research",
+   "slug": "national-bureau-of-economic-research",
+   "name": "National Bureau of Economic Research",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_nomads",
    "slug": "nomads",
    "name": "Nomads",
@@ -363,6 +506,28 @@
    "country": null,
    "people": 1,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_otis-clarke-delecourt-holtz-and-koning-management-science",
+   "slug": "otis-clarke-delecourt-holtz-and-koning-management-science",
+   "name": "Otis, Clarke, Delecourt, Holtz and Koning, Management Science",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_pew-research-center",
+   "slug": "pew-research-center",
+   "name": "Pew Research Center",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -421,6 +586,17 @@
    "maps": []
   },
   {
+   "id": "o_stripe",
+   "slug": "stripe",
+   "name": "Stripe",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_sundial",
    "slug": "sundial",
    "name": "Sundial",
@@ -450,7 +626,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 2,
    "maps": []
   },
   {
@@ -484,6 +660,28 @@
    "country": null,
    "people": 1,
    "contents": 4,
+   "maps": []
+  },
+  {
+   "id": "o_u-s-bureau-of-labor-statistics",
+   "slug": "u-s-bureau-of-labor-statistics",
+   "name": "U.S. Bureau of Labor Statistics",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_u-s-census-bureau",
+   "slug": "u-s-census-bureau",
+   "name": "U.S. Census Bureau",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 3,
    "maps": []
   },
   {

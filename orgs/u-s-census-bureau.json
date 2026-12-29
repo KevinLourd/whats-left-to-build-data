@@ -1,0 +1,47 @@
+{
+ "id": "o_u-s-census-bureau",
+ "slug": "u-s-census-bureau",
+ "name": "U.S. Census Bureau",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_a165754ab2ab",
+     "title": "2027 release schedule",
+     "url": "https://www.census.gov/econ/bfs/release_schedule.html",
+     "medium": "company",
+     "date": null
+    },
+    {
+     "id": "c_448057150a60",
+     "title": "Business Formation Statistics: definitions",
+     "url": "https://www.census.gov/econ/bfs/definitions.html",
+     "medium": "company",
+     "date": null
+    }
+   ]
+  },
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_f4f3ff4f82d1",
+     "title": "Business Formation Statistics, monthly data file",
+     "url": "https://www.census.gov/econ/bfs/csv/bfs_monthly.csv",
+     "medium": "official",
+     "date": "2026-12-11"
+    }
+   ]
+  }
+ ]
+}

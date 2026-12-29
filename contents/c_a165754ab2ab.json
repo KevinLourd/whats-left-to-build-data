@@ -1,0 +1,28 @@
+{
+ "id": "c_a165754ab2ab",
+ "title": "2027 release schedule",
+ "url": "https://www.census.gov/econ/bfs/release_schedule.html",
+ "medium": "company",
+ "date": null,
+ "host": "census.gov",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_u-s-census-bureau",
+   "slug": "u-s-census-bureau",
+   "name": "U.S. Census Bureau"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "why-start-a-company-now"
+ ]
+}

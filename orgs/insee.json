@@ -1,0 +1,26 @@
+{
+ "id": "o_insee",
+ "slug": "insee",
+ "name": "INSEE",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_4bb5ff4347fc",
+     "title": "Créations d'entreprises, novembre 2026, Informations rapides 311",
+     "url": "https://www.insee.fr/fr/statistiques/9193578",
+     "medium": "official",
+     "date": "2026-12-18"
+    }
+   ]
+  }
+ ]
+}

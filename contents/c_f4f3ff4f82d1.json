@@ -1,0 +1,28 @@
+{
+ "id": "c_f4f3ff4f82d1",
+ "title": "Business Formation Statistics, monthly data file",
+ "url": "https://www.census.gov/econ/bfs/csv/bfs_monthly.csv",
+ "medium": "official",
+ "date": "2026-12-11",
+ "host": "census.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_u-s-census-bureau",
+   "slug": "u-s-census-bureau",
+   "name": "U.S. Census Bureau"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "why-start-a-company-now"
+ ]
+}

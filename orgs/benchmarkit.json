@@ -1,0 +1,26 @@
+{
+ "id": "o_benchmarkit",
+ "slug": "benchmarkit",
+ "name": "Benchmarkit",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_89919df4d031",
+     "title": "2025 B2B SaaS Performance Metrics Benchmarks",
+     "url": "https://www.benchmarkit.ai/2025benchmarks",
+     "medium": "company",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

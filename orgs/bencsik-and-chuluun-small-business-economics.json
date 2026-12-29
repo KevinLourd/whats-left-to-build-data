@@ -1,0 +1,26 @@
+{
+ "id": "o_bencsik-and-chuluun-small-business-economics",
+ "slug": "bencsik-and-chuluun-small-business-economics",
+ "name": "Bencsik and Chuluun, Small Business Economics",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_5a901eea8993",
+     "title": "Comparative well-being of the self-employed and paid employees in the USA",
+     "url": "https://link.springer.com/article/10.1007/s11187-019-00221-1",
+     "medium": "company",
+     "date": "2019-07-01"
+    }
+   ]
+  }
+ ]
+}

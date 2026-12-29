@@ -1,0 +1,28 @@
+{
+ "id": "c_eb3bbaf1174c",
+ "title": "Plans and pricing",
+ "url": "https://claude.com/pricing",
+ "medium": "company",
+ "date": "2026-12-29",
+ "host": "claude.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_anthropic",
+   "slug": "anthropic",
+   "name": "Anthropic"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "why-start-a-company-now"
+ ]
+}

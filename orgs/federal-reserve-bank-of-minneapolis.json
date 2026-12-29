@@ -1,0 +1,26 @@
+{
+ "id": "o_federal-reserve-bank-of-minneapolis",
+ "slug": "federal-reserve-bank-of-minneapolis",
+ "name": "Federal Reserve Bank of Minneapolis",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_6367f2f5f421",
+     "title": "Tax data reveal rewards and risks of self-employment",
+     "url": "https://www.minneapolisfed.org/article/2025/tax-data-reveal-rewards-and-risks-of-self-employment",
+     "medium": "company",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

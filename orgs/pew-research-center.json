@@ -1,0 +1,26 @@
+{
+ "id": "o_pew-research-center",
+ "slug": "pew-research-center",
+ "name": "Pew Research Center",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_5653f0e30f94",
+     "title": "Self-employed people in the U.S. are more likely than other workers to be highly satisfied with their jobs",
+     "url": "https://www.pewresearch.org/short-reads/2023/06/30/self-employed-people-in-the-us-are-more-likely-than-other-workers-to-be-highly-satisfied-with-their-jobs/",
+     "medium": "company",
+     "date": "2023-06-30"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "o_anthropic",
+ "slug": "anthropic",
+ "name": "Anthropic",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_eb3bbaf1174c",
+     "title": "Plans and pricing",
+     "url": "https://claude.com/pricing",
+     "medium": "company",
+     "date": "2026-12-29"
+    }
+   ]
+  }
+ ]
+}

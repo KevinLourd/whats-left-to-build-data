@@ -1,0 +1,26 @@
+{
+ "id": "o_companies-house",
+ "slug": "companies-house",
+ "name": "Companies House",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_460c1ec62c14",
+     "title": "Incorporated companies in the UK: July to September 2026",
+     "url": "https://www.gov.uk/government/statistics/incorporated-companies-in-the-uk-july-to-september-2026/incorporated-companies-in-the-uk-july-to-september-2026",
+     "medium": "official",
+     "date": "2026-10-29"
+    }
+   ]
+  }
+ ]
+}

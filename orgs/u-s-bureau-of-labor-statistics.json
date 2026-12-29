@@ -1,0 +1,26 @@
+{
+ "id": "o_u-s-bureau-of-labor-statistics",
+ "slug": "u-s-bureau-of-labor-statistics",
+ "name": "U.S. Bureau of Labor Statistics",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_64493cf1e893",
+     "title": "Table 7. Survival of private sector establishments by opening year",
+     "url": "https://www.bls.gov/bdm/us_age_naics_00_table7.txt",
+     "medium": "company",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

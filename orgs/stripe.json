@@ -1,0 +1,26 @@
+{
+ "id": "o_stripe",
+ "slug": "stripe",
+ "name": "Stripe",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_f422255fd0b9",
+     "title": "Solo founding is at an all-time high: Top performers have these traits in common",
+     "url": "https://stripe.com/blog/top-solo-founder-traits",
+     "medium": "company",
+     "date": "2026-05-28"
+    }
+   ]
+  }
+ ]
+}

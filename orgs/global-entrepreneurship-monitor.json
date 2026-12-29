@@ -1,0 +1,26 @@
+{
+ "id": "o_global-entrepreneurship-monitor",
+ "slug": "global-entrepreneurship-monitor",
+ "name": "Global Entrepreneurship Monitor",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_fd8a08d6031b",
+     "title": "GEM 2025/2026 Global Report: From Uncertainty To Opportunity",
+     "url": "https://assets.pulsefoundation.be/docs/2026/01/gem-2025-2026-global-report.pdf",
+     "medium": "company",
+     "date": "2026-02-26"
+    }
+   ]
+  }
+ ]
+}

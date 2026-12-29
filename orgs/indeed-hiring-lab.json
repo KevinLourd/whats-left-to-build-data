@@ -1,0 +1,26 @@
+{
+ "id": "o_indeed-hiring-lab",
+ "slug": "indeed-hiring-lab",
+ "name": "Indeed Hiring Lab",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_1e85cad98ac5",
+     "title": "The Labor Market Is Tilting Toward Seniority",
+     "url": "https://www.hiringlab.org/2026/07/23/the-labor-market-is-tilting-toward-seniority/",
+     "medium": "company",
+     "date": "2026-07-23"
+    }
+   ]
+  }
+ ]
+}

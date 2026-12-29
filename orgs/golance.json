@@ -1,0 +1,26 @@
+{
+ "id": "o_golance",
+ "slug": "golance",
+ "name": "goLance",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_2466503b575a",
+     "title": "Freelance full stack developer rates, 2026",
+     "url": "https://golance.com/hiring/best-freelance-full-stack-developers-hourly-rate",
+     "medium": "company",
+     "date": "2026-12-29"
+    }
+   ]
+  }
+ ]
+}
