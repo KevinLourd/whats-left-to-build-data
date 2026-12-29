@@ -1,0 +1,26 @@
+{
+ "id": "o_georgia-tech-college-of-engineering",
+ "slug": "georgia-tech-college-of-engineering",
+ "name": "Georgia Tech College of Engineering",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_03be7fd0016e",
+     "title": "Force multiplying security through technology",
+     "url": "https://coe.gatech.edu/news/2019/11/force-multiplying-security-through-technology",
+     "medium": "official",
+     "date": "2019-11"
+    }
+   ]
+  }
+ ]
+}

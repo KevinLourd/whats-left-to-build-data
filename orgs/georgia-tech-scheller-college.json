@@ -1,0 +1,26 @@
+{
+ "id": "o_georgia-tech-scheller-college",
+ "slug": "georgia-tech-scheller-college",
+ "name": "Georgia Tech Scheller College",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_70ae5216e5ed",
+     "title": "Entrepreneurs of Scheller: Paige Todd",
+     "url": "https://www.scheller.gatech.edu/news/2025/entrepreneurs-of-scheller-paige-todd.html",
+     "medium": "official",
+     "date": "2025"
+    }
+   ]
+  }
+ ]
+}

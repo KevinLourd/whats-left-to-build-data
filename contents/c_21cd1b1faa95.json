@@ -1,0 +1,26 @@
+{
+ "id": "c_21cd1b1faa95",
+ "title": "Rekor",
+ "url": "https://www.rekor.ai",
+ "medium": "company",
+ "date": null,
+ "host": "rekor.ai",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_rekor-systems",
+   "slug": "rekor-systems",
+   "name": "Rekor Systems"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

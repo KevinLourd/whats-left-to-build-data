@@ -1,0 +1,26 @@
+{
+ "id": "o_fox6-news",
+ "slug": "fox6-news",
+ "name": "FOX6 News",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_e115db442196",
+     "title": "Kenosha police move from Flock to Axon",
+     "url": "https://www.fox6now.com/news/kenosha-police-flock-axon-surveillance",
+     "medium": "press",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

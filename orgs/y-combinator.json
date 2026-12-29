@@ -1,0 +1,26 @@
+{
+ "id": "o_y-combinator",
+ "slug": "y-combinator",
+ "name": "Y Combinator",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_e97943c774f8",
+     "title": "Flock Safety",
+     "url": "https://www.ycombinator.com/companies/flock-safety",
+     "medium": "company",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

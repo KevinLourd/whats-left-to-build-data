@@ -1,0 +1,26 @@
+{
+ "id": "o_george-mason-university-cebcp",
+ "slug": "george-mason-university-cebcp",
+ "name": "George Mason University, CEBCP",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "report",
+   "mediumName": "Report",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_ab0df81cc90a",
+     "title": "National survey of license plate reader use",
+     "url": "https://cebcp.org/wp-content/lpr/LPR-National-Survey-Report-2016.pdf",
+     "medium": "report",
+     "date": "2016-12"
+    }
+   ]
+  }
+ ]
+}

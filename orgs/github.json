@@ -1,0 +1,26 @@
+{
+ "id": "o_github",
+ "slug": "github",
+ "name": "GitHub",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_dfef2997549f",
+     "title": "fast-alpr",
+     "url": "https://github.com/ankandrew/fast-alpr",
+     "medium": "official",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

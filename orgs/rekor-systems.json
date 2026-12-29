@@ -1,0 +1,26 @@
+{
+ "id": "o_rekor-systems",
+ "slug": "rekor-systems",
+ "name": "Rekor Systems",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_21cd1b1faa95",
+     "title": "Rekor",
+     "url": "https://www.rekor.ai",
+     "medium": "company",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

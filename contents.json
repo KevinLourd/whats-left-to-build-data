@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 138,
+ "count": 154,
  "contents": [
   {
    "id": "c_eb3bbaf1174c",
@@ -41,6 +41,14 @@
    "medium": "official",
    "date": "2026-12-11",
    "about": "U.S. Census Bureau, census.gov"
+  },
+  {
+   "id": "c_ad6098727d09",
+   "title": "Flock cuts staff, promises stronger safeguards",
+   "url": "https://www.carscoops.com/2341582/flock-cut-staff-stronger-safeguards/",
+   "medium": "press",
+   "date": "2026-12-09",
+   "about": "Carscoops, carscoops.com"
   },
   {
    "id": "c_e7c00a4e41df",
@@ -91,6 +99,14 @@
    "about": "Pieter Levels, levels.io"
   },
   {
+   "id": "c_08d020db0bba",
+   "title": "What we know and don't know about Flock's license plate cameras",
+   "url": "https://www.pewresearch.org/short-reads/2026/11/09/what-we-know-and-dont-know-about-flocks-license-plate-cameras/",
+   "medium": "report",
+   "date": "2026-11-09",
+   "about": "Pew Research Center, pewresearch.org"
+  },
+  {
    "id": "c_460c1ec62c14",
    "title": "Incorporated companies in the UK: July to September 2026",
    "url": "https://www.gov.uk/government/statistics/incorporated-companies-in-the-uk-july-to-september-2026/incorporated-companies-in-the-uk-july-to-september-2026",
@@ -129,6 +145,14 @@
    "medium": "blog",
    "date": "2026-10-08",
    "about": "Geoffrey Huntley, ghuntley.com"
+  },
+  {
+   "id": "c_b06559c82a8d",
+   "title": "Flock cameras and other license plate readers",
+   "url": "https://www.eff.org/node/112630",
+   "medium": "report",
+   "date": "2026-10",
+   "about": "Electronic Frontier Foundation, eff.org"
   },
   {
    "id": "c_30b722c5b04f",
@@ -179,6 +203,14 @@
    "about": "Benedict Evans, ben-evans.com"
   },
   {
+   "id": "c_942545e90059",
+   "title": "Cities are dropping Flock's surveillance cameras at a record pace",
+   "url": "https://www.techspot.com/news/113668-cities-dropping-flock-surveillance-cameras-record-pace.html",
+   "medium": "press",
+   "date": "2026-08-30",
+   "about": "TechSpot, techspot.com"
+  },
+  {
    "id": "c_7222b6a1d6a8",
    "title": "How agents transform the workflow, the organization, and the competitive landscape",
    "url": "https://platforms.substack.com/p/how-agents-transform-the-workflow",
@@ -193,6 +225,30 @@
    "medium": "blog",
    "date": "2026-08-28",
    "about": "Ashu Garg, foundationcapital.com"
+  },
+  {
+   "id": "c_c7000f1cf7e9",
+   "title": "Flock, the $8 billion startup",
+   "url": "https://fortune.com/2026/08/24/flock-8-billion-startup-backed-a16z-tiger-surveillance-camera/",
+   "medium": "press",
+   "date": "2026-08-24",
+   "about": "Fortune, fortune.com"
+  },
+  {
+   "id": "c_1f4699315cc6",
+   "title": "Do Flock cameras actually work?",
+   "url": "https://www.city-journal.org/article/flock-cameras-automatic-license-plate-readers",
+   "medium": "press",
+   "date": "2026-08-24",
+   "about": "City Journal, city-journal.org"
+  },
+  {
+   "id": "c_8e0420a6c9d3",
+   "title": "Flock competitors seek to benefit from public backlash",
+   "url": "https://www.opb.org/article/2026/08/22/flock-competitors-seek-to-benefit-from-public-backlash/",
+   "medium": "press",
+   "date": "2026-08-22",
+   "about": "OPB, opb.org"
   },
   {
    "id": "c_6d70d6699ec8",
@@ -963,6 +1019,14 @@
    "about": "Justin Jackson, justinjackson.ca"
   },
   {
+   "id": "c_70ae5216e5ed",
+   "title": "Entrepreneurs of Scheller: Paige Todd",
+   "url": "https://www.scheller.gatech.edu/news/2025/entrepreneurs-of-scheller-paige-todd.html",
+   "medium": "official",
+   "date": "2025",
+   "about": "Georgia Tech Scheller College, scheller.gatech.edu"
+  },
+  {
    "id": "c_29e0da69c46d",
    "title": "My minimal solo founder setup with 100% automation and 99% profit margins",
    "url": "https://levels.io/minimal-solo-founder-100-automation",
@@ -1035,12 +1099,52 @@
    "about": "Kailash Nadh, nadh.in"
   },
   {
+   "id": "c_03be7fd0016e",
+   "title": "Force multiplying security through technology",
+   "url": "https://coe.gatech.edu/news/2019/11/force-multiplying-security-through-technology",
+   "medium": "official",
+   "date": "2019-11",
+   "about": "Georgia Tech College of Engineering, coe.gatech.edu"
+  },
+  {
    "id": "c_5a901eea8993",
    "title": "Comparative well-being of the self-employed and paid employees in the USA",
    "url": "https://link.springer.com/article/10.1007/s11187-019-00221-1",
    "medium": "company",
    "date": "2019-07-01",
    "about": "Bencsik and Chuluun, Small Business Economics, link.springer.com"
+  },
+  {
+   "id": "c_ab0df81cc90a",
+   "title": "National survey of license plate reader use",
+   "url": "https://cebcp.org/wp-content/lpr/LPR-National-Survey-Report-2016.pdf",
+   "medium": "report",
+   "date": "2016-12",
+   "about": "George Mason University, CEBCP, cebcp.org"
+  },
+  {
+   "id": "c_e97943c774f8",
+   "title": "Flock Safety",
+   "url": "https://www.ycombinator.com/companies/flock-safety",
+   "medium": "company",
+   "date": null,
+   "about": "Y Combinator, ycombinator.com"
+  },
+  {
+   "id": "c_e115db442196",
+   "title": "Kenosha police move from Flock to Axon",
+   "url": "https://www.fox6now.com/news/kenosha-police-flock-axon-surveillance",
+   "medium": "press",
+   "date": null,
+   "about": "FOX6 News, fox6now.com"
+  },
+  {
+   "id": "c_dfef2997549f",
+   "title": "fast-alpr",
+   "url": "https://github.com/ankandrew/fast-alpr",
+   "medium": "official",
+   "date": null,
+   "about": "GitHub, github.com"
   },
   {
    "id": "c_a165754ab2ab",
@@ -1057,6 +1161,14 @@
    "medium": "company",
    "date": null,
    "about": "National Bureau of Economic Research, nber.org"
+  },
+  {
+   "id": "c_90966ee605dd",
+   "title": "Flock Safety",
+   "url": "https://sacra.com/c/flock-safety/",
+   "medium": "report",
+   "date": null,
+   "about": "Sacra, sacra.com"
   },
   {
    "id": "c_89919df4d031",
@@ -1099,12 +1211,28 @@
    "about": "U.S. Census Bureau, census.gov"
   },
   {
+   "id": "c_21cd1b1faa95",
+   "title": "Rekor",
+   "url": "https://www.rekor.ai",
+   "medium": "company",
+   "date": null,
+   "about": "Rekor Systems, rekor.ai"
+  },
+  {
    "id": "c_1d7f745ab159",
    "title": "The Vanishing Advantage of Specialization: AI, Knowledge Utilization, and the Boundary of the Firm",
    "url": "https://www.brookings.edu/wp-content/uploads/2026/09/4b_Garicano.pdf",
    "medium": "paper",
    "date": null,
    "about": "Luis Garicano, brookings.edu"
+  },
+  {
+   "id": "c_13e3baa021fb",
+   "title": "Other license plate reader vendors",
+   "url": "https://www.aclu.org/news/privacy-technology/other-alpr-vendors",
+   "medium": "blog",
+   "date": null,
+   "about": "ACLU, aclu.org"
   }
  ]
 }

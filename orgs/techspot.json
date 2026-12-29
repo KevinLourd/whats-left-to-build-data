@@ -1,0 +1,26 @@
+{
+ "id": "o_techspot",
+ "slug": "techspot",
+ "name": "TechSpot",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_942545e90059",
+     "title": "Cities are dropping Flock's surveillance cameras at a record pace",
+     "url": "https://www.techspot.com/news/113668-cities-dropping-flock-surveillance-cameras-record-pace.html",
+     "medium": "press",
+     "date": "2026-08-30"
+    }
+   ]
+  }
+ ]
+}

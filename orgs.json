@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 66,
+ "count": 81,
  "orgs": [
   {
    "id": "o_37signals",
@@ -17,6 +17,17 @@
    "id": "o_9to5mac-reporting-the-new-york-times-and-sensor-tower",
    "slug": "9to5mac-reporting-the-new-york-times-and-sensor-tower",
    "name": "9to5Mac, reporting The New York Times and Sensor Tower",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_aclu",
+   "slug": "aclu",
+   "name": "ACLU",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -146,9 +157,31 @@
    "maps": []
   },
   {
+   "id": "o_carscoops",
+   "slug": "carscoops",
+   "name": "Carscoops",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_cb-insights",
    "slug": "cb-insights",
    "name": "CB Insights",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_city-journal",
+   "slug": "city-journal",
+   "name": "City Journal",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -193,6 +226,17 @@
    "id": "o_edoardo-marchesi-university-of-chicago-dissertation",
    "slug": "edoardo-marchesi-university-of-chicago-dissertation",
    "name": "Edoardo Marchesi, University of Chicago dissertation",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_electronic-frontier-foundation",
+   "slug": "electronic-frontier-foundation",
+   "name": "Electronic Frontier Foundation",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -278,6 +322,17 @@
    "maps": []
   },
   {
+   "id": "o_fortune",
+   "slug": "fortune",
+   "name": "Fortune",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_foundation-capital",
    "slug": "foundation-capital",
    "name": "Foundation Capital",
@@ -289,6 +344,17 @@
    "maps": []
   },
   {
+   "id": "o_fox6-news",
+   "slug": "fox6-news",
+   "name": "FOX6 News",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_gebeya",
    "slug": "gebeya",
    "name": "Gebeya",
@@ -297,6 +363,50 @@
    "country": null,
    "people": 1,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_george-mason-university-cebcp",
+   "slug": "george-mason-university-cebcp",
+   "name": "George Mason University, CEBCP",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_georgia-tech-college-of-engineering",
+   "slug": "georgia-tech-college-of-engineering",
+   "name": "Georgia Tech College of Engineering",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_georgia-tech-scheller-college",
+   "slug": "georgia-tech-scheller-college",
+   "name": "Georgia Tech Scheller College",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_github",
+   "slug": "github",
+   "name": "GitHub",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -509,6 +619,17 @@
    "maps": []
   },
   {
+   "id": "o_opb",
+   "slug": "opb",
+   "name": "OPB",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_otis-clarke-delecourt-holtz-and-koning-management-science",
    "slug": "otis-clarke-delecourt-holtz-and-koning-management-science",
    "name": "Otis, Clarke, Delecourt, Holtz and Koning, Management Science",
@@ -527,7 +648,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 2,
    "maps": []
   },
   {
@@ -553,6 +674,17 @@
    "maps": []
   },
   {
+   "id": "o_rekor-systems",
+   "slug": "rekor-systems",
+   "name": "Rekor Systems",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_remagine-ventures",
    "slug": "remagine-ventures",
    "name": "Remagine Ventures",
@@ -561,6 +693,17 @@
    "country": null,
    "people": 1,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_sacra",
+   "slug": "sacra",
+   "name": "Sacra",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -627,6 +770,17 @@
    "country": null,
    "people": 0,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_techspot",
+   "slug": "techspot",
+   "name": "TechSpot",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -704,6 +858,17 @@
    "country": null,
    "people": 1,
    "contents": 4,
+   "maps": []
+  },
+  {
+   "id": "o_y-combinator",
+   "slug": "y-combinator",
+   "name": "Y Combinator",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {

@@ -1,0 +1,26 @@
+{
+ "id": "o_city-journal",
+ "slug": "city-journal",
+ "name": "City Journal",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_1f4699315cc6",
+     "title": "Do Flock cameras actually work?",
+     "url": "https://www.city-journal.org/article/flock-cameras-automatic-license-plate-readers",
+     "medium": "press",
+     "date": "2026-08-24"
+    }
+   ]
+  }
+ ]
+}

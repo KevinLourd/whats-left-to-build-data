@@ -1,0 +1,26 @@
+{
+ "id": "o_electronic-frontier-foundation",
+ "slug": "electronic-frontier-foundation",
+ "name": "Electronic Frontier Foundation",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "report",
+   "mediumName": "Report",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_b06559c82a8d",
+     "title": "Flock cameras and other license plate readers",
+     "url": "https://www.eff.org/node/112630",
+     "medium": "report",
+     "date": "2026-10"
+    }
+   ]
+  }
+ ]
+}

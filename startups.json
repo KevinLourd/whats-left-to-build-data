@@ -1,5 +1,23 @@
 {
  "schema": 1,
- "count": 0,
- "startups": []
+ "count": 1,
+ "startups": [
+  {
+   "slug": "flock-safety",
+   "title": "Flock Safety when software is free: cameras stay, consent decides",
+   "summary": "Reading a license plate is already free: open code does it. Flock Safety sells the pole, the camera, the upkeep and a network shared by police departments. Free software leaves those standing. Public consent is the part that can fail, and hundreds of customers have already left.",
+   "date": "2026-12-29",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/flock-safety-7d5f5ca686468547.jpg",
+    "alt": "Chart of what protects Flock Safety today and in 2, 5 and 10 years if software becomes free to make"
+   },
+   "name": "Flock Safety",
+   "about": {
+    "batch": "Summer 2017",
+    "status": "Active",
+    "industry": "B2B, public safety",
+    "founded": 2017
+   }
+  }
+ ]
 }
