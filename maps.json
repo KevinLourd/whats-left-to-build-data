@@ -1,5 +1,14 @@
 {
  "schema": 1,
- "count": 0,
- "maps": []
+ "count": 1,
+ "maps": [
+  {
+   "id": "where-they-stand",
+   "title": "Where they stand",
+   "question": "Who believes what?",
+   "answer": "On software sold by subscription, 13 of the people read here expect agents to replace it, at least in part, 10 expect it to get stronger and 7 say it depends. On people, 17 of 23 say the essential part of building a company stays with them, at least in part.",
+   "dataDate": "2026-12-29",
+   "sources": 63
+  }
+ ]
 }

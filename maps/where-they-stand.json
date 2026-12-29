@@ -1,0 +1,1045 @@
+{
+ "id": "where-they-stand",
+ "title": "Where they stand",
+ "question": "Who believes what?",
+ "answer": "On software sold by subscription, 13 of the people read here expect agents to replace it, at least in part, 10 expect it to get stronger and 7 say it depends. On people, 17 of 23 say the essential part of building a company stays with them, at least in part.",
+ "dataDate": "2026-12-29",
+ "unit": "people",
+ "method": "48 founders, investors, researchers and critics were read, two to four texts each. AI placed each person on a line of five steps from the words of one text, and those words are quoted on the person's page. When a person wrote about a question several times, the newest text counts. The people were chosen for their disagreement and are no sample of anything: the count says who is read here, and says nothing about how many people agree with them.",
+ "leftOut": [
+  "A text with no clear position on a question was not placed on that question."
+ ],
+ "context": [],
+ "drawing": {
+  "kind": "debate",
+  "debates": [
+   {
+    "id": "saas",
+    "question": "Do AI agents replace software sold by subscription (SaaS)?",
+    "low": "Agents replace it",
+    "high": "It gets stronger",
+    "people": [
+     {
+      "slug": "amadou-daffe",
+      "name": "Amadou Daffe",
+      "value": -2,
+      "quote": "The future is not about software that you use. It is about agents that do.",
+      "content": "c_66ac31d272e2"
+     },
+     {
+      "slug": "april-dunford",
+      "name": "April Dunford",
+      "value": 0,
+      "quote": "a future in which at least some work is done by agents rather than humans",
+      "content": "c_5d42cce32f98"
+     },
+     {
+      "slug": "arvid-kahl",
+      "name": "Arvid Kahl",
+      "value": 2,
+      "quote": "Because it’s easy to vibe code a project, but it’s incredibly hard to vibe code a business.",
+      "content": "c_21af1d47e886"
+     },
+     {
+      "slug": "ashu-garg",
+      "name": "Ashu Garg",
+      "value": -1,
+      "quote": "In the new AI world, buyers don’t purchase software; they purchase the outcomes it delivers.",
+      "content": "c_990a8bc87d1c"
+     },
+     {
+      "slug": "benedict-evans",
+      "name": "Benedict Evans",
+      "value": 1,
+      "quote": "First of all, most people are not tool builders",
+      "content": "c_4bff9357fa92"
+     },
+     {
+      "slug": "christoph-janz",
+      "name": "Christoph Janz",
+      "value": -1,
+      "quote": "2010-style SaaS investing is dead.",
+      "content": "c_dbe6e9042829"
+     },
+     {
+      "slug": "dan-shipper",
+      "name": "Dan Shipper",
+      "value": 1,
+      "quote": "We haven’t ditched software-as-a-service (SaaS) products in favor of vibe coded apps.",
+      "content": "c_a0b223dc170b"
+     },
+     {
+      "slug": "daniel-petre",
+      "name": "Daniel Petre",
+      "value": -1,
+      "quote": "The term is overblown, but the underlying threat is real.",
+      "content": "c_fbab25849b51"
+     },
+     {
+      "slug": "ed-zitron",
+      "name": "Ed Zitron",
+      "value": 1,
+      "quote": "And yet, the myth that LLMs are an existential threat to existing software companies has taken root in the market",
+      "content": "c_bea750ca5d3f"
+     },
+     {
+      "slug": "eze-vidra",
+      "name": "Eze Vidra",
+      "value": 1,
+      "quote": "That firsthand experience is what made me sceptical of the loudest narrative in enterprise software right now: that AI agents have made SaaS obsolete.",
+      "content": "c_ad9687240d18"
+     },
+     {
+      "slug": "geoffrey-huntley",
+      "name": "Geoffrey Huntley",
+      "value": -2,
+      "quote": "If you're selling software without infrastructure or some other lock-in, you're hosed.",
+      "content": "c_6f968270581c"
+     },
+     {
+      "slug": "jamin-ball",
+      "name": "Jamin Ball",
+      "value": -1,
+      "quote": "most (vast majority, I think) of the incremental AI value created in software will go to agents.",
+      "content": "c_9a19b608385d"
+     },
+     {
+      "slug": "janelle-teng-wade",
+      "name": "Janelle Teng Wade",
+      "value": 0,
+      "quote": "Simply proclaiming that “AI is killing SaaS” does not capture the full nuances of the debate.",
+      "content": "c_765093b3466b"
+     },
+     {
+      "slug": "jason-fried",
+      "name": "Jason Fried",
+      "value": 1,
+      "quote": "it’s a lot harder to merge onto the highway these days.",
+      "content": "c_e7c00a4e41df"
+     },
+     {
+      "slug": "julie-zhuo",
+      "name": "Julie Zhuo",
+      "value": -1,
+      "quote": "After this, I thought to myself, I never want to use third-party software again.",
+      "content": "c_031eb2727742"
+     },
+     {
+      "slug": "julien-bek",
+      "name": "Julien Bek",
+      "value": -1,
+      "quote": "If you sell the tool, you’re in a race against the model.",
+      "content": "c_859e3d9dd216"
+     },
+     {
+      "slug": "julien-danjou",
+      "name": "Julien Danjou",
+      "value": 1,
+      "quote": "The SaaSpocalypse narrative confuses the death of lazy SaaS with the death of SaaS.",
+      "content": "c_300beb4c3b86"
+     },
+     {
+      "slug": "justin-jackson",
+      "name": "Justin Jackson",
+      "value": 0,
+      "quote": "My guess is that people will still want to buy certain types of software and tools \"off-the-shelf.\"",
+      "content": "c_7373b0ec8fdd"
+     },
+     {
+      "slug": "lexi-novitske",
+      "name": "Lexi Novitske",
+      "value": -1,
+      "quote": "It’s that AI as a technology will succeed so much that it makes the business models of the companies I back completely irrelevant.",
+      "content": "c_f5fa6120b432"
+     },
+     {
+      "slug": "lotan-levkowitz",
+      "name": "Lotan Levkowitz",
+      "value": 0,
+      "quote": "But anyone expecting this shift to mirror the success of SaaS is mistaken.",
+      "content": "c_37448bf9115a"
+     },
+     {
+      "slug": "marie-martens",
+      "name": "Marie Martens",
+      "value": 0,
+      "quote": "Everyone is asking if AI will kill SaaS, Tally included. My honest take: I don’t know.",
+      "content": "c_5464726ef3f0"
+     },
+     {
+      "slug": "nathan-benaich",
+      "name": "Nathan Benaich",
+      "value": 1,
+      "quote": "Yes, AI can make workflows more efficient. No, that doesn’t turn a services company into a software company.",
+      "content": "c_1420b9ea28a4"
+     },
+     {
+      "slug": "pieter-levels",
+      "name": "Pieter Levels",
+      "value": -2,
+      "quote": "There is a SaaSpocalypse due to AGI and denying it is wishful thinking",
+      "content": "c_6b5f839bddcf"
+     },
+     {
+      "slug": "rob-walling",
+      "name": "Rob Walling",
+      "value": 0,
+      "quote": "the biggest opportunity may be to stop selling the tool and start doing the work",
+      "content": "c_d23a4c4cb1f2"
+     },
+     {
+      "slug": "sarah-tavel",
+      "name": "Sarah Tavel",
+      "value": -1,
+      "quote": "rather than sell software to improve an end-user's productivity, founders should consider what it would look like to sell the work itself.",
+      "content": "c_cea034ff97fc"
+     },
+     {
+      "slug": "sean-blanchfield",
+      "name": "Sean Blanchfield",
+      "value": -2,
+      "quote": "Software products are collapsing into AI agents, and professional services are collapsing into AI agents too.",
+      "content": "c_7cb7464ea7ea"
+     },
+     {
+      "slug": "sebastian-siemiatkowski",
+      "name": "Sebastian Siemiatkowski",
+      "value": 0,
+      "quote": "much more likely is that we will see fewer SaaS consolidate the market",
+      "content": "c_b480474f9476"
+     },
+     {
+      "slug": "shamillah-bankiya",
+      "name": "Shamillah Bankiya",
+      "value": 1,
+      "quote": "In these greenfield categories, AI is not competing with entrenched SaaS, rather it is filling gaps that SaaS never closed.",
+      "content": "c_648eec81917f"
+     },
+     {
+      "slug": "sridhar-vembu",
+      "name": "Sridhar Vembu",
+      "value": -1,
+      "quote": "AI is the pin that is popping this inflated balloon.",
+      "content": "c_d1d12d708943"
+     },
+     {
+      "slug": "steven-sinofsky",
+      "name": "Steven Sinofsky",
+      "value": 2,
+      "quote": "We need vastly more software, not less.",
+      "content": "c_5cb60e3a2e70"
+     }
+    ]
+   },
+   {
+    "id": "human",
+    "question": "How much of building a company stays with people?",
+    "low": "Very little",
+    "high": "The essential part",
+    "people": [
+     {
+      "slug": "armin-ronacher",
+      "name": "Armin Ronacher",
+      "value": 1,
+      "quote": "Non-sentient machines will never be able to carry responsibility",
+      "content": "c_d6babd079b47"
+     },
+     {
+      "slug": "arvid-kahl",
+      "name": "Arvid Kahl",
+      "value": 2,
+      "quote": "The technical moat is disappearing, but the human moat – that’s something AI can’t replicate.",
+      "content": "c_02a0836f8074"
+     },
+     {
+      "slug": "ashu-garg",
+      "name": "Ashu Garg",
+      "value": 1,
+      "quote": "Intelligence matters enormously, but so do context, judgment, trust, incentives, taste, relationships",
+      "content": "c_7c028d9a21ef"
+     },
+     {
+      "slug": "charity-majors",
+      "name": "Charity Majors",
+      "value": 1,
+      "quote": "My money’s on humans for a good long time when it comes to creativity, inspiration, leaps of logic, and a lot of other things",
+      "content": "c_e12724fda620"
+     },
+     {
+      "slug": "dan-shipper",
+      "name": "Dan Shipper",
+      "value": 2,
+      "quote": "rare and valuable work must come from a human",
+      "content": "c_a0b223dc170b"
+     },
+     {
+      "slug": "ed-zitron",
+      "name": "Ed Zitron",
+      "value": 2,
+      "quote": "it does not replace jobs because it is incapable of human work",
+      "content": "c_a53418edcd90"
+     },
+     {
+      "slug": "elena-verna",
+      "name": "Elena Verna",
+      "value": 0,
+      "quote": "That’s the real shift that’s happening: not AI replacing humans, but AI replacing people who choose to keep doing the work AI can replace.",
+      "content": "c_2e63a591dd4a"
+     },
+     {
+      "slug": "eze-vidra",
+      "name": "Eze Vidra",
+      "value": 1,
+      "quote": "Human experts are still required, especially in regulated or high-stakes categories.",
+      "content": "c_d5a017478be3"
+     },
+     {
+      "slug": "geoffrey-huntley",
+      "name": "Geoffrey Huntley",
+      "value": 0,
+      "quote": "The models stopped being the constraint a long time ago; what's left is vision, verification and agency.",
+      "content": "c_6f968270581c"
+     },
+     {
+      "slug": "guta-tolmasquim",
+      "name": "Guta Tolmasquim",
+      "value": -1,
+      "quote": "deixando o humano mais para um papel de editor",
+      "content": "c_742d45bed3e4"
+     },
+     {
+      "slug": "jackson-g-lu",
+      "name": "Jackson G. Lu",
+      "value": 1,
+      "quote": "retain human judgment when making important decisions.",
+      "content": "c_869c12ad7df2"
+     },
+     {
+      "slug": "julie-zhuo",
+      "name": "Julie Zhuo",
+      "value": 1,
+      "quote": "But as answers become cheap, judgment becomes the bottleneck.",
+      "content": "c_f4d7d2699ec3"
+     },
+     {
+      "slug": "julien-bek",
+      "name": "Julien Bek",
+      "value": -1,
+      "quote": "Today’s judgement will become tomorrow’s intelligence.",
+      "content": "c_859e3d9dd216"
+     },
+     {
+      "slug": "julien-danjou",
+      "name": "Julien Danjou",
+      "value": 1,
+      "quote": "The AI wrote the code. The judgment about what code to write came from running the product.",
+      "content": "c_300beb4c3b86"
+     },
+     {
+      "slug": "justin-jackson",
+      "name": "Justin Jackson",
+      "value": 1,
+      "quote": "Producing good software still requires skilled developers and product people",
+      "content": "c_33dddba0ad21"
+     },
+     {
+      "slug": "kailash-nadh",
+      "name": "Kailash Nadh",
+      "value": 1,
+      "quote": "expert governance, curation, and trust are likely to become more valuable than the code itself",
+      "content": "c_d0748fe7e561"
+     },
+     {
+      "slug": "luis-garicano",
+      "name": "Luis Garicano",
+      "value": 1,
+      "quote": "An AI agent cannot be sued and cannot be fired.",
+      "content": "c_2fb9cc3a8d71"
+     },
+     {
+      "slug": "marie-martens",
+      "name": "Marie Martens",
+      "value": 1,
+      "quote": "To be clear: none of this replaces anyone. AI gives us a head start. We still check, iterate, and decide.",
+      "content": "c_5464726ef3f0"
+     },
+     {
+      "slug": "melissa-kwan",
+      "name": "Melissa Kwan",
+      "value": 2,
+      "quote": "AI has made people more efficient. It has not made teams obsolete.",
+      "content": "c_85b8aca93332"
+     },
+     {
+      "slug": "pieter-levels",
+      "name": "Pieter Levels",
+      "value": -2,
+      "quote": "Aim for 100% automation",
+      "content": "c_29e0da69c46d"
+     },
+     {
+      "slug": "sangeet-paul-choudary",
+      "name": "Sangeet Paul Choudary",
+      "value": -1,
+      "quote": "What looks like a permanent human bottleneck may merely be the next temporary inefficiency.",
+      "content": "c_1d33892ead9b"
+     },
+     {
+      "slug": "shamillah-bankiya",
+      "name": "Shamillah Bankiya",
+      "value": 1,
+      "quote": "But it cannot yet capture the full messiness that sits around it.",
+      "content": "c_c45d1b2b3e4c"
+     },
+     {
+      "slug": "takuya-matsuyama",
+      "name": "Takuya Matsuyama",
+      "value": 2,
+      "quote": "You are the only one who can build your own conviction.",
+      "content": "c_a272dc0961a8"
+     }
+    ]
+   },
+   {
+    "id": "team",
+    "question": "Can one person or a tiny team build a large company?",
+    "low": "No",
+    "high": "Yes",
+    "people": [
+     {
+      "slug": "armin-ronacher",
+      "name": "Armin Ronacher",
+      "value": -1,
+      "quote": "Bob might end up with a leaner and better company, but he might also end up alone with fewer and fewer customers and no business at all.",
+      "content": "c_dc87cbfc12bb"
+     },
+     {
+      "slug": "arvid-kahl",
+      "name": "Arvid Kahl",
+      "value": 1,
+      "quote": "it doesn’t require ten people anymore to build something meaningful. It might just require three, or two, or maybe just one.",
+      "content": "c_1844c623c0dc"
+     },
+     {
+      "slug": "ashu-garg",
+      "name": "Ashu Garg",
+      "value": 1,
+      "quote": "Two people and a compute budget can now build what used to require 100s of engineers over years.",
+      "content": "c_6feea1cf4d68"
+     },
+     {
+      "slug": "dan-shipper",
+      "name": "Dan Shipper",
+      "value": 2,
+      "quote": "We have four software products, each run by a single person. Ninety-nine percent of our code is written by AI agents.",
+      "content": "c_ae68955814d7"
+     },
+     {
+      "slug": "daniel-petre",
+      "name": "Daniel Petre",
+      "value": 1,
+      "quote": "A three-person team with API access can spin up something that is competitive with a supposedly defensible incumbent in months, not years.",
+      "content": "c_fbab25849b51"
+     },
+     {
+      "slug": "elena-simintzi",
+      "name": "Elena Simintzi",
+      "value": 1,
+      "quote": "With generative AI, startups are both leaner and successful.",
+      "content": "c_8e4e030b9aaa"
+     },
+     {
+      "slug": "elena-verna",
+      "name": "Elena Verna",
+      "value": 2,
+      "quote": "$80M ARR in just 7 months. With ~35 people. That’s not a typo. That’s the new normal - if you’re AI-native.",
+      "content": "c_f9cdf34a3b19"
+     },
+     {
+      "slug": "ethan-mollick",
+      "name": "Ethan Mollick",
+      "value": 1,
+      "quote": "what I saw in a couple of days was an order of magnitude further along the path to a real startup than I had seen out of students working over a full semester before AI.",
+      "content": "c_fe25f5f4d8d3"
+     },
+     {
+      "slug": "hyunjin-kim",
+      "name": "Hyunjin Kim",
+      "value": 1,
+      "quote": "AI-native firms are about 25% smaller in the YC sample and 12% smaller in the broader PitchBook sample.",
+      "content": "c_3274e8b77b64"
+     },
+     {
+      "slug": "liya-palagashvili",
+      "name": "Liya Palagashvili",
+      "value": 1,
+      "quote": "I think the paper is suggesting that AI may be lowering the cost of working independently rather than simply eliminating work.",
+      "content": "c_770d6659ee4c"
+     },
+     {
+      "slug": "maor-shlomo",
+      "name": "Maor Shlomo",
+      "value": 2,
+      "quote": "There will even be one-person unicorns.",
+      "content": "c_5dcd2d84a483"
+     },
+     {
+      "slug": "mariassunta-giannetti",
+      "name": "Mariassunta Giannetti",
+      "value": 0,
+      "quote": "individual entrants are smaller in scale, aggregate entry generates net employment",
+      "content": "c_b029aa3e151a"
+     },
+     {
+      "slug": "marie-martens",
+      "name": "Marie Martens",
+      "value": 1,
+      "quote": "Headcount is no longer a proxy for capability.",
+      "content": "c_d590826e6029"
+     },
+     {
+      "slug": "melissa-kwan",
+      "name": "Melissa Kwan",
+      "value": -2,
+      "quote": "It is incredibly rare, if not impossible, for a startup to be successful without a team behind it.",
+      "content": "c_85b8aca93332"
+     },
+     {
+      "slug": "nithin-kaimal",
+      "name": "Nithin Kaimal",
+      "value": 1,
+      "quote": "Skill density, not headcount, is what carries the work.",
+      "content": "c_d590ee1f259e"
+     },
+     {
+      "slug": "pieter-levels",
+      "name": "Pieter Levels",
+      "value": 1,
+      "quote": "My minimal solo founder setup with 100% automation and 99% profit margins",
+      "content": "c_29e0da69c46d"
+     },
+     {
+      "slug": "rembrand-koning",
+      "name": "Rembrand Koning",
+      "value": 1,
+      "quote": "they need roughly 20% to 30% fewer workers than non-AI startups, which really surprised us.",
+      "content": "c_6d70d6699ec8"
+     },
+     {
+      "slug": "sridhar-vembu",
+      "name": "Sridhar Vembu",
+      "value": 1,
+      "quote": "I would describe it as the conductor of the orchestra being able to deliver a complex musical performance all alone without other people involved",
+      "content": "c_6cf155c81972"
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 24,
+   "contents": [
+    {
+     "id": "c_6b5f839bddcf",
+     "title": "There is a SaaSpocalypse due to AGI and denying it is wishful thinking",
+     "url": "https://levels.io/saaspocalypse-due-to-agi",
+     "medium": "blog",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "c_dc87cbfc12bb",
+     "title": "Bob’s Company",
+     "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+     "medium": "blog",
+     "date": "2026-11-28"
+    },
+    {
+     "id": "c_6f968270581c",
+     "title": "nobody should type code by hand anymore. here's what's left.",
+     "url": "https://ghuntley.com/agency/",
+     "medium": "blog",
+     "date": "2026-10-13"
+    },
+    {
+     "id": "c_5464726ef3f0",
+     "title": "6 years in, $6 million far",
+     "url": "https://blog.tally.so/6-years-in-6-million-far/",
+     "medium": "blog",
+     "date": "2026-09-22"
+    },
+    {
+     "id": "c_4bff9357fa92",
+     "title": "AI, tools and transformation",
+     "url": "https://www.ben-evans.com/benedictevans/2026/9/3/ai-tools-and-transformation",
+     "medium": "blog",
+     "date": "2026-09-03"
+    },
+    {
+     "id": "c_7c028d9a21ef",
+     "title": "There will be no god model",
+     "url": "https://foundationcapital.com/ideas/there-will-be-no-god-model",
+     "medium": "blog",
+     "date": "2026-08-28"
+    },
+    {
+     "id": "c_a272dc0961a8",
+     "title": "Conviction: What 1.5 years and one burnout taught me about coding with AI agents",
+     "url": "https://www.devas.life/conviction-what-1-5-years-and-one-burnout-taught-me-about-coding-with-ai-agents/",
+     "medium": "blog",
+     "date": "2026-08-09"
+    },
+    {
+     "id": "c_7cb7464ea7ea",
+     "title": "The Company of Tomorrow (You Can't Fake AI-Native)",
+     "url": "https://seanblanchfield.com/2026/07/you-cant-fake-ai-native",
+     "medium": "blog",
+     "date": "2026-07-22"
+    },
+    {
+     "id": "c_7373b0ec8fdd",
+     "title": "The value of software in a Fable world",
+     "url": "https://justinjackson.ca/software-fable",
+     "medium": "blog",
+     "date": "2026-07-11"
+    },
+    {
+     "id": "c_d5a017478be3",
+     "title": "AI-Native Services: The New Startup Playbook",
+     "url": "https://www.vccafe.com/ai-native-services-the-new-startup-playbook/",
+     "medium": "blog",
+     "date": "2026-05-06"
+    },
+    {
+     "id": "c_ad9687240d18",
+     "title": "Why the “SaaSpocalypse” Is More Hype Than Obituary",
+     "url": "https://www.vccafe.com/why-the-saaspocalypse-is-more-hype-than-obituary/",
+     "medium": "blog",
+     "date": "2026-04-28"
+    },
+    {
+     "id": "c_d590826e6029",
+     "title": "The road from $4M to $5M ARR",
+     "url": "https://blog.tally.so/the-road-from-4m-to-5m-arr/",
+     "medium": "blog",
+     "date": "2026-04-15"
+    },
+    {
+     "id": "c_300beb4c3b86",
+     "title": "The SaaSpocalypse Won't Kill SaaS",
+     "url": "https://julien.danjou.info/blog/the-saaspocalypse-wont-kill-saas/",
+     "medium": "blog",
+     "date": "2026-03-31"
+    },
+    {
+     "id": "c_1844c623c0dc",
+     "title": "Data Is the Only Moat",
+     "url": "https://thebootstrappedfounder.com/data-is-the-only-moat/",
+     "medium": "blog",
+     "date": "2026-03-13"
+    },
+    {
+     "id": "c_6feea1cf4d68",
+     "title": "Taking stock of the SaaSpocalypse",
+     "url": "https://foundationcapital.com/taking-stock-of-the-saaspocalypse/",
+     "medium": "blog",
+     "date": "2026-02-28"
+    },
+    {
+     "id": "c_d6babd079b47",
+     "title": "The Final Bottleneck",
+     "url": "https://lucumr.pocoo.org/2026/2/13/the-final-bottleneck/",
+     "medium": "blog",
+     "date": "2026-02-13"
+    },
+    {
+     "id": "c_5cb60e3a2e70",
+     "title": "Death of Software. Nah.",
+     "url": "https://a16z.com/death-of-software-nah/",
+     "medium": "blog",
+     "date": "2026-02-06"
+    },
+    {
+     "id": "c_d0748fe7e561",
+     "title": "Code is cheap. Show me the talk.",
+     "url": "https://nadh.in/blog/code-is-cheap/",
+     "medium": "blog",
+     "date": "2026-01-30"
+    },
+    {
+     "id": "c_21af1d47e886",
+     "title": "Vibe Coding Won’t Kill SaaS",
+     "url": "https://thebootstrappedfounder.com/vibe-coding-wont-kill-saas/",
+     "medium": "blog",
+     "date": "2025-12-12"
+    },
+    {
+     "id": "c_990a8bc87d1c",
+     "title": "The $4.6T Services-as-Software opportunity: Lessons from the first year",
+     "url": "https://foundationcapital.com/the-4-6t-service-as-software-opportunity-lessons-from-year-one/",
+     "medium": "blog",
+     "date": "2025-07-03"
+    },
+    {
+     "id": "c_02a0836f8074",
+     "title": "AI is a Threat to SaaS Multiples",
+     "url": "https://thebootstrappedfounder.com/ai-is-a-threat-to-saas-multiples/",
+     "medium": "blog",
+     "date": "2025-06-06"
+    },
+    {
+     "id": "c_c45d1b2b3e4c",
+     "title": "Vibe-coding and the future of software agencies",
+     "url": "https://www.dawncapital.com/content-hub/vibe-coding-and-the-future-of-software-agencies",
+     "medium": "blog",
+     "date": "2025-04-22"
+    },
+    {
+     "id": "c_33dddba0ad21",
+     "title": "AI isn't going to build your startup",
+     "url": "https://justinjackson.ca/ai-build-saas",
+     "medium": "blog",
+     "date": "2025-02-14"
+    },
+    {
+     "id": "c_29e0da69c46d",
+     "title": "My minimal solo founder setup with 100% automation and 99% profit margins",
+     "url": "https://levels.io/minimal-solo-founder-100-automation",
+     "medium": "blog",
+     "date": "2024-11-22"
+    }
+   ]
+  },
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 15,
+   "contents": [
+    {
+     "id": "c_031eb2727742",
+     "title": "How to Stop Complaining About Your Software",
+     "url": "https://lg.substack.com/p/i-never-want-to-use-third-party-software",
+     "medium": "substack",
+     "date": "2026-09-09"
+    },
+    {
+     "id": "c_1d33892ead9b",
+     "title": "Scarcity and strategy - Misreading AI the way Hollywood misread streaming",
+     "url": "https://platforms.substack.com/p/scarcity-and-strategy-misreading",
+     "medium": "substack",
+     "date": "2026-08-09"
+    },
+    {
+     "id": "c_e12724fda620",
+     "title": "AI demands more engineering discipline. Not less",
+     "url": "https://charity.wtf/p/ai-demands-more-engineering-discipline",
+     "medium": "substack",
+     "date": "2026-06-15"
+    },
+    {
+     "id": "c_5d42cce32f98",
+     "title": "Positioning in the Age of AI",
+     "url": "https://aprildunford.substack.com/p/positioning-in-the-age-of-ai",
+     "medium": "substack",
+     "date": "2026-05-21"
+    },
+    {
+     "id": "c_dbe6e9042829",
+     "title": "What Investing in Software Looks Like in 2026",
+     "url": "https://writing.pointnine.com/p/what-investing-in-software-looks",
+     "medium": "substack",
+     "date": "2026-05-15"
+    },
+    {
+     "id": "c_2fb9cc3a8d71",
+     "title": "The task is not the job",
+     "url": "https://www.siliconcontinent.com/p/why-desk-jobs-survive-and-amodei",
+     "medium": "substack",
+     "date": "2026-04-24"
+    },
+    {
+     "id": "c_f4d7d2699ec3",
+     "title": "The Data Job isn't Dying Because the Trust Problem is Exploding",
+     "url": "https://lg.substack.com/p/the-data-job-isnt-dying-because-the",
+     "medium": "substack",
+     "date": "2026-02-17"
+    },
+    {
+     "id": "c_85b8aca93332",
+     "title": "You can’t vibe code a business",
+     "url": "https://www.melissakwan.com/p/you-cant-vibe-code-a-business",
+     "medium": "substack",
+     "date": "2026-02-17"
+    },
+    {
+     "id": "c_765093b3466b",
+     "title": "The SaaSacre of 2026",
+     "url": "https://nextbigteng.substack.com/p/the-saasacre-of-2026",
+     "medium": "substack",
+     "date": "2026-02-07"
+    },
+    {
+     "id": "c_9a19b608385d",
+     "title": "Clouded Judgement 2.6.26 - Software Is Dead...Again...For Real this Time...Maybe?",
+     "url": "https://cloudedjudgement.substack.com/p/clouded-judgement-2626-software-is",
+     "medium": "substack",
+     "date": "2026-02-06"
+    },
+    {
+     "id": "c_fe25f5f4d8d3",
+     "title": "Management as AI superpower",
+     "url": "https://www.oneusefulthing.org/p/management-as-ai-superpower",
+     "medium": "substack",
+     "date": "2026-01-27"
+    },
+    {
+     "id": "c_2e63a591dd4a",
+     "title": "I want to eliminate my own job",
+     "url": "https://www.elenaverna.com/p/i-want-to-eliminate-my-own-job",
+     "medium": "substack",
+     "date": "2025-08-01"
+    },
+    {
+     "id": "c_f9cdf34a3b19",
+     "title": "The rise of the AI-native employee",
+     "url": "https://www.elenaverna.com/p/the-rise-of-the-ai-native-employee",
+     "medium": "substack",
+     "date": "2025-06-28"
+    },
+    {
+     "id": "c_1420b9ea28a4",
+     "title": "The AI rollup mirage and the risk of repeating old mistakes",
+     "url": "https://press.airstreet.com/p/ai-rollup-mirage-technology-2025",
+     "medium": "substack",
+     "date": "2025-06-27"
+    },
+    {
+     "id": "c_cea034ff97fc",
+     "title": "AI startups: Sell work, not software",
+     "url": "https://www.sarahtavel.com/p/ai-startups-sell-work-not-software",
+     "medium": "substack",
+     "date": "2023-08-21"
+    }
+   ]
+  },
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 10,
+   "contents": [
+    {
+     "id": "c_fbab25849b51",
+     "title": "The ‘SaaSpocalypse’ Is Reshaping Venture Capital",
+     "url": "https://www.forbes.com.au/news/innovation/the-saaspocalypse-is-reshaping-venture-capital-australia-should-take-notice/",
+     "medium": "press",
+     "date": "2026-08-10"
+    },
+    {
+     "id": "c_742d45bed3e4",
+     "title": "Como sobreviver ao SaaSpocalypse? Investidores e fundadores opinam",
+     "url": "https://startups.com.br/negocios/saas/como-sobreviver-ao-saaspocalypse-investidores-e-fundadores-opinam/",
+     "medium": "press",
+     "date": "2026-04-17"
+    },
+    {
+     "id": "c_f5fa6120b432",
+     "title": "I’m a VC who bets on AI. What keeps me up at night isn’t the idea of these companies failing, quite the opposite",
+     "url": "https://fortune.com/2026/04/05/vc-ai-investing-saaspocalypse-emerging-markets-africa-novitske/",
+     "medium": "press",
+     "date": "2026-04-05"
+    },
+    {
+     "id": "c_648eec81917f",
+     "title": "Is AI destroying SaaS?",
+     "url": "https://www.cityam.com/is-ai-destroying-saas/",
+     "medium": "press",
+     "date": "2026-03-10"
+    },
+    {
+     "id": "c_66ac31d272e2",
+     "title": "Why the “SaaSapocalypse” Shows Africa Must Own the AI Application Layer",
+     "url": "https://launchbaseafrica.com/2026/02/18/why-the-saasapocalypse-shows-africa-must-own-the-ai-application-layer/",
+     "medium": "press",
+     "date": "2026-02-18"
+    },
+    {
+     "id": "c_d1d12d708943",
+     "title": "'More marketing than engineering': Zoho's Sridhar Vembu on why SaaS is cracking under AI",
+     "url": "https://www.businesstoday.in/technology/story/more-marketing-than-engineering-zohos-sridhar-vembu-on-why-saas-is-cracking-under-ai-514569-2026-02-04",
+     "medium": "press",
+     "date": "2026-02-04"
+    },
+    {
+     "id": "c_6cf155c81972",
+     "title": "‘Machine looms have arrived’: Zoho’s Sridhar Vembu on AI transforming software development",
+     "url": "https://www.businesstoday.in/technology/news/story/machine-looms-have-arrived-zohos-sridhar-vembu-on-ai-transforming-software-development-510054-2026-01-08",
+     "medium": "press",
+     "date": "2026-01-08"
+    },
+    {
+     "id": "c_5dcd2d84a483",
+     "title": "\"I achieved the Holy Grail: I built software that builds software\"",
+     "url": "https://www.calcalistech.com/ctechnews/article/y0kdgmw7a",
+     "medium": "press",
+     "date": "2025-08-24"
+    },
+    {
+     "id": "c_37448bf9115a",
+     "title": "Services are the next software: Why the AI revolution will look different than you think",
+     "url": "https://www.calcalistech.com/ctechnews/article/s1g5bt2vgg",
+     "medium": "press",
+     "date": "2025-08-04"
+    },
+    {
+     "id": "c_b480474f9476",
+     "title": "Those shutting down Salesforce and Workday rumors from Klarna...no, we didn't replace SaaS with an LLM, admits CEO Sebastian Siemiatkowski",
+     "url": "https://www.diginomica.com/those-shutting-down-salesforce-and-workday-rumors-klarna-no-we-didnt-replace-saas-llm-admits-ceo",
+     "medium": "press",
+     "date": "2025-03-07"
+    }
+   ]
+  },
+  {
+   "medium": "newsletter",
+   "mediumName": "Newsletter",
+   "count": 4,
+   "contents": [
+    {
+     "id": "c_a53418edcd90",
+     "title": "AI Doesn't Have ROI",
+     "url": "https://www.wheresyoured.at/ai-doesnt-have-roi/",
+     "medium": "newsletter",
+     "date": "2026-06-02"
+    },
+    {
+     "id": "c_a0b223dc170b",
+     "title": "After Automation",
+     "url": "https://every.to/chain-of-thought/after-automation",
+     "medium": "newsletter",
+     "date": "2026-05-21"
+    },
+    {
+     "id": "c_bea750ca5d3f",
+     "title": "Premium: The Hater's Guide To The SaaSpocalypse",
+     "url": "https://www.wheresyoured.at/hatersguide-saas/",
+     "medium": "newsletter",
+     "date": "2026-03-13"
+    },
+    {
+     "id": "c_ae68955814d7",
+     "title": "The Two-slice Team",
+     "url": "https://every.to/chain-of-thought/the-two-slice-team",
+     "medium": "newsletter",
+     "date": "2026-02-13"
+    }
+   ]
+  },
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 4,
+   "contents": [
+    {
+     "id": "c_869c12ad7df2",
+     "title": "Generative AI can empower entrepreneurs, but also entrap them",
+     "url": "https://mitsloan.mit.edu/press/generative-ai-can-empower-entrepreneurs-also-entrap-them",
+     "medium": "official",
+     "date": "2026-11-17"
+    },
+    {
+     "id": "c_6d70d6699ec8",
+     "title": "Lessons from the world of AI startups",
+     "url": "https://www.hbs.edu/bigs/rembrand-koning-interview-lessons-from-ai-startups",
+     "medium": "official",
+     "date": "2026-08-11"
+    },
+    {
+     "id": "c_3274e8b77b64",
+     "title": "Less Headcount, More Valuation: How AI-Native Firms Change the Game",
+     "url": "https://aiinstitute.hbs.edu/less-headcount-more-valuation-how-ai-native-firms-change-the-game/",
+     "medium": "official",
+     "date": "2026-06-23"
+    },
+    {
+     "id": "c_8e4e030b9aaa",
+     "title": "Generative AI is changing how startups scale",
+     "url": "https://www.kenan-flagler.unc.edu/news/generative-ai-is-changing-how-startups-scale/",
+     "medium": "official",
+     "date": "2026-02-12"
+    }
+   ]
+  },
+  {
+   "medium": "podcast",
+   "mediumName": "Podcast",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_e7c00a4e41df",
+     "title": "Why Jason Fried Isn’t Buying the SaaSpocalypse",
+     "url": "https://every.to/podcast/why-jason-fried-isn-t-buying-the-saaspocalypse",
+     "medium": "podcast",
+     "date": "2026-12-04"
+    },
+    {
+     "id": "c_d23a4c4cb1f2",
+     "title": "Episode 855 | The Eight SaaS Moats that Still Work in the Age of AI",
+     "url": "https://www.startupsfortherestofus.com/episodes/episode-855-the-eight-saas-moats-that-still-work-in-the-age-of-ai",
+     "medium": "podcast",
+     "date": "2026-10-20"
+    },
+    {
+     "id": "c_770d6659ee4c",
+     "title": "AI-Powered Business Formation",
+     "url": "https://www.hoover.org/research/ai-powered-business-formation",
+     "medium": "podcast",
+     "date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_859e3d9dd216",
+     "title": "Services: The New Software",
+     "url": "https://sequoiacap.com/article/services-the-new-software/",
+     "medium": "company",
+     "date": "2026-03-05"
+    }
+   ]
+  },
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_b029aa3e151a",
+     "title": "Prompted to Start: How Generative AI is Transforming Entrepreneurship",
+     "url": "https://conference.nber.org/conf_papers/f238865.pdf",
+     "medium": "paper",
+     "date": "2026-07-08"
+    }
+   ]
+  },
+  {
+   "medium": "report",
+   "mediumName": "Report",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_d590ee1f259e",
+     "title": "The rise of vertical AI-native services in India",
+     "url": "https://bvp.com/atlas/the-rise-of-vertical-ai-native-services-in-india",
+     "medium": "report",
+     "date": "2026-08-06"
+    }
+   ]
+  }
+ ]
+}

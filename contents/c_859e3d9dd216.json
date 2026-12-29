@@ -27,6 +27,8 @@
  "licence": null,
  "licenceUrl": null,
  "facts": [],
- "maps": [],
+ "maps": [
+  "where-they-stand"
+ ],
  "articles": []
 }
