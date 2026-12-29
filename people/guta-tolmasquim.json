@@ -41,15 +41,6 @@
  ],
  "positions": [
   {
-   "question": "Do AI agents replace software sold by subscription (SaaS)?",
-   "low": "Agents replace it",
-   "high": "It gets stronger",
-   "value": -1,
-   "quote": "não será possível “sobreviver” ao tal apocalypse do SaaS se o software ficar apenas como uma ferramenta que se abre",
-   "why": "Software that stays a simple tool is not expected to survive.",
-   "content": "c_742d45bed3e4"
-  },
-  {
    "question": "How much of building a company stays with people?",
    "low": "Very little",
    "high": "The essential part",

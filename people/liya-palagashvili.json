@@ -12,7 +12,7 @@
  ],
  "country": "United States",
  "kind": "researcher",
- "stance": "AI may be lowering the cost of working independently rather than",
+ "stance": "I think the paper is suggesting that AI may be lowering the cost of working independently rather than simply eliminating work.",
  "why": "She tracks one-person businesses in official data and says clearly what the evidence cannot prove.",
  "roleSource": "https://www.hoover.org/research/ai-powered-business-formation",
  "publishes": [],
@@ -52,7 +52,7 @@
    "low": "No",
    "high": "Yes",
    "value": 1,
-   "quote": "AI may be lowering the cost of working independently rather than",
+   "quote": "I think the paper is suggesting that AI may be lowering the cost of working independently rather than simply eliminating work.",
    "why": "One person can more easily run a business, with no claim about large companies.",
    "content": "c_770d6659ee4c"
   }

@@ -12,7 +12,7 @@
  ],
  "country": "United States",
  "kind": "founder",
- "stance": "While Fried doesn’t see much evidence for declaring SaaS dead, he says established software providers need to think hard about pricing.",
+ "stance": "it’s a lot harder to merge onto the highway these days.",
  "why": "He has sold bootstrapped software since 1999 and argues that most customers do not want to build their own.",
  "roleSource": "https://world.hey.com/jason/the-bespoke-software-revolution-i-m-not-buying-it-4bfad9ec",
  "publishes": [
@@ -57,8 +57,8 @@
    "low": "Agents replace it",
    "high": "It gets stronger",
    "value": 1,
-   "quote": "While Fried doesn’t see much evidence for declaring SaaS dead, he says established software providers need to think hard about pricing.",
-   "why": "SaaS survives, with pressure on price.",
+   "quote": "it’s a lot harder to merge onto the highway these days.",
+   "why": "Products already sold keep their momentum. Starting a new one has become the hard part.",
    "content": "c_e7c00a4e41df"
   }
  ]
