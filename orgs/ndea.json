@@ -1,0 +1,26 @@
+{
+ "id": "o_ndea",
+ "slug": "ndea",
+ "name": "Ndea",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_23e6b148c45d",
+     "title": "About",
+     "url": "https://ndea.com/about",
+     "medium": "company",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

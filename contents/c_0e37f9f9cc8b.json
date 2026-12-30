@@ -1,0 +1,26 @@
+{
+ "id": "c_0e37f9f9cc8b",
+ "title": "Plans & Pricing",
+ "url": "https://zapier.com/pricing",
+ "medium": "company",
+ "date": null,
+ "host": "zapier.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_zapier",
+   "slug": "zapier",
+   "name": "Zapier"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

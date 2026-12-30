@@ -1,7 +1,24 @@
 {
  "schema": 1,
- "count": 1,
+ "count": 2,
  "startups": [
+  {
+   "slug": "zapier",
+   "title": "Zapier's links between apps are free to rewrite. In two years little is left",
+   "summary": "Zapier makes one application act when something happens in another: a web form fills a spreadsheet by itself. AI now writes such links on request. Customers' habit holds the business today, fades within two years, and nothing protects it after that.",
+   "date": "2026-12-30",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/zapier-ef201b575dbb939f.jpg",
+    "alt": "Strength of what protects Zapier, today and at 2, 5 and 10 years: customers' habit is weak at 2 years and gone at 5, data and trust are gone at 2."
+   },
+   "name": "Zapier",
+   "about": {
+    "batch": "Summer 2012",
+    "status": "Active",
+    "industry": "B2B",
+    "founded": 2011
+   }
+  },
   {
    "slug": "flock-safety",
    "title": "Flock Safety when software is free: cameras stay, consent decides",

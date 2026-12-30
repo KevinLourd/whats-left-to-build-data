@@ -1,0 +1,26 @@
+{
+ "id": "o_madrona",
+ "slug": "madrona",
+ "name": "Madrona",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "podcast",
+   "mediumName": "Podcast",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_d70f70d507ad",
+     "title": "Zapier Has More AI Agents Than Employees",
+     "url": "https://www.madrona.com/zapier-has-more-ai-agents-than-employees-heres-how-that-happened/",
+     "medium": "podcast",
+     "date": "2026"
+    }
+   ]
+  }
+ ]
+}

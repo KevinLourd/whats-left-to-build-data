@@ -1,0 +1,26 @@
+{
+ "id": "c_554e9c675dc6",
+ "title": "Zapier",
+ "url": "https://ramp.com/vendors/zapier",
+ "medium": "report",
+ "date": "2026-12-29",
+ "host": "ramp.com",
+ "mediumName": "Report",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_ramp",
+   "slug": "ramp",
+   "name": "Ramp"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

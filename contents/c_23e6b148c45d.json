@@ -1,0 +1,26 @@
+{
+ "id": "c_23e6b148c45d",
+ "title": "About",
+ "url": "https://ndea.com/about",
+ "medium": "company",
+ "date": null,
+ "host": "ndea.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_ndea",
+   "slug": "ndea",
+   "name": "Ndea"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

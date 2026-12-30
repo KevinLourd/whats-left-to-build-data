@@ -1,0 +1,26 @@
+{
+ "id": "o_boomi",
+ "slug": "boomi",
+ "name": "Boomi",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_df1f1723706b",
+     "title": "Why the Rise of AI Makes Integration Even More Essential",
+     "url": "https://boomi.com/blog/why-ai-makes-integration-essential-nucleus-research/",
+     "medium": "company",
+     "date": "2026-06-10"
+    }
+   ]
+  }
+ ]
+}

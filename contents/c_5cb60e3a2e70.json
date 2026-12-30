@@ -14,7 +14,13 @@
    "name": "Steven Sinofsky"
   }
  ],
- "orgs": [],
+ "orgs": [
+  {
+   "id": "o_andreessen-horowitz",
+   "slug": "andreessen-horowitz",
+   "name": "Andreessen Horowitz"
+  }
+ ],
  "summary": "Compares AI with the PC, online retail and streaming, and concludes that the amount of software needed will rise.",
  "quote": "AI changes what we build and who builds it, but not how much needs to be built. We need vastly more software, not less.",
  "open": false,

@@ -1,0 +1,26 @@
+{
+ "id": "c_dd45cd8e3559",
+ "title": "About Zapier",
+ "url": "https://zapier.com/about",
+ "medium": "company",
+ "date": null,
+ "host": "zapier.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_zapier",
+   "slug": "zapier",
+   "name": "Zapier"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

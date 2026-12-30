@@ -1,0 +1,26 @@
+{
+ "id": "c_a351b204d32e",
+ "title": "Zapier",
+ "url": "https://www.ycombinator.com/companies/zapier",
+ "medium": "company",
+ "date": null,
+ "host": "ycombinator.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_y-combinator",
+   "slug": "y-combinator",
+   "name": "Y Combinator"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

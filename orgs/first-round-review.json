@@ -1,0 +1,26 @@
+{
+ "id": "o_first-round-review",
+ "slug": "first-round-review",
+ "name": "First Round Review",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "podcast",
+   "mediumName": "Podcast",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_7dfd6b168b88",
+     "title": "Building Zapier from first principles",
+     "url": "https://review.firstround.com/podcast/building-zapier-from-first-principles-contrarian-takes-on-growth-hiring-fundraising-wade-foster-co-founder-ceo/",
+     "medium": "podcast",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

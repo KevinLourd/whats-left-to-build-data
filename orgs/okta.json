@@ -1,0 +1,47 @@
+{
+ "id": "o_okta",
+ "slug": "okta",
+ "name": "Okta",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "report",
+   "mediumName": "Report",
+   "count": 4,
+   "contents": [
+    {
+     "id": "c_357267b0edb8",
+     "title": "Businesses at Work 2025",
+     "url": "https://okta.com/sites/default/files/2025-03/Businesses-at-Work-Infographic.pdf",
+     "medium": "report",
+     "date": "2025-03"
+    },
+    {
+     "id": "c_4ccc1d739087",
+     "title": "Businesses at Work 2024",
+     "url": "https://www.okta.com/sites/default/files/2024-04/Okta-2024_Businesses_at_Work.pdf",
+     "medium": "report",
+     "date": "2024-04"
+    },
+    {
+     "id": "c_44fe3a58766e",
+     "title": "Businesses at Work 2023",
+     "url": "https://www.okta.com/sites/default/files/2023-02/Businesses-at-Work-Report.pdf",
+     "medium": "report",
+     "date": "2023-02"
+    },
+    {
+     "id": "c_44909c426d8a",
+     "title": "Businesses at Work 2021",
+     "url": "https://www.okta.com/sites/default/files/2021-02/Businesses-at-Work-2021.pdf",
+     "medium": "report",
+     "date": "2021-02"
+    }
+   ]
+  }
+ ]
+}

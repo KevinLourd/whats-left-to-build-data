@@ -1,0 +1,26 @@
+{
+ "id": "c_bba31e1d96da",
+ "title": "Integrations",
+ "url": "https://www.make.com/en/integrations",
+ "medium": "company",
+ "date": null,
+ "host": "make.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_make",
+   "slug": "make",
+   "name": "Make"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

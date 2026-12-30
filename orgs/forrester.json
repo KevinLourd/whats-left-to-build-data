@@ -1,0 +1,26 @@
+{
+ "id": "o_forrester",
+ "slug": "forrester",
+ "name": "Forrester",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_be84c00d2f09",
+     "title": "Is iPaaS Still An iPaaS?",
+     "url": "https://www.forrester.com/blogs/is-ipaas-still-an-ipaas",
+     "medium": "blog",
+     "date": "2025-06-04"
+    }
+   ]
+  }
+ ]
+}

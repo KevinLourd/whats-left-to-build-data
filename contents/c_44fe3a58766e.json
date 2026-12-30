@@ -1,0 +1,26 @@
+{
+ "id": "c_44fe3a58766e",
+ "title": "Businesses at Work 2023",
+ "url": "https://www.okta.com/sites/default/files/2023-02/Businesses-at-Work-Report.pdf",
+ "medium": "report",
+ "date": "2023-02",
+ "host": "okta.com",
+ "mediumName": "Report",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_okta",
+   "slug": "okta",
+   "name": "Okta"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

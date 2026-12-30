@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 180,
+ "count": 203,
  "contents": [
   {
    "id": "c_eb3bbaf1174c",
@@ -9,6 +9,22 @@
    "medium": "company",
    "date": "2026-12-29",
    "about": "Anthropic, claude.com"
+  },
+  {
+   "id": "c_7f6e0646f413",
+   "title": "Connectors",
+   "url": "https://claude.com/connectors",
+   "medium": "company",
+   "date": "2026-12-29",
+   "about": "Anthropic, claude.com"
+  },
+  {
+   "id": "c_554e9c675dc6",
+   "title": "Zapier",
+   "url": "https://ramp.com/vendors/zapier",
+   "medium": "report",
+   "date": "2026-12-29",
+   "about": "Ramp, ramp.com"
   },
   {
    "id": "c_2466503b575a",
@@ -65,6 +81,14 @@
    "medium": "podcast",
    "date": "2026-12-04",
    "about": "Jason Fried, every.to"
+  },
+  {
+   "id": "c_153ada009ebf",
+   "title": "Agent-built Zaps",
+   "url": "https://zapier.com/blog/agent-built-zaps",
+   "medium": "company",
+   "date": "2026-12-01",
+   "about": "Zapier, zapier.com"
   },
   {
    "id": "c_83c7a040aa96",
@@ -451,6 +475,22 @@
    "about": "April Dunford, aprildunford.substack.com"
   },
   {
+   "id": "c_2b552542d481",
+   "title": "Zapier MCP",
+   "url": "https://rywalker.com/research/zapier-mcp",
+   "medium": "blog",
+   "date": "2026-06-11",
+   "about": "Ry Walker Research, rywalker.com"
+  },
+  {
+   "id": "c_df1f1723706b",
+   "title": "Why the Rise of AI Makes Integration Even More Essential",
+   "url": "https://boomi.com/blog/why-ai-makes-integration-essential-nucleus-research/",
+   "medium": "company",
+   "date": "2026-06-10",
+   "about": "Boomi, boomi.com"
+  },
+  {
    "id": "c_917847bbe16f",
    "title": "The AI Roll-Up Trap",
    "url": "https://emcap.substack.com/p/the-ai-roll-up-trap",
@@ -529,6 +569,14 @@
    "medium": "substack",
    "date": "2026-05-15",
    "about": "Christoph Janz, writing.pointnine.com"
+  },
+  {
+   "id": "c_8fb4e2760857",
+   "title": "29 Zapier + Make automations replaced in four weeks",
+   "url": "https://dev.to/michelfaure/29-zapier-make-automations-replaced-in-four-weeks-2nj",
+   "medium": "blog",
+   "date": "2026-05-07",
+   "about": "DEV Community, dev.to"
   },
   {
    "id": "c_d5a017478be3",
@@ -816,7 +864,7 @@
    "url": "https://a16z.com/death-of-software-nah/",
    "medium": "blog",
    "date": "2026-02-06",
-   "about": "Steven Sinofsky, a16z.com"
+   "about": "Steven Sinofsky, Andreessen Horowitz, a16z.com"
   },
   {
    "id": "c_d1d12d708943",
@@ -867,6 +915,14 @@
    "about": "Ethan Mollick, oneusefulthing.org"
   },
   {
+   "id": "c_d70f70d507ad",
+   "title": "Zapier Has More AI Agents Than Employees",
+   "url": "https://www.madrona.com/zapier-has-more-ai-agents-than-employees-heres-how-that-happened/",
+   "medium": "podcast",
+   "date": "2026",
+   "about": "Madrona, madrona.com"
+  },
+  {
    "id": "c_21af1d47e886",
    "title": "Vibe Coding Won’t Kill SaaS",
    "url": "https://thebootstrappedfounder.com/vibe-coding-wont-kill-saas/",
@@ -881,6 +937,14 @@
    "medium": "substack",
    "date": "2025-12-12",
    "about": "Jamin Ball, cloudedjudgement.substack.com"
+  },
+  {
+   "id": "c_3c7cb70810e5",
+   "title": "Workday to acquire Pipedream",
+   "url": "https://www.siliconangle.com/2025/11/19/workday-acquire-pipedream-extend-ai-agent-integrations-across-enterprise-apps/",
+   "medium": "press",
+   "date": "2025-11-19",
+   "about": "SiliconANGLE, siliconangle.com"
   },
   {
    "id": "c_d0f2fcb57af0",
@@ -995,6 +1059,14 @@
    "about": "Arvid Kahl, thebootstrappedfounder.com"
   },
   {
+   "id": "c_be84c00d2f09",
+   "title": "Is iPaaS Still An iPaaS?",
+   "url": "https://www.forrester.com/blogs/is-ipaas-still-an-ipaas",
+   "medium": "blog",
+   "date": "2025-06-04",
+   "about": "Forrester, forrester.com"
+  },
+  {
    "id": "c_3bb5f3bd4e10",
    "title": "Humans as 'luxury goods' in the age of AI",
    "url": "https://platforms.substack.com/p/humans-as-luxury-goods-in-the-age",
@@ -1049,6 +1121,14 @@
    "medium": "press",
    "date": "2025-03-04",
    "about": "Sebastian Siemiatkowski, TechCrunch, techcrunch.com"
+  },
+  {
+   "id": "c_357267b0edb8",
+   "title": "Businesses at Work 2025",
+   "url": "https://okta.com/sites/default/files/2025-03/Businesses-at-Work-Infographic.pdf",
+   "medium": "report",
+   "date": "2025-03",
+   "about": "Okta, okta.com"
   },
   {
    "id": "c_33dddba0ad21",
@@ -1139,6 +1219,14 @@
    "about": "Rembrand Koning, newsroom.haas.berkeley.edu"
   },
   {
+   "id": "c_4ccc1d739087",
+   "title": "Businesses at Work 2024",
+   "url": "https://www.okta.com/sites/default/files/2024-04/Okta-2024_Businesses_at_Work.pdf",
+   "medium": "report",
+   "date": "2024-04",
+   "about": "Okta, okta.com"
+  },
+  {
    "id": "c_71e0c18e7565",
    "title": "Techstars is evolving and growing",
    "url": "https://davidgcohen.com/2024/02/26/techstars-is-evolving-and-growing/",
@@ -1185,6 +1273,22 @@
    "medium": "blog",
    "date": "2023-05-13",
    "about": "Kailash Nadh, nadh.in"
+  },
+  {
+   "id": "c_44fe3a58766e",
+   "title": "Businesses at Work 2023",
+   "url": "https://www.okta.com/sites/default/files/2023-02/Businesses-at-Work-Report.pdf",
+   "medium": "report",
+   "date": "2023-02",
+   "about": "Okta, okta.com"
+  },
+  {
+   "id": "c_44909c426d8a",
+   "title": "Businesses at Work 2021",
+   "url": "https://www.okta.com/sites/default/files/2021-02/Businesses-at-Work-2021.pdf",
+   "medium": "report",
+   "date": "2021-02",
+   "about": "Okta, okta.com"
   },
   {
    "id": "c_ec498570da72",
@@ -1315,6 +1419,22 @@
    "about": "GitHub, github.com"
   },
   {
+   "id": "c_dd45cd8e3559",
+   "title": "About Zapier",
+   "url": "https://zapier.com/about",
+   "medium": "company",
+   "date": null,
+   "about": "Zapier, zapier.com"
+  },
+  {
+   "id": "c_db139e3961f8",
+   "title": "Integrations",
+   "url": "https://n8n.io/integrations",
+   "medium": "company",
+   "date": null,
+   "about": "n8n, n8n.io"
+  },
+  {
    "id": "c_c5f2417b7372",
    "title": "Profile of Jared Polis",
    "url": "https://www.westword.com/?p=40668537",
@@ -1323,12 +1443,28 @@
    "about": "Westword, westword.com"
   },
   {
+   "id": "c_bba31e1d96da",
+   "title": "Integrations",
+   "url": "https://www.make.com/en/integrations",
+   "medium": "company",
+   "date": null,
+   "about": "Make, make.com"
+  },
+  {
    "id": "c_b300eefb8bd0",
    "title": "Techstars",
    "url": "https://davidgcohen.com/techstars/",
    "medium": "blog",
    "date": null,
    "about": "David G. Cohen, davidgcohen.com"
+  },
+  {
+   "id": "c_a351b204d32e",
+   "title": "Zapier",
+   "url": "https://www.ycombinator.com/companies/zapier",
+   "medium": "company",
+   "date": null,
+   "about": "Y Combinator, ycombinator.com"
   },
   {
    "id": "c_a165754ab2ab",
@@ -1363,6 +1499,14 @@
    "about": "Benchmarkit, benchmarkit.ai"
   },
   {
+   "id": "c_7dfd6b168b88",
+   "title": "Building Zapier from first principles",
+   "url": "https://review.firstround.com/podcast/building-zapier-from-first-principles-contrarian-takes-on-growth-hiring-fundraising-wade-foster-co-founder-ceo/",
+   "medium": "podcast",
+   "date": null,
+   "about": "First Round Review, review.firstround.com"
+  },
+  {
    "id": "c_64493cf1e893",
    "title": "Table 7. Survival of private sector establishments by opening year",
    "url": "https://www.bls.gov/bdm/us_age_naics_00_table7.txt",
@@ -1377,6 +1521,14 @@
    "medium": "company",
    "date": null,
    "about": "Federal Reserve Bank of Minneapolis, minneapolisfed.org"
+  },
+  {
+   "id": "c_5db0ecbf0111",
+   "title": "Composio",
+   "url": "https://composio.dev",
+   "medium": "company",
+   "date": null,
+   "about": "Composio, composio.dev"
   },
   {
    "id": "c_5b5ff32a6f51",
@@ -1403,12 +1555,28 @@
    "about": "U.S. Census Bureau, census.gov"
   },
   {
+   "id": "c_3a3d7f5a9c96",
+   "title": "About",
+   "url": "https://rywalker.com/about",
+   "medium": "blog",
+   "date": null,
+   "about": "Ry Walker, rywalker.com"
+  },
+  {
    "id": "c_2f3832a0c927",
    "title": "Techstars FAQ",
    "url": "https://www.techstars.com/faq",
    "medium": "company",
    "date": null,
    "about": "Techstars, techstars.com"
+  },
+  {
+   "id": "c_23e6b148c45d",
+   "title": "About",
+   "url": "https://ndea.com/about",
+   "medium": "company",
+   "date": null,
+   "about": "Ndea, ndea.com"
   },
   {
    "id": "c_21cd1b1faa95",
@@ -1435,12 +1603,28 @@
    "about": "Luis Garicano, brookings.edu"
   },
   {
+   "id": "c_1b15f75cc913",
+   "title": "Zapier revenue, valuation & funding",
+   "url": "https://sacra.com/c/zapier/",
+   "medium": "report",
+   "date": null,
+   "about": "Sacra, sacra.com"
+  },
+  {
    "id": "c_13e3baa021fb",
    "title": "Other license plate reader vendors",
    "url": "https://www.aclu.org/news/privacy-technology/other-alpr-vendors",
    "medium": "blog",
    "date": null,
    "about": "ACLU, aclu.org"
+  },
+  {
+   "id": "c_0e37f9f9cc8b",
+   "title": "Plans & Pricing",
+   "url": "https://zapier.com/pricing",
+   "medium": "company",
+   "date": null,
+   "about": "Zapier, zapier.com"
   }
  ]
 }

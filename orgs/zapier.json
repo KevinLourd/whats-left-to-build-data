@@ -1,0 +1,40 @@
+{
+ "id": "o_zapier",
+ "slug": "zapier",
+ "name": "Zapier",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_153ada009ebf",
+     "title": "Agent-built Zaps",
+     "url": "https://zapier.com/blog/agent-built-zaps",
+     "medium": "company",
+     "date": "2026-12-01"
+    },
+    {
+     "id": "c_dd45cd8e3559",
+     "title": "About Zapier",
+     "url": "https://zapier.com/about",
+     "medium": "company",
+     "date": null
+    },
+    {
+     "id": "c_0e37f9f9cc8b",
+     "title": "Plans & Pricing",
+     "url": "https://zapier.com/pricing",
+     "medium": "company",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

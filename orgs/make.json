@@ -1,0 +1,26 @@
+{
+ "id": "o_make",
+ "slug": "make",
+ "name": "Make",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_bba31e1d96da",
+     "title": "Integrations",
+     "url": "https://www.make.com/en/integrations",
+     "medium": "company",
+     "date": null
+    }
+   ]
+  }
+ ]
+}
