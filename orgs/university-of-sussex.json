@@ -1,0 +1,26 @@
+{
+ "id": "o_university-of-sussex",
+ "slug": "university-of-sussex",
+ "name": "University of Sussex",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "report",
+   "mediumName": "Report",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_a04abfdcd4c8",
+     "title": "Subscription platforms proving vital for musicians",
+     "url": "https://www.sussex.ac.uk/broadcast/read/65137",
+     "medium": "report",
+     "date": "2024-08-01"
+    }
+   ]
+  }
+ ]
+}

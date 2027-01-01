@@ -1,0 +1,28 @@
+{
+ "id": "c_456a0772fe80",
+ "title": "Surprise book series smashes previous Kickstarter record by more than double",
+ "url": "https://www.techspot.com/news/94021-surprise-book-series-smashes-previous-kickstarter-record-more.html",
+ "medium": "press",
+ "date": "2022-04",
+ "host": "techspot.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_techspot",
+   "slug": "techspot",
+   "name": "TechSpot"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "1000-true-fans"
+ ]
+}

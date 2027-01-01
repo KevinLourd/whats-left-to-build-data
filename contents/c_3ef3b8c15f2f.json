@@ -1,0 +1,28 @@
+{
+ "id": "c_3ef3b8c15f2f",
+ "title": "Special Projects Membership",
+ "url": "https://craigmod.com/membership/",
+ "medium": "official",
+ "date": null,
+ "host": "craigmod.com",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_craig-mod",
+   "slug": "craig-mod",
+   "name": "Craig Mod"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "1000-true-fans"
+ ]
+}

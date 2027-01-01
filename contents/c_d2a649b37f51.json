@@ -1,0 +1,28 @@
+{
+ "id": "c_d2a649b37f51",
+ "title": "1,000 True Fans? Try 100",
+ "url": "https://a16z.com/1000-true-fans-try-100/",
+ "medium": "blog",
+ "date": "2020-02-06",
+ "host": "a16z.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_andreessen-horowitz",
+   "slug": "andreessen-horowitz",
+   "name": "Andreessen Horowitz"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "1000-true-fans"
+ ]
+}

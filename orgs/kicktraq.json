@@ -1,0 +1,26 @@
+{
+ "id": "o_kicktraq",
+ "slug": "kicktraq",
+ "name": "Kicktraq",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "report",
+   "mediumName": "Report",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_888f8f38621e",
+     "title": "Vanishing Asia, Kicktraq copy of 14 May 2021",
+     "url": "https://web.archive.org/web/2022/https://www.kicktraq.com/projects/kk-org/vanishing-asia/",
+     "medium": "report",
+     "date": "2021-05-14"
+    }
+   ]
+  }
+ ]
+}

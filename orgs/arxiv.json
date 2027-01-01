@@ -11,8 +11,15 @@
   {
    "medium": "paper",
    "mediumName": "Paper",
-   "count": 1,
+   "count": 2,
    "contents": [
+    {
+     "id": "c_0538445c0161",
+     "title": "Rich-Get-Richer? Platform Attention and Earnings Inequality using Patreon Earnings Data",
+     "url": "https://arxiv.org/html/2509.26523v2",
+     "medium": "paper",
+     "date": "2025"
+    },
     {
      "id": "c_7fb151513cfb",
      "title": "Long-run User Value Optimization in Recommender Systems through Content Creation Modeling",

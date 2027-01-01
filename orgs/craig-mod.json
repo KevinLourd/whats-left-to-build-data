@@ -1,0 +1,40 @@
+{
+ "id": "o_craig-mod",
+ "slug": "craig-mod",
+ "name": "Craig Mod",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_6848ddb24228",
+     "title": "The Seventh Year of Running my Membership Program",
+     "url": "https://craigmod.com/essays/memberships_year_seven/",
+     "medium": "blog",
+     "date": "2026"
+    }
+   ]
+  },
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_3ef3b8c15f2f",
+     "title": "Special Projects Membership",
+     "url": "https://craigmod.com/membership/",
+     "medium": "official",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

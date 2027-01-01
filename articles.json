@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 14,
+ "count": 15,
  "articles": [
   {
    "slug": "why-start-a-company-now",
@@ -140,6 +140,16 @@
    "hero": {
     "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/aggregation-theory-f7c3916ab2b68301.jpg",
     "alt": "Bar chart: advertising sold by Google rose from $95.6 billion in 2017 to $294.7 billion in 2025."
+   }
+  },
+  {
+   "slug": "1000-true-fans",
+   "title": "A writer raised $41.7 million from readers. One essay had explained how",
+   "summary": "In 2022, 185,341 readers paid one novelist directly, the record of Kickstarter. Kevin Kelly had described the idea in 2008: a thousand fans who buy everything are enough for a living. Seven weeks later he published the case against it.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/1000-true-fans-24b4cad89f45d3ca.jpg",
+    "alt": "Three bars. An average successful Kickstarter project has 241 backers, the essay asks for 1,000 fans, and Kelly's own photo books had 2,348 buyers in 2021."
    }
   }
  ]

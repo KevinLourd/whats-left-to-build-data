@@ -1,0 +1,28 @@
+{
+ "id": "c_b250f22d19a3",
+ "title": "Patreon Creators Statistics",
+ "url": "https://graphtreon.com/patreon-stats",
+ "medium": "report",
+ "date": "2026-12-30",
+ "host": "graphtreon.com",
+ "mediumName": "Report",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_graphtreon",
+   "slug": "graphtreon",
+   "name": "Graphtreon"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "1000-true-fans"
+ ]
+}

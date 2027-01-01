@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 272,
+ "count": 282,
  "orgs": [
   {
    "id": "o_36kr-from-the-information",
@@ -208,7 +208,7 @@
    "domain": "a16z.com",
    "country": null,
    "people": 1,
-   "contents": 6,
+   "contents": 7,
    "maps": []
   },
   {
@@ -230,7 +230,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 2,
    "maps": []
   },
   {
@@ -608,6 +608,17 @@
    "maps": []
   },
   {
+   "id": "o_craig-mod",
+   "slug": "craig-mod",
+   "name": "Craig Mod",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 2,
+   "maps": []
+  },
+  {
    "id": "o_crunchbase-news",
    "slug": "crunchbase-news",
    "name": "Crunchbase News",
@@ -715,6 +726,17 @@
    "country": null,
    "people": 0,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_deezer",
+   "slug": "deezer",
+   "name": "Deezer",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -1158,6 +1180,17 @@
    "maps": []
   },
   {
+   "id": "o_graphtreon",
+   "slug": "graphtreon",
+   "name": "Graphtreon",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_greg-satell",
    "slug": "greg-satell",
    "name": "Greg Satell",
@@ -1183,6 +1216,17 @@
    "id": "o_growth-unhinged",
    "slug": "growth-unhinged",
    "name": "Growth Unhinged",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_guinness-world-records",
+   "slug": "guinness-world-records",
+   "name": "Guinness World Records",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -1444,6 +1488,28 @@
    "maps": []
   },
   {
+   "id": "o_kevin-kelly",
+   "slug": "kevin-kelly",
+   "name": "Kevin Kelly",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 6,
+   "maps": []
+  },
+  {
+   "id": "o_kicktraq",
+   "slug": "kicktraq",
+   "name": "Kicktraq",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_klarna",
    "slug": "klarna",
    "name": "Klarna",
@@ -1458,6 +1524,17 @@
    "id": "o_latent-space",
    "slug": "latent-space",
    "name": "Latent Space",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_lawrence-watt-evans",
+   "slug": "lawrence-watt-evans",
+   "name": "Lawrence Watt-Evans",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -2027,9 +2104,31 @@
    "maps": []
   },
   {
+   "id": "o_pollstar",
+   "slug": "pollstar",
+   "name": "Pollstar",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_presto",
    "slug": "presto",
    "name": "Presto",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_publishers-weekly",
+   "slug": "publishers-weekly",
+   "name": "Publishers Weekly",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -2529,7 +2628,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 2,
    "maps": []
   },
   {
@@ -2761,6 +2860,17 @@
    "country": null,
    "people": 1,
    "contents": 4,
+   "maps": []
+  },
+  {
+   "id": "o_university-of-sussex",
+   "slug": "university-of-sussex",
+   "name": "University of Sussex",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {

@@ -1,0 +1,26 @@
+{
+ "id": "o_pollstar",
+ "slug": "pollstar",
+ "name": "Pollstar",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_c60d1bf547b1",
+     "title": "Fans Come Through For Jill Sobule",
+     "url": "https://news.pollstar.com/2008/12/11/fans-come-through-for-jill-sobule/",
+     "medium": "press",
+     "date": "2008-12-11"
+    }
+   ]
+  }
+ ]
+}

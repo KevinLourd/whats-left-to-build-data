@@ -1,0 +1,26 @@
+{
+ "id": "o_deezer",
+ "slug": "deezer",
+ "name": "Deezer",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_3efde786dc15",
+     "title": "AI music has surpassed 50% of new music uploads for the first time",
+     "url": "https://newsroom-deezer.com/2026/07/ai-music-exceeds-50-percent-daily-uploads-deezer/",
+     "medium": "company",
+     "date": "2026-07-21"
+    }
+   ]
+  }
+ ]
+}

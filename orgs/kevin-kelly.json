@@ -1,0 +1,68 @@
+{
+ "id": "o_kevin-kelly",
+ "slug": "kevin-kelly",
+ "name": "Kevin Kelly",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 5,
+   "contents": [
+    {
+     "id": "c_bdf70360af1d",
+     "title": "Everything I Know about Self-Publishing",
+     "url": "https://kk.org/thetechnium/everything-i-know-about-self-publishing/",
+     "medium": "blog",
+     "date": "2025-08-13"
+    },
+    {
+     "id": "c_c8f863f1412c",
+     "title": "An Audience of One",
+     "url": "https://kk.org/thetechnium/an-audience-of-one/",
+     "medium": "blog",
+     "date": "2025-08-05"
+    },
+    {
+     "id": "c_6b7546e4532d",
+     "title": "The Case Against 1000 True Fans",
+     "url": "https://kk.org/thetechnium/the-case-agains/",
+     "medium": "blog",
+     "date": "2008-04-27"
+    },
+    {
+     "id": "c_a456164a0d8f",
+     "title": "The Reality of Depending on True Fans",
+     "url": "https://kk.org/thetechnium/the-reality-of/",
+     "medium": "blog",
+     "date": "2008-04-21"
+    },
+    {
+     "id": "c_7f5dcb6d4e90",
+     "title": "1,000 True Fans",
+     "url": "https://kk.org/thetechnium/1000-true-fans/",
+     "medium": "blog",
+     "date": "2008-03-04"
+    }
+   ]
+  },
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_4c727c3e32a3",
+     "title": "Biography",
+     "url": "https://kk.org/biography",
+     "medium": "official",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

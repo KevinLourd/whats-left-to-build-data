@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 527,
+ "count": 546,
  "contents": [
   {
    "id": "c_7fcc8526ef74",
@@ -17,6 +17,14 @@
    "medium": "company",
    "date": "2026-12-31",
    "about": "CompaniesMarketCap, companiesmarketcap.com"
+  },
+  {
+   "id": "c_b250f22d19a3",
+   "title": "Patreon Creators Statistics",
+   "url": "https://graphtreon.com/patreon-stats",
+   "medium": "report",
+   "date": "2026-12-30",
+   "about": "Graphtreon, graphtreon.com"
   },
   {
    "id": "c_eb3bbaf1174c",
@@ -1001,6 +1009,14 @@
    "medium": "company",
    "date": "2026-07-22",
    "about": "Startup Fortune, startupfortune.com"
+  },
+  {
+   "id": "c_3efde786dc15",
+   "title": "AI music has surpassed 50% of new music uploads for the first time",
+   "url": "https://newsroom-deezer.com/2026/07/ai-music-exceeds-50-percent-daily-uploads-deezer/",
+   "medium": "company",
+   "date": "2026-07-21",
+   "about": "Deezer, newsroom-deezer.com"
   },
   {
    "id": "c_1a64a6bc9a22",
@@ -2059,6 +2075,14 @@
    "about": "CB Insights, cbinsights.com"
   },
   {
+   "id": "c_6848ddb24228",
+   "title": "The Seventh Year of Running my Membership Program",
+   "url": "https://craigmod.com/essays/memberships_year_seven/",
+   "medium": "blog",
+   "date": "2026",
+   "about": "Craig Mod, craigmod.com"
+  },
+  {
    "id": "c_4e9ca2aa4b6f",
    "title": "Mythos, Muse, and the Opportunity Cost of Compute",
    "url": "https://stratechery.com/2026/mythos-muse-and-the-opportunity-cost-of-compute/",
@@ -2275,12 +2299,28 @@
    "about": "Maor Shlomo, calcalistech.com"
   },
   {
+   "id": "c_bdf70360af1d",
+   "title": "Everything I Know about Self-Publishing",
+   "url": "https://kk.org/thetechnium/everything-i-know-about-self-publishing/",
+   "medium": "blog",
+   "date": "2025-08-13",
+   "about": "Kevin Kelly, kk.org"
+  },
+  {
    "id": "c_0c6f090bdd33",
    "title": "Private equity roll-up strategies for AI, with Nathan Benaich",
    "url": "https://feeds.buzzsprout.com/2261452/episodes/17636889-077-private-equity-roll-up-strategies-for-ai-with-nathan-benaich",
    "medium": "podcast",
    "date": "2025-08-08",
    "about": "Nathan Benaich, feeds.buzzsprout.com"
+  },
+  {
+   "id": "c_c8f863f1412c",
+   "title": "An Audience of One",
+   "url": "https://kk.org/thetechnium/an-audience-of-one/",
+   "medium": "blog",
+   "date": "2025-08-05",
+   "about": "Kevin Kelly, kk.org"
   },
   {
    "id": "c_946b748b34b5",
@@ -2523,6 +2563,14 @@
    "about": "Georgia Tech Scheller College, scheller.gatech.edu"
   },
   {
+   "id": "c_0538445c0161",
+   "title": "Rich-Get-Richer? Platform Attention and Earnings Inequality using Patreon Earnings Data",
+   "url": "https://arxiv.org/html/2509.26523v2",
+   "medium": "paper",
+   "date": "2025",
+   "about": "arXiv, arxiv.org"
+  },
+  {
    "id": "c_53d5db5b9dfc",
    "title": "Teens, Social Media and Technology 2024",
    "url": "https://www.pewresearch.org/internet/2024/12/12/teens-social-media-and-technology-2024/",
@@ -2595,6 +2643,14 @@
    "about": "US District Court for the District of Columbia, cdn.arstechnica.net"
   },
   {
+   "id": "c_a04abfdcd4c8",
+   "title": "Subscription platforms proving vital for musicians",
+   "url": "https://www.sussex.ac.uk/broadcast/read/65137",
+   "medium": "report",
+   "date": "2024-08-01",
+   "about": "University of Sussex, sussex.ac.uk"
+  },
+  {
    "id": "c_d0f9633d425a",
    "title": "Generative AI is not going to build your engineering team for you",
    "url": "https://charity.wtf/p/generative-ai-is-not-going-to-build-your-engineering-team-for-you",
@@ -2649,6 +2705,14 @@
    "medium": "report",
    "date": "2024-04",
    "about": "Strategic Management Society, eurekalert.org"
+  },
+  {
+   "id": "c_aac96d7083ac",
+   "title": "Brandon Sanderson Raises $16 Million, Breaking Records Again",
+   "url": "https://www.publishersweekly.com/pw/by-topic/industrynews/publisher-news/article/94538-brandon-sanderson-raises-16-million-breaking-records-again.html",
+   "medium": "press",
+   "date": "2024-03-08",
+   "about": "Publishers Weekly, publishersweekly.com"
   },
   {
    "id": "c_023fbcdb14fa",
@@ -2867,12 +2931,28 @@
    "about": "TechCrunch, techcrunch.com"
   },
   {
+   "id": "c_8836fb176c1a",
+   "title": "Most money pledged for a Kickstarter project",
+   "url": "https://www.guinnessworldrecords.com/world-records/108388-most-money-pledged-for-a-kickstarter-project",
+   "medium": "report",
+   "date": "2022-04-01",
+   "about": "Guinness World Records, guinnessworldrecords.com"
+  },
+  {
    "id": "c_7fb151513cfb",
    "title": "Long-run User Value Optimization in Recommender Systems through Content Creation Modeling",
    "url": "https://arxiv.org/pdf/2204.11421",
    "medium": "paper",
    "date": "2022-04",
    "about": "arXiv, arxiv.org"
+  },
+  {
+   "id": "c_456a0772fe80",
+   "title": "Surprise book series smashes previous Kickstarter record by more than double",
+   "url": "https://www.techspot.com/news/94021-surprise-book-series-smashes-previous-kickstarter-record-more.html",
+   "medium": "press",
+   "date": "2022-04",
+   "about": "TechSpot, techspot.com"
   },
   {
    "id": "c_c97c27c4e769",
@@ -2945,6 +3025,14 @@
    "medium": "press",
    "date": "2021-05-18",
    "about": "TechCrunch, techcrunch.com"
+  },
+  {
+   "id": "c_888f8f38621e",
+   "title": "Vanishing Asia, Kicktraq copy of 14 May 2021",
+   "url": "https://web.archive.org/web/2022/https://www.kicktraq.com/projects/kk-org/vanishing-asia/",
+   "medium": "report",
+   "date": "2021-05-14",
+   "about": "Kicktraq, web.archive.org"
   },
   {
    "id": "c_7c869604d1e8",
@@ -3081,6 +3169,14 @@
    "medium": "official",
    "date": "2020-03",
    "about": "Salesforce, sec.gov"
+  },
+  {
+   "id": "c_d2a649b37f51",
+   "title": "1,000 True Fans? Try 100",
+   "url": "https://a16z.com/1000-true-fans-try-100/",
+   "medium": "blog",
+   "date": "2020-02-06",
+   "about": "Andreessen Horowitz, a16z.com"
   },
   {
    "id": "c_29455b2cb38e",
@@ -3611,6 +3707,38 @@
    "about": "Journal of Business Venturing, econpapers.repec.org"
   },
   {
+   "id": "c_c60d1bf547b1",
+   "title": "Fans Come Through For Jill Sobule",
+   "url": "https://news.pollstar.com/2008/12/11/fans-come-through-for-jill-sobule/",
+   "medium": "press",
+   "date": "2008-12-11",
+   "about": "Pollstar, news.pollstar.com"
+  },
+  {
+   "id": "c_6b7546e4532d",
+   "title": "The Case Against 1000 True Fans",
+   "url": "https://kk.org/thetechnium/the-case-agains/",
+   "medium": "blog",
+   "date": "2008-04-27",
+   "about": "Kevin Kelly, kk.org"
+  },
+  {
+   "id": "c_a456164a0d8f",
+   "title": "The Reality of Depending on True Fans",
+   "url": "https://kk.org/thetechnium/the-reality-of/",
+   "medium": "blog",
+   "date": "2008-04-21",
+   "about": "Kevin Kelly, kk.org"
+  },
+  {
+   "id": "c_7f5dcb6d4e90",
+   "title": "1,000 True Fans",
+   "url": "https://kk.org/thetechnium/1000-true-fans/",
+   "medium": "blog",
+   "date": "2008-03-04",
+   "about": "Kevin Kelly, kk.org"
+  },
+  {
    "id": "c_a3a9dd9ffab0",
    "title": "TechStars demo day, class of 2007",
    "url": "https://techcrunch.com/2007/08/17/techstars-demo-day-class-of-2007/",
@@ -4043,6 +4171,14 @@
    "about": "DORA, Google Cloud, dora.dev"
   },
   {
+   "id": "c_4c727c3e32a3",
+   "title": "Biography",
+   "url": "https://kk.org/biography",
+   "medium": "official",
+   "date": null,
+   "about": "Kevin Kelly, kk.org"
+  },
+  {
    "id": "c_484c3f2a73c9",
    "title": "About",
    "url": "https://stratechery.com/about/",
@@ -4065,6 +4201,14 @@
    "medium": "company",
    "date": null,
    "about": "Anthropic, code.claude.com"
+  },
+  {
+   "id": "c_3ef3b8c15f2f",
+   "title": "Special Projects Membership",
+   "url": "https://craigmod.com/membership/",
+   "medium": "official",
+   "date": null,
+   "about": "Craig Mod, craigmod.com"
   },
   {
    "id": "c_3b1a0432c340",
@@ -4201,6 +4345,14 @@
    "medium": "paper",
    "date": null,
    "about": "US Census Bureau, census.gov"
+  },
+  {
+   "id": "c_1109c627d594",
+   "title": "The Vondish Ambassador",
+   "url": "https://ethshar.com/thevondishambassador0.html",
+   "medium": "official",
+   "date": null,
+   "about": "Lawrence Watt-Evans, ethshar.com"
   },
   {
    "id": "c_0e37f9f9cc8b",

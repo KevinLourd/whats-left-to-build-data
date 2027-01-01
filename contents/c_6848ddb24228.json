@@ -1,0 +1,28 @@
+{
+ "id": "c_6848ddb24228",
+ "title": "The Seventh Year of Running my Membership Program",
+ "url": "https://craigmod.com/essays/memberships_year_seven/",
+ "medium": "blog",
+ "date": "2026",
+ "host": "craigmod.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_craig-mod",
+   "slug": "craig-mod",
+   "name": "Craig Mod"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "1000-true-fans"
+ ]
+}

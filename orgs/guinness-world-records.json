@@ -1,0 +1,26 @@
+{
+ "id": "o_guinness-world-records",
+ "slug": "guinness-world-records",
+ "name": "Guinness World Records",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "report",
+   "mediumName": "Report",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_8836fb176c1a",
+     "title": "Most money pledged for a Kickstarter project",
+     "url": "https://www.guinnessworldrecords.com/world-records/108388-most-money-pledged-for-a-kickstarter-project",
+     "medium": "report",
+     "date": "2022-04-01"
+    }
+   ]
+  }
+ ]
+}

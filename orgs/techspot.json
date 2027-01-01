@@ -11,7 +11,7 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 1,
+   "count": 2,
    "contents": [
     {
      "id": "c_942545e90059",
@@ -19,6 +19,13 @@
      "url": "https://www.techspot.com/news/113668-cities-dropping-flock-surveillance-cameras-record-pace.html",
      "medium": "press",
      "date": "2026-08-30"
+    },
+    {
+     "id": "c_456a0772fe80",
+     "title": "Surprise book series smashes previous Kickstarter record by more than double",
+     "url": "https://www.techspot.com/news/94021-surprise-book-series-smashes-previous-kickstarter-record-more.html",
+     "medium": "press",
+     "date": "2022-04"
     }
    ]
   }
