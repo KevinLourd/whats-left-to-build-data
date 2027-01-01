@@ -1,0 +1,26 @@
+{
+ "id": "o_institutional-investor",
+ "slug": "institutional-investor",
+ "name": "Institutional Investor",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_99d4739b77cc",
+     "title": "Y Combinator Dominates Startup Accelerator Programs",
+     "url": "https://www.institutionalinvestor.com/article/2bstq9vxi7ne4vl8tx43k/portfolio/y-combinator-dominates-startup-accelerator-programs-for-investment-value",
+     "medium": "press",
+     "date": "2023"
+    }
+   ]
+  }
+ ]
+}

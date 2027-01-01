@@ -21,12 +21,12 @@
   },
   {
    "slug": "techstars",
-   "title": "Techstars: 5% for $15,000 in 2007, 5% for $20,000 today",
-   "summary": "Techstars has funded more than 5,000 startups since 2007. How its deal changed, what its companies became, who founded it, why it shrank in 2024 and what it runs now.",
-   "date": "2026-12-29",
+   "title": "Techstars funded startups more often than anybody in 2023, then closed its first program",
+   "summary": "Techstars pays very young companies, coaches them for 13 weeks and keeps a small share. In 2023 no investor in the world backed more of them, and a year later its home program was closed. What its companies became, and what has reopened since.",
+   "date": "2027-01-01",
    "hero": {
-    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/techstars-4aa6244b8f75bf4b.jpg",
-    "alt": "Three figures on Techstars: companies funded, money per company, share of Boulder startups acquired"
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/techstars-0f311feea185f9b2.jpg",
+    "alt": "Bar chart: money raised by Techstars companies, all years added, went from $9.3 billion in December 2020 to $30.4 billion in December 2025."
    },
    "name": "Techstars",
    "about": {

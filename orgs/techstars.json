@@ -11,14 +11,56 @@
   {
    "medium": "company",
    "mediumName": "Company page",
-   "count": 4,
+   "count": 10,
    "contents": [
+    {
+     "id": "c_49f2277eee09",
+     "title": "Techstars portfolio, archived page",
+     "url": "https://web.archive.org/web/20251201061935/https://www.techstars.com/portfolio",
+     "medium": "company",
+     "date": "2025-12"
+    },
     {
      "id": "c_c3dff996eb90",
      "title": "Investment terms",
      "url": "https://www.techstars.com/investment-terms",
      "medium": "company",
      "date": "2025-04-17"
+    },
+    {
+     "id": "c_557701b8073b",
+     "title": "Techstars portfolio, archived page",
+     "url": "https://web.archive.org/web/20241203015450/https://www.techstars.com/portfolio",
+     "medium": "company",
+     "date": "2024-12"
+    },
+    {
+     "id": "c_5fc3865a8854",
+     "title": "Techstars portfolio, archived page",
+     "url": "https://web.archive.org/web/20231206153030/https://www.techstars.com/portfolio",
+     "medium": "company",
+     "date": "2023-12"
+    },
+    {
+     "id": "c_e47be5bfcdf2",
+     "title": "Techstars portfolio, archived page",
+     "url": "https://web.archive.org/web/20221201011316/https://www.techstars.com/portfolio",
+     "medium": "company",
+     "date": "2022-12"
+    },
+    {
+     "id": "c_7fb184b230cd",
+     "title": "Techstars portfolio, archived page",
+     "url": "https://web.archive.org/web/20211204083243/https://www.techstars.com/portfolio",
+     "medium": "company",
+     "date": "2021-12"
+    },
+    {
+     "id": "c_32bff6f0646d",
+     "title": "Techstars portfolio, archived page",
+     "url": "https://web.archive.org/web/20201206123814/https://www.techstars.com/portfolio",
+     "medium": "company",
+     "date": "2020-12"
     },
     {
      "id": "c_f9167979a696",

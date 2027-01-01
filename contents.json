@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 229,
+ "count": 234,
  "contents": [
   {
    "id": "c_eb3bbaf1174c",
@@ -635,6 +635,14 @@
    "about": "Luis Garicano, siliconcontinent.com"
   },
   {
+   "id": "c_1c6b5ec2a947",
+   "title": "Most Startup Accelerators Destroy Value",
+   "url": "https://www.stern.nyu.edu/experience-stern/faculty-research/research-highlights/most-startup-accelerators-destroy-value-small-elite-group-drives-big-gains",
+   "medium": "paper",
+   "date": "2026-04-24",
+   "about": "NYU Stern, stern.nyu.edu"
+  },
+  {
    "id": "c_598d1e2e5892",
    "title": "The App Store is booming again, and AI may be why",
    "url": "https://techcrunch.com/2026/04/18/the-app-store-is-booming-again-and-ai-may-be-why/",
@@ -979,6 +987,14 @@
    "about": "Jamin Ball, cloudedjudgement.substack.com"
   },
   {
+   "id": "c_49f2277eee09",
+   "title": "Techstars portfolio, archived page",
+   "url": "https://web.archive.org/web/20251201061935/https://www.techstars.com/portfolio",
+   "medium": "company",
+   "date": "2025-12",
+   "about": "Techstars, web.archive.org"
+  },
+  {
    "id": "c_3c7cb70810e5",
    "title": "Workday to acquire Pipedream",
    "url": "https://www.siliconangle.com/2025/11/19/workday-acquire-pipedream-extend-ai-agent-integrations-across-enterprise-apps/",
@@ -1195,6 +1211,14 @@
    "about": "Georgia Tech Scheller College, scheller.gatech.edu"
   },
   {
+   "id": "c_557701b8073b",
+   "title": "Techstars portfolio, archived page",
+   "url": "https://web.archive.org/web/20241203015450/https://www.techstars.com/portfolio",
+   "medium": "company",
+   "date": "2024-12",
+   "about": "Techstars, web.archive.org"
+  },
+  {
    "id": "c_29e0da69c46d",
    "title": "My minimal solo founder setup with 100% automation and 99% profit margins",
    "url": "https://levels.io/minimal-solo-founder-100-automation",
@@ -1225,14 +1249,6 @@
    "medium": "substack",
    "date": "2024-06-10",
    "about": "Charity Majors, charity.wtf"
-  },
-  {
-   "id": "c_c10267a8549b",
-   "title": "My return to CEO at Techstars",
-   "url": "https://davidgcohen.com/2024/05/28/my-return-to-ceo-at-techstars/",
-   "medium": "blog",
-   "date": "2024-05-28",
-   "about": "David G. Cohen, davidgcohen.com"
   },
   {
    "id": "c_ff6fff8aa718",
@@ -1275,14 +1291,6 @@
    "about": "Okta, okta.com"
   },
   {
-   "id": "c_71e0c18e7565",
-   "title": "Techstars is evolving and growing",
-   "url": "https://davidgcohen.com/2024/02/26/techstars-is-evolving-and-growing/",
-   "medium": "blog",
-   "date": "2024-02-26",
-   "about": "David G. Cohen, davidgcohen.com"
-  },
-  {
    "id": "c_b9576d9518fd",
    "title": "My strategy to survive the generative AI era as an indie developer",
    "url": "https://www.devas.life/im-trying-to-sell-my-productive-vibes/",
@@ -1291,12 +1299,28 @@
    "about": "Takuya Matsuyama, devas.life"
   },
   {
+   "id": "c_9ce7f3fb8d7e",
+   "title": "A16z Tops Active Investor Ranks In Slow Year",
+   "url": "https://news.crunchbase.com/venture/active-investor-ranks-a16z-lightspeed-eoy-2023/",
+   "medium": "company",
+   "date": "2024-01",
+   "about": "Crunchbase News, news.crunchbase.com"
+  },
+  {
    "id": "c_ffa98e4cd0e1",
    "title": "What Went Wrong at Techstars",
    "url": "https://www.founderscoop.com/2024/what-went-wrong-at-techstars/",
    "medium": "blog",
    "date": "2024",
    "about": "Founders' Co-op, founderscoop.com"
+  },
+  {
+   "id": "c_5fc3865a8854",
+   "title": "Techstars portfolio, archived page",
+   "url": "https://web.archive.org/web/20231206153030/https://www.techstars.com/portfolio",
+   "medium": "company",
+   "date": "2023-12",
+   "about": "Techstars, web.archive.org"
   },
   {
    "id": "c_287d473300c3",
@@ -1339,6 +1363,22 @@
    "about": "Okta, okta.com"
   },
   {
+   "id": "c_99d4739b77cc",
+   "title": "Y Combinator Dominates Startup Accelerator Programs",
+   "url": "https://www.institutionalinvestor.com/article/2bstq9vxi7ne4vl8tx43k/portfolio/y-combinator-dominates-startup-accelerator-programs-for-investment-value",
+   "medium": "press",
+   "date": "2023",
+   "about": "Institutional Investor, institutionalinvestor.com"
+  },
+  {
+   "id": "c_e47be5bfcdf2",
+   "title": "Techstars portfolio, archived page",
+   "url": "https://web.archive.org/web/20221201011316/https://www.techstars.com/portfolio",
+   "medium": "company",
+   "date": "2022-12",
+   "about": "Techstars, web.archive.org"
+  },
+  {
    "id": "c_1c953905e0ee",
    "title": "Welcome Home, Garry Tan",
    "url": "https://www.ycombinator.com/blog/welcome-home-garry-tan",
@@ -1363,6 +1403,14 @@
    "about": "Y Combinator, ycombinator.com"
   },
   {
+   "id": "c_7fb184b230cd",
+   "title": "Techstars portfolio, archived page",
+   "url": "https://web.archive.org/web/20211204083243/https://www.techstars.com/portfolio",
+   "medium": "company",
+   "date": "2021-12",
+   "about": "Techstars, web.archive.org"
+  },
+  {
    "id": "c_7c869604d1e8",
    "title": "What I Worked On",
    "url": "http://www.paulgraham.com/worked.html",
@@ -1379,6 +1427,14 @@
    "about": "Okta, okta.com"
   },
   {
+   "id": "c_32bff6f0646d",
+   "title": "Techstars portfolio, archived page",
+   "url": "https://web.archive.org/web/20201206123814/https://www.techstars.com/portfolio",
+   "medium": "company",
+   "date": "2020-12",
+   "about": "Techstars, web.archive.org"
+  },
+  {
    "id": "c_ec498570da72",
    "title": "A review of the first eleven Techstars unicorns",
    "url": "https://davidgcohen.com/2020/09/19/a-review-of-the-first-eleven-techstars-unicorns/",
@@ -1393,14 +1449,6 @@
    "medium": "company",
    "date": "2020-06-26",
    "about": "Y Combinator, ycombinator.com"
-  },
-  {
-   "id": "c_fbc004e7527a",
-   "title": "Book: No Vision All Drive",
-   "url": "https://feld.com/archives/2019/12/book-no-vision-all-drive-2/",
-   "medium": "blog",
-   "date": "2019-12",
-   "about": "Brad Feld, feld.com"
   },
   {
    "id": "c_4df24e3ce4c7",
@@ -1625,14 +1673,6 @@
    "medium": "company",
    "date": null,
    "about": "Make, make.com"
-  },
-  {
-   "id": "c_b300eefb8bd0",
-   "title": "Techstars",
-   "url": "https://davidgcohen.com/techstars/",
-   "medium": "blog",
-   "date": null,
-   "about": "David G. Cohen, davidgcohen.com"
   },
   {
    "id": "c_a351b204d32e",

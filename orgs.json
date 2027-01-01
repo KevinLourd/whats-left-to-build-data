@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 108,
+ "count": 111,
  "orgs": [
   {
    "id": "o_37signals",
@@ -175,7 +175,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 2,
+   "contents": 1,
    "maps": []
   },
   {
@@ -234,6 +234,17 @@
    "maps": []
   },
   {
+   "id": "o_crunchbase-news",
+   "slug": "crunchbase-news",
+   "name": "Crunchbase News",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_david-g-cohen",
    "slug": "david-g-cohen",
    "name": "David G. Cohen",
@@ -241,7 +252,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 4,
+   "contents": 1,
    "maps": []
   },
   {
@@ -597,6 +608,17 @@
    "maps": []
   },
   {
+   "id": "o_institutional-investor",
+   "slug": "institutional-investor",
+   "name": "Institutional Investor",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_jentic",
    "slug": "jentic",
    "name": "Jentic",
@@ -781,6 +803,17 @@
    "country": null,
    "people": 1,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_nyu-stern",
+   "slug": "nyu-stern",
+   "name": "NYU Stern",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -1044,7 +1077,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 7,
+   "contents": 13,
    "maps": []
   },
   {

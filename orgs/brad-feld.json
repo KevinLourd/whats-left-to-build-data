@@ -11,15 +11,8 @@
   {
    "medium": "blog",
    "mediumName": "Blog",
-   "count": 2,
+   "count": 1,
    "contents": [
-    {
-     "id": "c_fbc004e7527a",
-     "title": "Book: No Vision All Drive",
-     "url": "https://feld.com/archives/2019/12/book-no-vision-all-drive-2/",
-     "medium": "blog",
-     "date": "2019-12"
-    },
     {
      "id": "c_ed5fcfe6ace8",
      "title": "#GivingThanks: David Cohen",

@@ -11,35 +11,14 @@
   {
    "medium": "blog",
    "mediumName": "Blog",
-   "count": 4,
+   "count": 1,
    "contents": [
-    {
-     "id": "c_c10267a8549b",
-     "title": "My return to CEO at Techstars",
-     "url": "https://davidgcohen.com/2024/05/28/my-return-to-ceo-at-techstars/",
-     "medium": "blog",
-     "date": "2024-05-28"
-    },
-    {
-     "id": "c_71e0c18e7565",
-     "title": "Techstars is evolving and growing",
-     "url": "https://davidgcohen.com/2024/02/26/techstars-is-evolving-and-growing/",
-     "medium": "blog",
-     "date": "2024-02-26"
-    },
     {
      "id": "c_ec498570da72",
      "title": "A review of the first eleven Techstars unicorns",
      "url": "https://davidgcohen.com/2020/09/19/a-review-of-the-first-eleven-techstars-unicorns/",
      "medium": "blog",
      "date": "2020-09-19"
-    },
-    {
-     "id": "c_b300eefb8bd0",
-     "title": "Techstars",
-     "url": "https://davidgcohen.com/techstars/",
-     "medium": "blog",
-     "date": null
     }
    ]
   }

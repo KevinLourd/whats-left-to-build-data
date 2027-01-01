@@ -1,0 +1,26 @@
+{
+ "id": "o_nyu-stern",
+ "slug": "nyu-stern",
+ "name": "NYU Stern",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_1c6b5ec2a947",
+     "title": "Most Startup Accelerators Destroy Value",
+     "url": "https://www.stern.nyu.edu/experience-stern/faculty-research/research-highlights/most-startup-accelerators-destroy-value-small-elite-group-drives-big-gains",
+     "medium": "paper",
+     "date": "2026-04-24"
+    }
+   ]
+  }
+ ]
+}
