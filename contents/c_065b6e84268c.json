@@ -1,0 +1,28 @@
+{
+ "id": "c_065b6e84268c",
+ "title": "Cold Email Statistics",
+ "url": "https://woodpecker.co/blog/cold-email-statistics/",
+ "medium": "company",
+ "date": "2026",
+ "host": "woodpecker.co",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_woodpecker",
+   "slug": "woodpecker",
+   "name": "Woodpecker"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "law-of-shitty-clickthroughs"
+ ]
+}

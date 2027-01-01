@@ -11,7 +11,7 @@
   {
    "medium": "report",
    "mediumName": "Report",
-   "count": 1,
+   "count": 2,
    "contents": [
     {
      "id": "c_8836fb176c1a",
@@ -19,6 +19,13 @@
      "url": "https://www.guinnessworldrecords.com/world-records/108388-most-money-pledged-for-a-kickstarter-project",
      "medium": "report",
      "date": "2022-04-01"
+    },
+    {
+     "id": "c_4b9da8d2ed49",
+     "title": "First banner ad",
+     "url": "https://www.guinnessworldrecords.com/world-records/107110-first-banner-ad",
+     "medium": "report",
+     "date": null
     }
    ]
   }

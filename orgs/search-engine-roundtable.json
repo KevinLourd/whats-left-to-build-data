@@ -1,0 +1,26 @@
+{
+ "id": "o_search-engine-roundtable",
+ "slug": "search-engine-roundtable",
+ "name": "Search Engine Roundtable",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_3951b69c22ed",
+     "title": "Similarweb Data: ChatGPT Ads Click-Through Rates",
+     "url": "https://www.seroundtable.com/chatgpt-ads-click-through-rates-41267.html",
+     "medium": "press",
+     "date": "2026-05-04"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "c_d8d48abac909",
+ "title": "The Law of Shitty Clickthroughs",
+ "url": "https://andrewchen.com/the-law-of-shitty-clickthroughs/",
+ "medium": "blog",
+ "date": "2012-04-05",
+ "host": "andrewchen.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_andrew-chen",
+   "slug": "andrew-chen",
+   "name": "Andrew Chen"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "law-of-shitty-clickthroughs"
+ ]
+}

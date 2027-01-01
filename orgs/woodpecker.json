@@ -1,0 +1,26 @@
+{
+ "id": "o_woodpecker",
+ "slug": "woodpecker",
+ "name": "Woodpecker",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_065b6e84268c",
+     "title": "Cold Email Statistics",
+     "url": "https://woodpecker.co/blog/cold-email-statistics/",
+     "medium": "company",
+     "date": "2026"
+    }
+   ]
+  }
+ ]
+}

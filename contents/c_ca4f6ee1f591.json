@@ -1,0 +1,28 @@
+{
+ "id": "c_ca4f6ee1f591",
+ "title": "Google Ads Benchmarks for Your Industry",
+ "url": "https://www.wordstream.com/blog/ws/2016/02/29/google-adwords-industry-benchmarks",
+ "medium": "report",
+ "date": "2018",
+ "host": "wordstream.com",
+ "mediumName": "Report",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_wordstream",
+   "slug": "wordstream",
+   "name": "WordStream"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "law-of-shitty-clickthroughs"
+ ]
+}

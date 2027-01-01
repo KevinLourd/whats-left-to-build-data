@@ -1,0 +1,26 @@
+{
+ "id": "o_westwood-one",
+ "slug": "westwood-one",
+ "name": "Westwood One",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_00c7c32399a1",
+     "title": "Ad wear-out",
+     "url": "https://www.westwoodone.com/?p=26877",
+     "medium": "blog",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

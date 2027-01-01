@@ -1,0 +1,28 @@
+{
+ "id": "c_1684aa6bd6dc",
+ "title": "2025 Google Ads Benchmarks",
+ "url": "https://www.wordstream.com/blog/2025-google-ads-benchmarks",
+ "medium": "report",
+ "date": "2025",
+ "host": "wordstream.com",
+ "mediumName": "Report",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_wordstream",
+   "slug": "wordstream",
+   "name": "WordStream"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "law-of-shitty-clickthroughs"
+ ]
+}

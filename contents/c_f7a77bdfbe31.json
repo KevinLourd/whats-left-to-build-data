@@ -1,0 +1,28 @@
+{
+ "id": "c_f7a77bdfbe31",
+ "title": "How the Banner Ad Was Born",
+ "url": "https://digiday.com/agencies/how-the-banner-ad-was-born",
+ "medium": "press",
+ "date": null,
+ "host": "digiday.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_digiday",
+   "slug": "digiday",
+   "name": "Digiday"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "law-of-shitty-clickthroughs"
+ ]
+}

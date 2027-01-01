@@ -1,0 +1,28 @@
+{
+ "id": "c_7f82275051fa",
+ "title": "Banner Blindness Revisited",
+ "url": "https://www.nngroup.com/articles/banner-blindness-old-and-new-findings/",
+ "medium": "report",
+ "date": null,
+ "host": "nngroup.com",
+ "mediumName": "Report",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_nielsen-norman-group",
+   "slug": "nielsen-norman-group",
+   "name": "Nielsen Norman Group"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "law-of-shitty-clickthroughs"
+ ]
+}

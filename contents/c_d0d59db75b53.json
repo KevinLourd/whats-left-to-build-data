@@ -1,0 +1,28 @@
+{
+ "id": "c_d0d59db75b53",
+ "title": "About",
+ "url": "https://andrewchen.com/about/",
+ "medium": "company",
+ "date": null,
+ "host": "andrewchen.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_andrew-chen",
+   "slug": "andrew-chen",
+   "name": "Andrew Chen"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "law-of-shitty-clickthroughs"
+ ]
+}

@@ -11,8 +11,15 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 1,
+   "count": 2,
    "contents": [
+    {
+     "id": "c_b523f0be7d58",
+     "title": "Airbnb Has Quietly Rebuilt the Marketing Engine It Was Famous for Cutting",
+     "url": "https://skift.com/2026/08/17/airbnb-has-quietly-rebuilt-the-marketing-engine-it-was-famous-for-cutting/",
+     "medium": "press",
+     "date": "2026-08-17"
+    },
     {
      "id": "c_4b354befe086",
      "title": "Short-Term Rentals: Airbnb's Dominance and Booking's Gains in 1 Chart",

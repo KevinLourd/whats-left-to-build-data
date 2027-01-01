@@ -1,0 +1,28 @@
+{
+ "id": "c_6bad87b22759",
+ "title": "Why Are Users Banner-Blind?",
+ "url": "https://jodi-ojs-tdl.tdl.org/jodi/article/download/jodi-37/38",
+ "medium": "paper",
+ "date": "2001",
+ "host": "jodi-ojs-tdl.tdl.org",
+ "mediumName": "Paper",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_journal-of-digital-information",
+   "slug": "journal-of-digital-information",
+   "name": "Journal of Digital Information"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "law-of-shitty-clickthroughs"
+ ]
+}

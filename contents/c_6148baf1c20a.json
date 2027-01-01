@@ -1,0 +1,28 @@
+{
+ "id": "c_6148baf1c20a",
+ "title": "Happy Birthday, Digital Advertising!",
+ "url": "http://web.archive.org/web/2012/http://adage.com/article/digitalnext/happy-birthday-digital-advertising/139964/",
+ "medium": "press",
+ "date": "2009-10-26",
+ "host": "web.archive.org",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_ad-age",
+   "slug": "ad-age",
+   "name": "Ad Age"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "law-of-shitty-clickthroughs"
+ ]
+}

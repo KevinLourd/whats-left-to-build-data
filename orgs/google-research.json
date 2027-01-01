@@ -1,0 +1,26 @@
+{
+ "id": "o_google-research",
+ "slug": "google-research",
+ "name": "Google Research",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_28e7e8bf41a0",
+     "title": "Focus on the Long-Term: It's Better for Users and Business",
+     "url": "https://research.google/pubs/focus-on-the-long-term-its-better-for-users-and-business/",
+     "medium": "paper",
+     "date": "2015"
+    }
+   ]
+  }
+ ]
+}

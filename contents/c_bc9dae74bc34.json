@@ -1,0 +1,28 @@
+{
+ "id": "c_bc9dae74bc34",
+ "title": "Why Advertising Doesn't Work on the Web",
+ "url": "https://www.nngroup.com/articles/why-advertising-doesnt-work-on-the-web/",
+ "medium": "blog",
+ "date": "1997-08-31",
+ "host": "nngroup.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_nielsen-norman-group",
+   "slug": "nielsen-norman-group",
+   "name": "Nielsen Norman Group"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "law-of-shitty-clickthroughs"
+ ]
+}

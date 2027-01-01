@@ -1,0 +1,26 @@
+{
+ "id": "o_similarweb",
+ "slug": "similarweb",
+ "name": "Similarweb",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "report",
+   "mediumName": "Report",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_f8958d2531d0",
+     "title": "How ChatGPT Ads Are Reshaping Paid Search",
+     "url": "https://aisearch.similarweb.com/blog/chatgpt-ads-reshaping-paid-search/",
+     "medium": "report",
+     "date": "2026"
+    }
+   ]
+  }
+ ]
+}

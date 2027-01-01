@@ -1,0 +1,26 @@
+{
+ "id": "o_exchange4media",
+ "slug": "exchange4media",
+ "name": "exchange4media",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_518177ac907c",
+     "title": "Global ad revenue to grow 11% this year",
+     "url": "https://www.exchange4media.com/advertising-news/wpp-tyny-report-global-ad-revenue-to-grow-11-this-year-85-in-2027-161058.html",
+     "medium": "press",
+     "date": "2026-12-07"
+    }
+   ]
+  }
+ ]
+}

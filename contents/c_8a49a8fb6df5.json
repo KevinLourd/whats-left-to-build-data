@@ -1,0 +1,28 @@
+{
+ "id": "c_8a49a8fb6df5",
+ "title": "'Frictionless sharing' is an instructive failure of 2012",
+ "url": "https://poynter.org/?p=199113",
+ "medium": "press",
+ "date": "2012-12-21",
+ "host": "poynter.org",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_poynter",
+   "slug": "poynter",
+   "name": "Poynter"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "law-of-shitty-clickthroughs"
+ ]
+}

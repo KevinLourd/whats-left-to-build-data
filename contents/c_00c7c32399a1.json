@@ -1,0 +1,28 @@
+{
+ "id": "c_00c7c32399a1",
+ "title": "Ad wear-out",
+ "url": "https://www.westwoodone.com/?p=26877",
+ "medium": "blog",
+ "date": null,
+ "host": "westwoodone.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_westwood-one",
+   "slug": "westwood-one",
+   "name": "Westwood One"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "law-of-shitty-clickthroughs"
+ ]
+}

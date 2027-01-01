@@ -1,0 +1,40 @@
+{
+ "id": "o_wordstream",
+ "slug": "wordstream",
+ "name": "WordStream",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "report",
+   "mediumName": "Report",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_73da8d9c3341",
+     "title": "2026 Google Ads Benchmarks",
+     "url": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+     "medium": "report",
+     "date": "2026"
+    },
+    {
+     "id": "c_1684aa6bd6dc",
+     "title": "2025 Google Ads Benchmarks",
+     "url": "https://www.wordstream.com/blog/2025-google-ads-benchmarks",
+     "medium": "report",
+     "date": "2025"
+    },
+    {
+     "id": "c_ca4f6ee1f591",
+     "title": "Google Ads Benchmarks for Your Industry",
+     "url": "https://www.wordstream.com/blog/ws/2016/02/29/google-adwords-industry-benchmarks",
+     "medium": "report",
+     "date": "2018"
+    }
+   ]
+  }
+ ]
+}

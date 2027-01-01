@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 18,
+ "count": 19,
  "articles": [
   {
    "slug": "why-start-a-company-now",
@@ -130,6 +130,16 @@
    "hero": {
     "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/pg-default-alive-or-default-dead-8ad57c6c0e2b2da5.jpg",
     "alt": "Four bars show what 385 failed startups blamed: no money left 70%, a product too few wanted 43%, bad timing 29%, sales that cost too much 19%."
+   }
+  },
+  {
+   "slug": "law-of-shitty-clickthroughs",
+   "title": "The first web ads were clicked by 44%. Now it is about 3 in 1,000",
+   "summary": "The first banner ads in history went online in October 1994, and nearly half of the people who saw one clicked. Andrew Chen's law of 2012 explains the fall, and why each new kind of ad starts well. Search ads went the other way.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/law-of-shitty-clickthroughs-57ca13a0a51d5478.jpg",
+    "alt": "Four falling bars. The share of viewers who clicked on a web banner was 2% in 1995, about 1% in 1997, 0.5% in 1998 and 0.2% in 2000."
    }
   },
   {

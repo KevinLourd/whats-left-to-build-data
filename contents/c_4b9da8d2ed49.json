@@ -1,0 +1,28 @@
+{
+ "id": "c_4b9da8d2ed49",
+ "title": "First banner ad",
+ "url": "https://www.guinnessworldrecords.com/world-records/107110-first-banner-ad",
+ "medium": "report",
+ "date": null,
+ "host": "guinnessworldrecords.com",
+ "mediumName": "Report",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_guinness-world-records",
+   "slug": "guinness-world-records",
+   "name": "Guinness World Records"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "law-of-shitty-clickthroughs"
+ ]
+}
