@@ -1,0 +1,28 @@
+{
+ "id": "c_466fe0824a69",
+ "title": "Largest Venture Capital Firms",
+ "url": "https://investingintheweb.com/blog/largest-venture-capital-firms/",
+ "medium": "blog",
+ "date": "2026",
+ "host": "investingintheweb.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_investing-in-the-web",
+   "slug": "investing-in-the-web",
+   "name": "Investing in the Web"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "why-software-is-eating-the-world"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "c_9f4bb1ddac2e",
+ "title": "A New Interpretation of Productivity Growth Dynamics",
+ "url": "https://www.nber.org/papers/w30267",
+ "medium": "paper",
+ "date": "2022-07",
+ "host": "nber.org",
+ "mediumName": "Paper",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_nber",
+   "slug": "nber",
+   "name": "NBER"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "why-software-is-eating-the-world"
+ ]
+}

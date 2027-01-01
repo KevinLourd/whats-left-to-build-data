@@ -1,0 +1,28 @@
+{
+ "id": "c_bf453dc96436",
+ "title": "Barnes & Noble to open 60 new stores in 2026",
+ "url": "https://www.foxbusiness.com/retail/barnes-noble-open-60-new-stores-2026",
+ "medium": "press",
+ "date": "2025-12-23",
+ "host": "foxbusiness.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_fox-business",
+   "slug": "fox-business",
+   "name": "Fox Business"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "why-software-is-eating-the-world"
+ ]
+}

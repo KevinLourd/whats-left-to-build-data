@@ -9,6 +9,27 @@
  "maps": [],
  "contents": [
   {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_c7000f1cf7e9",
+     "title": "Flock, the $8 billion startup",
+     "url": "https://fortune.com/2026/08/24/flock-8-billion-startup-backed-a16z-tiger-surveillance-camera/",
+     "medium": "press",
+     "date": "2026-08-24"
+    },
+    {
+     "id": "c_fc9e0c4bea76",
+     "title": "Marc Andreessen made a dire software prediction 15 years ago",
+     "url": "https://dc.fortune.com/2026/02/13/marc-andreessen-software-eating-the-world-saaspocalypse-morgan-stanley-gut-check-displaced-labor/",
+     "medium": "press",
+     "date": "2026-02-13"
+    }
+   ]
+  },
+  {
    "medium": "company",
    "mediumName": "Company page",
    "count": 1,
@@ -19,20 +40,6 @@
      "url": "https://fortune.com/2026/12/27/ai-agents-software-seat-pricing-outcome-resolved-definition/",
      "medium": "company",
      "date": "2026-12-27"
-    }
-   ]
-  },
-  {
-   "medium": "press",
-   "mediumName": "Press",
-   "count": 1,
-   "contents": [
-    {
-     "id": "c_c7000f1cf7e9",
-     "title": "Flock, the $8 billion startup",
-     "url": "https://fortune.com/2026/08/24/flock-8-billion-startup-backed-a16z-tiger-surveillance-camera/",
-     "medium": "press",
-     "date": "2026-08-24"
     }
    ]
   }

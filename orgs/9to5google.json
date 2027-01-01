@@ -1,0 +1,26 @@
+{
+ "id": "o_9to5google",
+ "slug": "9to5google",
+ "name": "9to5Google",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_66c6c0a0673a",
+     "title": "Skype has left the call, officially shutting down today",
+     "url": "https://9to5google.com/2025/05/05/skype-shutting-down/",
+     "medium": "press",
+     "date": "2025-05-05"
+    }
+   ]
+  }
+ ]
+}

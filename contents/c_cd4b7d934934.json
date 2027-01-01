@@ -1,0 +1,28 @@
+{
+ "id": "c_cd4b7d934934",
+ "title": "Netflix Tops 325 Million Subscribers",
+ "url": "https://au.variety.com/2026/tv/news/netflix-q4-2025-financial-earnings-subscribers-32133",
+ "medium": "press",
+ "date": "2026-01-21",
+ "host": "au.variety.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_variety",
+   "slug": "variety",
+   "name": "Variety"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "why-software-is-eating-the-world"
+ ]
+}

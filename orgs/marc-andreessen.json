@@ -11,14 +11,35 @@
   {
    "medium": "blog",
    "mediumName": "Blog",
-   "count": 1,
+   "count": 2,
    "contents": [
+    {
+     "id": "c_9430c9827825",
+     "title": "Why Software Is Eating the World",
+     "url": "https://a16z.com/why-software-is-eating-the-world/",
+     "medium": "blog",
+     "date": "2011-08-20"
+    },
     {
      "id": "c_32e27464048c",
      "title": "The only thing that matters",
      "url": "https://pmarchive.com/guide_to_startups_part4.html",
      "medium": "blog",
      "date": "2007-06-25"
+    }
+   ]
+  },
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_8172ed90a08d",
+     "title": "Why AI Won't Cause Unemployment",
+     "url": "https://pmarca.substack.com/p/why-ai-wont-cause-unemployment",
+     "medium": "substack",
+     "date": "2023-03-04"
     }
    ]
   }

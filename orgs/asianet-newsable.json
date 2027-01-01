@@ -1,0 +1,26 @@
+{
+ "id": "o_asianet-newsable",
+ "slug": "asianet-newsable",
+ "name": "Asianet Newsable",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_8e7f3ff0c60a",
+     "title": "Cybersecurity, Cloud Software Shine In A Mixed 2026 For SAAS",
+     "url": "https://newsable.asianetnews.com/markets/cybersecurity-cloud-software-shine-in-a-mixed-2026-for-saas-articleshow-wiu02gc",
+     "medium": "press",
+     "date": "2026-12"
+    }
+   ]
+  }
+ ]
+}

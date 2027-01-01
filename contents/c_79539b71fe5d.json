@@ -1,0 +1,28 @@
+{
+ "id": "c_79539b71fe5d",
+ "title": "Nvidia CEO: Software Is Eating the World, but AI Is Going to Eat Software",
+ "url": "https://www.technologyreview.com/2017/05/12/151722/nvidia-ceo-software-is-eating-the-world-but-ai-is-going-to-eat-software/",
+ "medium": "press",
+ "date": "2017-05-12",
+ "host": "technologyreview.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_mit-technology-review",
+   "slug": "mit-technology-review",
+   "name": "MIT Technology Review"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "why-software-is-eating-the-world"
+ ]
+}

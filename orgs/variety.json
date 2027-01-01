@@ -1,0 +1,26 @@
+{
+ "id": "o_variety",
+ "slug": "variety",
+ "name": "Variety",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_cd4b7d934934",
+     "title": "Netflix Tops 325 Million Subscribers",
+     "url": "https://au.variety.com/2026/tv/news/netflix-q4-2025-financial-earnings-subscribers-32133",
+     "medium": "press",
+     "date": "2026-01-21"
+    }
+   ]
+  }
+ ]
+}

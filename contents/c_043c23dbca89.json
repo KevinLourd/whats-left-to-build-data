@@ -1,0 +1,28 @@
+{
+ "id": "c_043c23dbca89",
+ "title": "Quarterly retail e-commerce sales, 4th quarter 2020",
+ "url": "https://www2.census.gov/retail/releases/historical/ecomm/20q4.pdf",
+ "medium": "official",
+ "date": "2021-02",
+ "host": "www2.census.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_us-census-bureau",
+   "slug": "us-census-bureau",
+   "name": "US Census Bureau"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "why-software-is-eating-the-world"
+ ]
+}

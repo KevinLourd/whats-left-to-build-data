@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 5,
+ "count": 6,
  "articles": [
   {
    "slug": "why-start-a-company-now",
@@ -10,6 +10,16 @@
    "hero": {
     "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/why-start-a-company-now-f3b6878f78998cc1.jpg",
     "alt": "Bar chart: out of 100 American requests to open a business, 11 became employers within a year in 2012, 8 in 2019 and 5 in 2023."
+   }
+  },
+  {
+   "slug": "why-software-is-eating-the-world",
+   "title": "Why Software Is Eating the World: the forecast that took over the top ten",
+   "summary": "In 2011 investor Marc Andreessen wrote that software would take over one industry after another. Technology now fills the list of the ten most valuable companies, his firm is the largest of its kind, and five shopping dollars in six are still spent offline.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/why-software-is-eating-the-world-8ce2f31a40f54e53.jpg",
+    "alt": "Bar chart: the online share of American retail sales rose every few years, from 4.7% in 2011 to 16.4% in 2025."
    }
   },
   {

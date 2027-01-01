@@ -1,0 +1,26 @@
+{
+ "id": "o_nbc-news",
+ "slug": "nbc-news",
+ "name": "NBC News",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_7330c347324a",
+     "title": "Final chapter: Borders to close remaining stores",
+     "url": "https://www.nbcnews.com/id/43797505/ns/business-retail/t/final-chapter-borders-close-remaining-stores/",
+     "medium": "press",
+     "date": "2011-07-18"
+    }
+   ]
+  }
+ ]
+}

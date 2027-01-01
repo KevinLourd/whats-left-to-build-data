@@ -1,0 +1,26 @@
+{
+ "id": "o_greg-satell",
+ "slug": "greg-satell",
+ "name": "Greg Satell",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_229129fe05b0",
+     "title": "The World Is Not Digital, And That's Why Software Won't Eat It",
+     "url": "https://digitaltonto.com/2026/the-world-is-not-digital-and-thats-why-software-wont-eat-it/",
+     "medium": "blog",
+     "date": "2026-05-31"
+    }
+   ]
+  }
+ ]
+}

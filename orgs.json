@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 155,
+ "count": 166,
  "orgs": [
   {
    "id": "o_36kr-from-the-information",
@@ -22,6 +22,17 @@
    "country": null,
    "people": 1,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_9to5google",
+   "slug": "9to5google",
+   "name": "9to5Google",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -87,7 +98,7 @@
    "domain": "a16z.com",
    "country": null,
    "people": 1,
-   "contents": 5,
+   "contents": 6,
    "maps": []
   },
   {
@@ -99,6 +110,17 @@
    "country": null,
    "people": 0,
    "contents": 6,
+   "maps": []
+  },
+  {
+   "id": "o_asianet-newsable",
+   "slug": "asianet-newsable",
+   "name": "Asianet Newsable",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -281,6 +303,17 @@
    "id": "o_cnet",
    "slug": "cnet",
    "name": "CNET",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_coinpaper",
+   "slug": "coinpaper",
+   "name": "Coinpaper",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -571,7 +604,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 2,
+   "contents": 3,
    "maps": []
   },
   {
@@ -589,6 +622,17 @@
    "id": "o_founders-co-op",
    "slug": "founders-co-op",
    "name": "Founders' Co-op",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_fox-business",
+   "slug": "fox-business",
+   "name": "Fox Business",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -677,6 +721,17 @@
    "id": "o_golance",
    "slug": "golance",
    "name": "goLance",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_greg-satell",
+   "slug": "greg-satell",
+   "name": "Greg Satell",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -795,6 +850,17 @@
    "maps": []
   },
   {
+   "id": "o_investing-in-the-web",
+   "slug": "investing-in-the-web",
+   "name": "Investing in the Web",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_jentic",
    "slug": "jentic",
    "name": "Jentic",
@@ -901,6 +967,17 @@
    "domain": null,
    "country": null,
    "people": 0,
+   "contents": 3,
+   "maps": []
+  },
+  {
+   "id": "o_marc-andreessen-andreessen-horowitz",
+   "slug": "marc-andreessen-andreessen-horowitz",
+   "name": "Marc Andreessen, Andreessen Horowitz",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
    "contents": 1,
    "maps": []
   },
@@ -982,6 +1059,17 @@
    "maps": []
   },
   {
+   "id": "o_mit-technology-review",
+   "slug": "mit-technology-review",
+   "name": "MIT Technology Review",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_mixergy",
    "slug": "mixergy",
    "name": "Mixergy",
@@ -1015,6 +1103,17 @@
    "maps": []
   },
   {
+   "id": "o_nbc-news",
+   "slug": "nbc-news",
+   "name": "NBC News",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_nber",
    "slug": "nber",
    "name": "NBER",
@@ -1022,7 +1121,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 2,
    "maps": []
   },
   {
@@ -1188,6 +1287,17 @@
    "country": null,
    "people": 1,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_quartr",
+   "slug": "quartr",
+   "name": "Quartr",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -1594,7 +1704,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 9,
    "maps": []
   },
   {
@@ -1606,6 +1716,17 @@
    "country": null,
    "people": 0,
    "contents": 6,
+   "maps": []
+  },
+  {
+   "id": "o_variety",
+   "slug": "variety",
+   "name": "Variety",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {

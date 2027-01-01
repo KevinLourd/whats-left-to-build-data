@@ -1,0 +1,28 @@
+{
+ "id": "c_fc9e0c4bea76",
+ "title": "Marc Andreessen made a dire software prediction 15 years ago",
+ "url": "https://dc.fortune.com/2026/02/13/marc-andreessen-software-eating-the-world-saaspocalypse-morgan-stanley-gut-check-displaced-labor/",
+ "medium": "press",
+ "date": "2026-02-13",
+ "host": "dc.fortune.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_fortune",
+   "slug": "fortune",
+   "name": "Fortune"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "why-software-is-eating-the-world"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "o_marc-andreessen-andreessen-horowitz",
+ "slug": "marc-andreessen-andreessen-horowitz",
+ "name": "Marc Andreessen, Andreessen Horowitz",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_9430c9827825",
+     "title": "Why Software Is Eating the World",
+     "url": "https://a16z.com/why-software-is-eating-the-world/",
+     "medium": "blog",
+     "date": "2011-08-20"
+    }
+   ]
+  }
+ ]
+}

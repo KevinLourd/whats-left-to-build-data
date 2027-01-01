@@ -1,0 +1,26 @@
+{
+ "id": "o_quartr",
+ "slug": "quartr",
+ "name": "Quartr",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "report",
+   "mediumName": "Report",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_f281eddacb30",
+     "title": "Groupon Q4 2025 Summary",
+     "url": "https://quartr.com/events/groupon-inc-grpn-q4-2025_o0XaO0ZM",
+     "medium": "report",
+     "date": "2026-03-10"
+    }
+   ]
+  }
+ ]
+}

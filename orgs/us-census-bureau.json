@@ -9,6 +9,69 @@
  "maps": [],
  "contents": [
   {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 8,
+   "contents": [
+    {
+     "id": "c_c8985a2b79eb",
+     "title": "Quarterly retail e-commerce sales, 4th quarter 2025",
+     "url": "https://www2.census.gov/retail/releases/historical/ecomm/25q4.pdf",
+     "medium": "official",
+     "date": "2026-02"
+    },
+    {
+     "id": "c_899c823a5c70",
+     "title": "Quarterly retail e-commerce sales, 4th quarter 2024",
+     "url": "https://www2.census.gov/retail/releases/historical/ecomm/24q4.pdf",
+     "medium": "official",
+     "date": "2025-02"
+    },
+    {
+     "id": "c_a0b1a5fd0609",
+     "title": "Quarterly retail e-commerce sales, 4th quarter 2022",
+     "url": "https://www2.census.gov/retail/releases/historical/ecomm/22q4.pdf",
+     "medium": "official",
+     "date": "2023-02"
+    },
+    {
+     "id": "c_043c23dbca89",
+     "title": "Quarterly retail e-commerce sales, 4th quarter 2020",
+     "url": "https://www2.census.gov/retail/releases/historical/ecomm/20q4.pdf",
+     "medium": "official",
+     "date": "2021-02"
+    },
+    {
+     "id": "c_d4cafaf06174",
+     "title": "Quarterly Retail E-commerce Sales, 4th quarter 2018",
+     "url": "https://www2.census.gov/retail/releases/historical/ecomm/18q4.pdf",
+     "medium": "official",
+     "date": "2019-02"
+    },
+    {
+     "id": "c_de9b2300adc8",
+     "title": "Quarterly Retail E-commerce Sales, 4th quarter 2016",
+     "url": "https://www2.census.gov/retail/releases/historical/ecomm/16q4.pdf",
+     "medium": "official",
+     "date": "2017-02"
+    },
+    {
+     "id": "c_79e288145f68",
+     "title": "Quarterly Retail E-commerce Sales, 4th quarter 2014",
+     "url": "https://www2.census.gov/retail/releases/historical/ecomm/14q4.pdf",
+     "medium": "official",
+     "date": "2015-02"
+    },
+    {
+     "id": "c_dd9a9a01f3e7",
+     "title": "Quarterly Retail E-commerce Sales, 4th quarter 2012",
+     "url": "https://www2.census.gov/retail/releases/historical/ecomm/12q4.pdf",
+     "medium": "official",
+     "date": "2013-02"
+    }
+   ]
+  },
+  {
    "medium": "paper",
    "mediumName": "Paper",
    "count": 1,

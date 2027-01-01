@@ -11,7 +11,7 @@
   {
    "medium": "paper",
    "mediumName": "Paper",
-   "count": 1,
+   "count": 2,
    "contents": [
     {
      "id": "c_83c7a040aa96",
@@ -19,6 +19,13 @@
      "url": "https://www.nber.org/papers/w35063",
      "medium": "paper",
      "date": "2026-12"
+    },
+    {
+     "id": "c_9f4bb1ddac2e",
+     "title": "A New Interpretation of Productivity Growth Dynamics",
+     "url": "https://www.nber.org/papers/w30267",
+     "medium": "paper",
+     "date": "2022-07"
     }
    ]
   }

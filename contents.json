@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 307,
+ "count": 329,
  "contents": [
   {
    "id": "c_eb3bbaf1174c",
@@ -81,6 +81,14 @@
    "medium": "podcast",
    "date": "2026-12-21",
    "about": "Latent Space, latent.space"
+  },
+  {
+   "id": "c_e04b36e14769",
+   "title": "The 10 Largest Companies in the World in 2000, 2010, 2020 and 2026",
+   "url": "https://coinpaper.com/40839/the-10-largest-companies-in-the-world-in-2000-2010-2020-and-2026",
+   "medium": "press",
+   "date": "2026-12-19",
+   "about": "Coinpaper, coinpaper.com"
   },
   {
    "id": "c_4bb5ff4347fc",
@@ -185,6 +193,14 @@
    "medium": "company",
    "date": "2026-12-01",
    "about": "Zapier, zapier.com"
+  },
+  {
+   "id": "c_8e7f3ff0c60a",
+   "title": "Cybersecurity, Cloud Software Shine In A Mixed 2026 For SAAS",
+   "url": "https://newsable.asianetnews.com/markets/cybersecurity-cloud-software-shine-in-a-mixed-2026-for-saas-articleshow-wiu02gc",
+   "medium": "press",
+   "date": "2026-12",
+   "about": "Asianet Newsable, newsable.asianetnews.com"
   },
   {
    "id": "c_83c7a040aa96",
@@ -739,6 +755,14 @@
    "about": "Paul Graham, paulgraham.com"
   },
   {
+   "id": "c_229129fe05b0",
+   "title": "The World Is Not Digital, And That's Why Software Won't Eat It",
+   "url": "https://digitaltonto.com/2026/the-world-is-not-digital-and-thats-why-software-wont-eat-it/",
+   "medium": "blog",
+   "date": "2026-05-31",
+   "about": "Greg Satell, digitaltonto.com"
+  },
+  {
    "id": "c_f422255fd0b9",
    "title": "Solo founding is at an all-time high: Top performers have these traits in common",
    "url": "https://stripe.com/blog/top-solo-founder-traits",
@@ -971,6 +995,14 @@
    "about": "Arvid Kahl, thebootstrappedfounder.com"
   },
   {
+   "id": "c_f281eddacb30",
+   "title": "Groupon Q4 2025 Summary",
+   "url": "https://quartr.com/events/groupon-inc-grpn-q4-2025_o0XaO0ZM",
+   "medium": "report",
+   "date": "2026-03-10",
+   "about": "Quartr, quartr.com"
+  },
+  {
    "id": "c_648eec81917f",
    "title": "Is AI destroying SaaS?",
    "url": "https://www.cityam.com/is-ai-destroying-saas/",
@@ -1091,6 +1123,14 @@
    "about": "Melissa Kwan, melissakwan.com"
   },
   {
+   "id": "c_fc9e0c4bea76",
+   "title": "Marc Andreessen made a dire software prediction 15 years ago",
+   "url": "https://dc.fortune.com/2026/02/13/marc-andreessen-software-eating-the-world-saaspocalypse-morgan-stanley-gut-check-displaced-labor/",
+   "medium": "press",
+   "date": "2026-02-13",
+   "about": "Fortune, dc.fortune.com"
+  },
+  {
    "id": "c_d6babd079b47",
    "title": "The Final Bottleneck",
    "url": "https://lucumr.pocoo.org/2026/2/13/the-final-bottleneck/",
@@ -1179,6 +1219,14 @@
    "about": "SaaStr, saastr.com"
   },
   {
+   "id": "c_c8985a2b79eb",
+   "title": "Quarterly retail e-commerce sales, 4th quarter 2025",
+   "url": "https://www2.census.gov/retail/releases/historical/ecomm/25q4.pdf",
+   "medium": "official",
+   "date": "2026-02",
+   "about": "US Census Bureau, www2.census.gov"
+  },
+  {
    "id": "c_8b2a7923b088",
    "title": "Stripe publishes 2025 annual letter",
    "url": "https://stripe.com/en-us/newsroom/news/stripe-2025-update",
@@ -1209,6 +1257,14 @@
    "medium": "substack",
    "date": "2026-01-27",
    "about": "Ethan Mollick, oneusefulthing.org"
+  },
+  {
+   "id": "c_cd4b7d934934",
+   "title": "Netflix Tops 325 Million Subscribers",
+   "url": "https://au.variety.com/2026/tv/news/netflix-q4-2025-financial-earnings-subscribers-32133",
+   "medium": "press",
+   "date": "2026-01-21",
+   "about": "Variety, au.variety.com"
   },
   {
    "id": "c_6f2a2dc7d28a",
@@ -1249,6 +1305,22 @@
    "medium": "newsletter",
    "date": "2026",
    "about": "Lenny's Newsletter, lennysnewsletter.com"
+  },
+  {
+   "id": "c_466fe0824a69",
+   "title": "Largest Venture Capital Firms",
+   "url": "https://investingintheweb.com/blog/largest-venture-capital-firms/",
+   "medium": "blog",
+   "date": "2026",
+   "about": "Investing in the Web, investingintheweb.com"
+  },
+  {
+   "id": "c_bf453dc96436",
+   "title": "Barnes & Noble to open 60 new stores in 2026",
+   "url": "https://www.foxbusiness.com/retail/barnes-noble-open-60-new-stores-2026",
+   "medium": "press",
+   "date": "2025-12-23",
+   "about": "Fox Business, foxbusiness.com"
   },
   {
    "id": "c_21af1d47e886",
@@ -1435,6 +1507,14 @@
    "about": "Cloud Wars, cloudwars.com"
   },
   {
+   "id": "c_66c6c0a0673a",
+   "title": "Skype has left the call, officially shutting down today",
+   "url": "https://9to5google.com/2025/05/05/skype-shutting-down/",
+   "medium": "press",
+   "date": "2025-05-05",
+   "about": "9to5Google, 9to5google.com"
+  },
+  {
    "id": "c_3bb5f3bd4e10",
    "title": "Humans as 'luxury goods' in the age of AI",
    "url": "https://platforms.substack.com/p/humans-as-luxury-goods-in-the-age",
@@ -1513,6 +1593,14 @@
    "medium": "newsletter",
    "date": "2025-02-11",
    "about": "Lenny's Newsletter, lennysnewsletter.com"
+  },
+  {
+   "id": "c_899c823a5c70",
+   "title": "Quarterly retail e-commerce sales, 4th quarter 2024",
+   "url": "https://www2.census.gov/retail/releases/historical/ecomm/24q4.pdf",
+   "medium": "official",
+   "date": "2025-02",
+   "about": "US Census Bureau, www2.census.gov"
   },
   {
    "id": "c_f60d0b79c97e",
@@ -1707,12 +1795,28 @@
    "about": "Kailash Nadh, nadh.in"
   },
   {
+   "id": "c_8172ed90a08d",
+   "title": "Why AI Won't Cause Unemployment",
+   "url": "https://pmarca.substack.com/p/why-ai-wont-cause-unemployment",
+   "medium": "substack",
+   "date": "2023-03-04",
+   "about": "Marc Andreessen, pmarca.substack.com"
+  },
+  {
    "id": "c_6bb97e7a8e1c",
    "title": "Form 10-K, consolidated statements of operations, fiscal 2023",
    "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852423000011/R5.htm",
    "medium": "official",
    "date": "2023-03",
    "about": "Salesforce, sec.gov"
+  },
+  {
+   "id": "c_a0b1a5fd0609",
+   "title": "Quarterly retail e-commerce sales, 4th quarter 2022",
+   "url": "https://www2.census.gov/retail/releases/historical/ecomm/22q4.pdf",
+   "medium": "official",
+   "date": "2023-02",
+   "about": "US Census Bureau, www2.census.gov"
   },
   {
    "id": "c_44fe3a58766e",
@@ -1745,6 +1849,14 @@
    "medium": "company",
    "date": "2022-08-29",
    "about": "Y Combinator, ycombinator.com"
+  },
+  {
+   "id": "c_9f4bb1ddac2e",
+   "title": "A New Interpretation of Productivity Growth Dynamics",
+   "url": "https://www.nber.org/papers/w30267",
+   "medium": "paper",
+   "date": "2022-07",
+   "about": "NBER, nber.org"
   },
   {
    "id": "c_c97c27c4e769",
@@ -1801,6 +1913,14 @@
    "medium": "report",
    "date": "2021-02",
    "about": "Okta, okta.com"
+  },
+  {
+   "id": "c_043c23dbca89",
+   "title": "Quarterly retail e-commerce sales, 4th quarter 2020",
+   "url": "https://www2.census.gov/retail/releases/historical/ecomm/20q4.pdf",
+   "medium": "official",
+   "date": "2021-02",
+   "about": "US Census Bureau, www2.census.gov"
   },
   {
    "id": "c_7a51172cef5f",
@@ -1915,12 +2035,36 @@
    "about": "TechCrunch, techcrunch.com"
   },
   {
+   "id": "c_d4cafaf06174",
+   "title": "Quarterly Retail E-commerce Sales, 4th quarter 2018",
+   "url": "https://www2.census.gov/retail/releases/historical/ecomm/18q4.pdf",
+   "medium": "official",
+   "date": "2019-02",
+   "about": "US Census Bureau, www2.census.gov"
+  },
+  {
    "id": "c_5ec7709d914a",
    "title": "Y Combinator is changing up the way it invests",
    "url": "https://techcrunch.com/?p=1722710",
    "medium": "press",
    "date": "2018-09-28",
    "about": "TechCrunch, techcrunch.com"
+  },
+  {
+   "id": "c_79539b71fe5d",
+   "title": "Nvidia CEO: Software Is Eating the World, but AI Is Going to Eat Software",
+   "url": "https://www.technologyreview.com/2017/05/12/151722/nvidia-ceo-software-is-eating-the-world-but-ai-is-going-to-eat-software/",
+   "medium": "press",
+   "date": "2017-05-12",
+   "about": "MIT Technology Review, technologyreview.com"
+  },
+  {
+   "id": "c_de9b2300adc8",
+   "title": "Quarterly Retail E-commerce Sales, 4th quarter 2016",
+   "url": "https://www2.census.gov/retail/releases/historical/ecomm/16q4.pdf",
+   "medium": "official",
+   "date": "2017-02",
+   "about": "US Census Bureau, www2.census.gov"
   },
   {
    "id": "c_ab0df81cc90a",
@@ -1939,6 +2083,14 @@
    "about": "Brad Feld, feld.com"
   },
   {
+   "id": "c_79e288145f68",
+   "title": "Quarterly Retail E-commerce Sales, 4th quarter 2014",
+   "url": "https://www2.census.gov/retail/releases/historical/ecomm/14q4.pdf",
+   "medium": "official",
+   "date": "2015-02",
+   "about": "US Census Bureau, www2.census.gov"
+  },
+  {
    "id": "c_837c95bae9ed",
    "title": "The New Deal",
    "url": "https://www.ycombinator.com/blog/the-new-deal",
@@ -1953,6 +2105,14 @@
    "medium": "company",
    "date": "2014-02-21",
    "about": "Y Combinator, ycombinator.com"
+  },
+  {
+   "id": "c_dd9a9a01f3e7",
+   "title": "Quarterly Retail E-commerce Sales, 4th quarter 2012",
+   "url": "https://www2.census.gov/retail/releases/historical/ecomm/12q4.pdf",
+   "medium": "official",
+   "date": "2013-02",
+   "about": "US Census Bureau, www2.census.gov"
   },
   {
    "id": "c_5fcc791faa4d",
@@ -2009,6 +2169,22 @@
    "medium": "press",
    "date": "2011-09-21",
    "about": "TechCrunch, techcrunch.com"
+  },
+  {
+   "id": "c_9430c9827825",
+   "title": "Why Software Is Eating the World",
+   "url": "https://a16z.com/why-software-is-eating-the-world/",
+   "medium": "blog",
+   "date": "2011-08-20",
+   "about": "Marc Andreessen, Andreessen Horowitz, Marc Andreessen, Andreessen Horowitz, a16z.com"
+  },
+  {
+   "id": "c_7330c347324a",
+   "title": "Final chapter: Borders to close remaining stores",
+   "url": "https://www.nbcnews.com/id/43797505/ns/business-retail/t/final-chapter-borders-close-remaining-stores/",
+   "medium": "press",
+   "date": "2011-07-18",
+   "about": "NBC News, nbcnews.com"
   },
   {
    "id": "c_9f6da1808e9a",

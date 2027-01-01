@@ -1,0 +1,38 @@
+{
+ "id": "c_9430c9827825",
+ "title": "Why Software Is Eating the World",
+ "url": "https://a16z.com/why-software-is-eating-the-world/",
+ "medium": "blog",
+ "date": "2011-08-20",
+ "host": "a16z.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_marc-andreessen",
+   "slug": "marc-andreessen",
+   "name": "Marc Andreessen"
+  },
+  {
+   "id": "o_andreessen-horowitz",
+   "slug": "andreessen-horowitz",
+   "name": "Andreessen Horowitz"
+  },
+  {
+   "id": "o_marc-andreessen-andreessen-horowitz",
+   "slug": "marc-andreessen-andreessen-horowitz",
+   "name": "Marc Andreessen, Andreessen Horowitz"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "why-software-is-eating-the-world"
+ ]
+}
