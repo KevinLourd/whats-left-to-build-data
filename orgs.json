@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 189,
+ "count": 193,
  "orgs": [
   {
    "id": "o_36kr-from-the-information",
@@ -351,7 +351,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 2,
    "maps": []
   },
   {
@@ -440,6 +440,17 @@
    "country": null,
    "people": 1,
    "contents": 3,
+   "maps": []
+  },
+  {
+   "id": "o_destatis",
+   "slug": "destatis",
+   "name": "Destatis",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -560,7 +571,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 2,
    "maps": []
   },
   {
@@ -1150,6 +1161,17 @@
    "id": "o_microsoft-research",
    "slug": "microsoft-research",
    "name": "Microsoft Research",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_mint-copy-hosted-by-trilegal",
+   "slug": "mint-copy-hosted-by-trilegal",
+   "name": "Mint, copy hosted by Trilegal",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -1902,7 +1924,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 3,
+   "contents": 4,
    "maps": []
   },
   {
@@ -1997,6 +2019,28 @@
    "id": "o_westword",
    "slug": "westword",
    "name": "Westword",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_world-bank",
+   "slug": "world-bank",
+   "name": "World Bank",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 3,
+   "maps": []
+  },
+  {
+   "id": "o_world-bank-world-development-indicators",
+   "slug": "world-bank-world-development-indicators",
+   "name": "World Bank, World Development Indicators",
    "kinds": [],
    "domain": null,
    "country": null,

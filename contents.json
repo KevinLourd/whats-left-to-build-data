@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 374,
+ "count": 383,
  "contents": [
   {
    "id": "c_eb3bbaf1174c",
@@ -107,6 +107,14 @@
    "about": "Simon-Kucher, simon-kucher.com"
   },
   {
+   "id": "c_23c0d2b60a68",
+   "title": "New business density (new registrations per 1,000 people ages 15-64), IC.BUS.NDNS.ZS",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/IC.BUS.NDNS.ZS?format=json&per_page=20000",
+   "medium": "official",
+   "date": "2026-12-16",
+   "about": "World Bank, World Development Indicators, api.worldbank.org"
+  },
+  {
    "id": "c_e7ba39a08203",
    "title": "Anthropic Economic Index data, release 2026-10, v1.0",
    "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/tree/main/v1.0",
@@ -153,6 +161,14 @@
    "medium": "company",
    "date": "2026-12-11",
    "about": "VentureBeat, venturebeat.com"
+  },
+  {
+   "id": "c_294888f81693",
+   "title": "Business Formation Statistics, November 2026",
+   "url": "https://www.census.gov/econ/bfs/current/index.html",
+   "medium": "official",
+   "date": "2026-12-11",
+   "about": "U.S. Census Bureau, census.gov"
   },
   {
    "id": "c_ad6098727d09",
@@ -321,6 +337,14 @@
    "medium": "blog",
    "date": "2026-11-17",
    "about": "Pieter Levels, levels.io"
+  },
+  {
+   "id": "c_b398ee481138",
+   "title": "4,5 % mehr Gründungen größerer Betriebe im 1. bis 3. Quartal 2026 als im Vorjahreszeitraum",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_399_52311.html",
+   "medium": "official",
+   "date": "2026-11-13",
+   "about": "Destatis, destatis.de"
   },
   {
    "id": "c_08d020db0bba",
@@ -587,6 +611,14 @@
    "about": "OPB, opb.org"
   },
   {
+   "id": "c_c5222eee9fd6",
+   "title": "Business registrations down, bankruptcies up in Q2 2026",
+   "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260817-1",
+   "medium": "official",
+   "date": "2026-08-17",
+   "about": "Eurostat, ec.europa.eu"
+  },
+  {
    "id": "c_356f7bd0eefa",
    "title": "Meta and Nvidia plant flag in open-weight AI race led by Chinese Labs",
    "url": "https://www.cnbc.com/2026/08/12/meta-nvidia-open-weight-ai-race-china.html",
@@ -665,6 +697,14 @@
    "medium": "paper",
    "date": "2026-08",
    "about": "Singh, Ramasubbu, Kemerer and Hydari, arxiv.org"
+  },
+  {
+   "id": "c_a7f14c0295c1",
+   "title": "Post-pandemic digital push sparks wave of new company formations in India",
+   "url": "https://trilegal.com/wp-content/uploads/2026/07/Post-pandemic-digital-push-sparks-wave-of-new-company-formations-in-India.pdf",
+   "medium": "press",
+   "date": "2026-07-29",
+   "about": "Mint, copy hosted by Trilegal, trilegal.com"
   },
   {
    "id": "c_9737277308d9",
@@ -769,6 +809,14 @@
    "medium": "press",
    "date": "2026-07-03",
    "about": "Lotan Levkowitz, calcalistech.com"
+  },
+  {
+   "id": "c_e77c5aafb79b",
+   "title": "Companies register activities: statistical release April 2025 to March 2026",
+   "url": "https://www.gov.uk/government/statistics/companies-register-activities-statistical-release-april-2025-to-march-2026/companies-register-activities-statistical-release-april-2025-to-march-2026",
+   "medium": "official",
+   "date": "2026-06-25",
+   "about": "Companies House, gov.uk"
   },
   {
    "id": "c_3274e8b77b64",
@@ -2811,6 +2859,14 @@
    "about": "Benchmarkit, benchmarkit.ai"
   },
   {
+   "id": "c_87594282e74f",
+   "title": "Entrepreneurship Database",
+   "url": "https://www.worldbank.org/en/programs/entrepreneurship",
+   "medium": "official",
+   "date": null,
+   "about": "World Bank, worldbank.org"
+  },
+  {
    "id": "c_822eadffe65c",
    "title": "Dropbox",
    "url": "https://www.ycombinator.com/companies/dropbox",
@@ -2947,6 +3003,14 @@
    "about": "Rekor Systems, rekor.ai"
   },
   {
+   "id": "c_2043923accd4",
+   "title": "Entrepreneurship Database: Methodology",
+   "url": "https://www.worldbank.org/en/programs/entrepreneurship/methodology",
+   "medium": "official",
+   "date": null,
+   "about": "World Bank, worldbank.org"
+  },
+  {
    "id": "c_1ec8f0a1b33a",
    "title": "About Techstars",
    "url": "https://www.techstars.com/about",
@@ -2969,6 +3033,14 @@
    "medium": "report",
    "date": null,
    "about": "Sacra, sacra.com"
+  },
+  {
+   "id": "c_140d0a6f9f9b",
+   "title": "Entrepreneurship Database, 8th edition: number of new limited liability companies, 2006 to 2024 (Excel)",
+   "url": "https://www.worldbank.org/content/dam/doingBusiness/excel/ED2025%20-%20New%20LLCs.xlsx",
+   "medium": "official",
+   "date": null,
+   "about": "World Bank, worldbank.org"
   },
   {
    "id": "c_13e3baa021fb",

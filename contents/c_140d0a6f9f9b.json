@@ -1,0 +1,28 @@
+{
+ "id": "c_140d0a6f9f9b",
+ "title": "Entrepreneurship Database, 8th edition: number of new limited liability companies, 2006 to 2024 (Excel)",
+ "url": "https://www.worldbank.org/content/dam/doingBusiness/excel/ED2025%20-%20New%20LLCs.xlsx",
+ "medium": "official",
+ "date": null,
+ "host": "worldbank.org",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_world-bank",
+   "slug": "world-bank",
+   "name": "World Bank"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "new-companies"
+ ],
+ "articles": []
+}

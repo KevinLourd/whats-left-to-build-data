@@ -1,0 +1,28 @@
+{
+ "id": "c_2043923accd4",
+ "title": "Entrepreneurship Database: Methodology",
+ "url": "https://www.worldbank.org/en/programs/entrepreneurship/methodology",
+ "medium": "official",
+ "date": null,
+ "host": "worldbank.org",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_world-bank",
+   "slug": "world-bank",
+   "name": "World Bank"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "new-companies"
+ ],
+ "articles": []
+}

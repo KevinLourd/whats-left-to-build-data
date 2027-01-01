@@ -1,0 +1,26 @@
+{
+ "id": "o_world-bank-world-development-indicators",
+ "slug": "world-bank-world-development-indicators",
+ "name": "World Bank, World Development Indicators",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_23c0d2b60a68",
+     "title": "New business density (new registrations per 1,000 people ages 15-64), IC.BUS.NDNS.ZS",
+     "url": "https://api.worldbank.org/v2/country/all/indicator/IC.BUS.NDNS.ZS?format=json&per_page=20000",
+     "medium": "official",
+     "date": "2026-12-16"
+    }
+   ]
+  }
+ ]
+}

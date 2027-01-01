@@ -1,0 +1,28 @@
+{
+ "id": "c_c5222eee9fd6",
+ "title": "Business registrations down, bankruptcies up in Q2 2026",
+ "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260817-1",
+ "medium": "official",
+ "date": "2026-08-17",
+ "host": "ec.europa.eu",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_eurostat",
+   "slug": "eurostat",
+   "name": "Eurostat"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "new-companies"
+ ],
+ "articles": []
+}

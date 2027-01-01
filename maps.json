@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 2,
+ "count": 3,
  "maps": [
   {
    "id": "left-for-humans",
@@ -9,6 +9,14 @@
    "answer": "AI already covers about half of software and data work, 14% of running a company, and under 2% of building, repair, factory, food, cleaning and driving work.",
    "dataDate": "2025-11-20",
    "sources": 9
+  },
+  {
+   "id": "new-companies",
+   "title": "New companies per 1,000 people",
+   "question": "Where are people starting companies?",
+   "answer": "Outside offshore centres, Estonia leads with 26.8 new companies per 1,000 working-age people in 2024, against 19.2 in the United Kingdom, 6.82 in France and 0.18 in India.",
+   "dataDate": "2024-12-31",
+   "sources": 12
   },
   {
    "id": "where-they-stand",

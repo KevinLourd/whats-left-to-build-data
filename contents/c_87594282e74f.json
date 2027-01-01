@@ -1,0 +1,28 @@
+{
+ "id": "c_87594282e74f",
+ "title": "Entrepreneurship Database",
+ "url": "https://www.worldbank.org/en/programs/entrepreneurship",
+ "medium": "official",
+ "date": null,
+ "host": "worldbank.org",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_world-bank",
+   "slug": "world-bank",
+   "name": "World Bank"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "new-companies"
+ ],
+ "articles": []
+}

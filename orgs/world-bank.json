@@ -1,0 +1,40 @@
+{
+ "id": "o_world-bank",
+ "slug": "world-bank",
+ "name": "World Bank",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_87594282e74f",
+     "title": "Entrepreneurship Database",
+     "url": "https://www.worldbank.org/en/programs/entrepreneurship",
+     "medium": "official",
+     "date": null
+    },
+    {
+     "id": "c_2043923accd4",
+     "title": "Entrepreneurship Database: Methodology",
+     "url": "https://www.worldbank.org/en/programs/entrepreneurship/methodology",
+     "medium": "official",
+     "date": null
+    },
+    {
+     "id": "c_140d0a6f9f9b",
+     "title": "Entrepreneurship Database, 8th edition: number of new limited liability companies, 2006 to 2024 (Excel)",
+     "url": "https://www.worldbank.org/content/dam/doingBusiness/excel/ED2025%20-%20New%20LLCs.xlsx",
+     "medium": "official",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

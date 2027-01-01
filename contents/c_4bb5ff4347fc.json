@@ -21,7 +21,9 @@
  "licence": null,
  "licenceUrl": null,
  "facts": [],
- "maps": [],
+ "maps": [
+  "new-companies"
+ ],
  "articles": [
   "why-start-a-company-now"
  ]

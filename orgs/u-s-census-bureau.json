@@ -32,12 +32,19 @@
   {
    "medium": "official",
    "mediumName": "Official document",
-   "count": 1,
+   "count": 2,
    "contents": [
     {
      "id": "c_f4f3ff4f82d1",
      "title": "Business Formation Statistics, monthly data file",
      "url": "https://www.census.gov/econ/bfs/csv/bfs_monthly.csv",
+     "medium": "official",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "c_294888f81693",
+     "title": "Business Formation Statistics, November 2026",
+     "url": "https://www.census.gov/econ/bfs/current/index.html",
      "medium": "official",
      "date": "2026-12-11"
     }

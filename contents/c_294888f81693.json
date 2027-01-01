@@ -1,0 +1,28 @@
+{
+ "id": "c_294888f81693",
+ "title": "Business Formation Statistics, November 2026",
+ "url": "https://www.census.gov/econ/bfs/current/index.html",
+ "medium": "official",
+ "date": "2026-12-11",
+ "host": "census.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_u-s-census-bureau",
+   "slug": "u-s-census-bureau",
+   "name": "U.S. Census Bureau"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "new-companies"
+ ],
+ "articles": []
+}

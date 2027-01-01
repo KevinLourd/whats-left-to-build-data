@@ -1,0 +1,28 @@
+{
+ "id": "c_e77c5aafb79b",
+ "title": "Companies register activities: statistical release April 2025 to March 2026",
+ "url": "https://www.gov.uk/government/statistics/companies-register-activities-statistical-release-april-2025-to-march-2026/companies-register-activities-statistical-release-april-2025-to-march-2026",
+ "medium": "official",
+ "date": "2026-06-25",
+ "host": "gov.uk",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_companies-house",
+   "slug": "companies-house",
+   "name": "Companies House"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "new-companies"
+ ],
+ "articles": []
+}

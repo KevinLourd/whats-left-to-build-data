@@ -1,0 +1,26 @@
+{
+ "id": "o_destatis",
+ "slug": "destatis",
+ "name": "Destatis",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_b398ee481138",
+     "title": "4,5 % mehr Gründungen größerer Betriebe im 1. bis 3. Quartal 2026 als im Vorjahreszeitraum",
+     "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_399_52311.html",
+     "medium": "official",
+     "date": "2026-11-13"
+    }
+   ]
+  }
+ ]
+}

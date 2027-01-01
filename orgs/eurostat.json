@@ -11,8 +11,15 @@
   {
    "medium": "official",
    "mediumName": "Official document",
-   "count": 1,
+   "count": 2,
    "contents": [
+    {
+     "id": "c_c5222eee9fd6",
+     "title": "Business registrations down, bankruptcies up in Q2 2026",
+     "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260817-1",
+     "medium": "official",
+     "date": "2026-08-17"
+    },
     {
      "id": "c_33c627c7b23f",
      "title": "20% of EU enterprises use AI technologies",
