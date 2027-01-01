@@ -1,0 +1,28 @@
+{
+ "id": "c_7fcc8526ef74",
+ "title": "Companies ranked by revenue",
+ "url": "https://companiesmarketcap.com/largest-companies-by-revenue/",
+ "medium": "company",
+ "date": "2026-12-31",
+ "host": "companiesmarketcap.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_companiesmarketcap",
+   "slug": "companiesmarketcap",
+   "name": "CompaniesMarketCap"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "all-revenue-is-not-created-equal"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "o_uber-filed-with-the-sec",
+ "slug": "uber-filed-with-the-sec",
+ "name": "Uber, filed with the SEC",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_4f794a578047",
+     "title": "Uber Technologies, Form S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/1543151/000119312519103850/d647752ds1.htm",
+     "medium": "official",
+     "date": "2019-04-11"
+    }
+   ]
+  }
+ ]
+}

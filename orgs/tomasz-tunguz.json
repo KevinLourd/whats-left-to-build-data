@@ -11,8 +11,15 @@
   {
    "medium": "blog",
    "mediumName": "Blog",
-   "count": 1,
+   "count": 2,
    "contents": [
+    {
+     "id": "c_89d9210b5ee7",
+     "title": "Anthropic S-1 Analysis: How 7 Key Metrics Stack Up",
+     "url": "https://tomtunguz.com/anthropics-s1-grew-eleven-fold/",
+     "medium": "blog",
+     "date": "2026-10-26"
+    },
     {
      "id": "c_6389e694e987",
      "title": "How Fast Does a SaaS Startup Have to Grow to Survive?",

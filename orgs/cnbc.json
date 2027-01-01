@@ -11,7 +11,7 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 1,
+   "count": 2,
    "contents": [
     {
      "id": "c_356f7bd0eefa",
@@ -19,6 +19,13 @@
      "url": "https://www.cnbc.com/2026/08/12/meta-nvidia-open-weight-ai-race-china.html",
      "medium": "press",
      "date": "2026-08-12"
+    },
+    {
+     "id": "c_f9bef2fe3a05",
+     "title": "Benchmark's Bill Gurley, who led Uber deal, to stop writing new checks",
+     "url": "https://www.cnbc.com/2020/04/22/benchmarks-bill-gurley-who-led-uber-deal-to-stop-writing-new-checks.html",
+     "medium": "press",
+     "date": "2020-04-22"
     }
    ]
   }

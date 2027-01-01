@@ -1,0 +1,26 @@
+{
+ "id": "o_the-hollywood-reporter",
+ "slug": "the-hollywood-reporter",
+ "name": "The Hollywood Reporter",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_52db58dc354d",
+     "title": "China's Alibaba Completes $4.2B Buyout of Online Video Giant Youku Tudou",
+     "url": "https://www.hollywoodreporter.com/business/business-news/chinas-alibaba-completes-42b-buyout-881318/",
+     "medium": "press",
+     "date": "2016-04-06"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "c_8903d4fd4c40",
+ "title": "Amazon Form 10-K, 2025",
+ "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+ "medium": "official",
+ "date": "2026-02",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_amazon-filed-with-the-sec",
+   "slug": "amazon-filed-with-the-sec",
+   "name": "Amazon, filed with the SEC"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "all-revenue-is-not-created-equal"
+ ]
+}

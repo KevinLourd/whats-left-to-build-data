@@ -1,0 +1,26 @@
+{
+ "id": "o_cbc-news",
+ "slug": "cbc-news",
+ "name": "CBC News",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_29455b2cb38e",
+     "title": "Blackberry ends agreement with Chinese-manufacturer TCL to make, sell phones",
+     "url": "https://www.cbc.ca/news/canada/kitchener-waterloo/blackberry-waterloo-tcl-phone-mobile-1.5450031",
+     "medium": "press",
+     "date": "2020-02"
+    }
+   ]
+  }
+ ]
+}

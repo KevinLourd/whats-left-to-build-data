@@ -1,7 +1,23 @@
 {
  "schema": 1,
- "count": 480,
+ "count": 496,
  "contents": [
+  {
+   "id": "c_7fcc8526ef74",
+   "title": "Companies ranked by revenue",
+   "url": "https://companiesmarketcap.com/largest-companies-by-revenue/",
+   "medium": "company",
+   "date": "2026-12-31",
+   "about": "CompaniesMarketCap, companiesmarketcap.com"
+  },
+  {
+   "id": "c_3187db778586",
+   "title": "Largest Companies by Marketcap",
+   "url": "https://companiesmarketcap.com/",
+   "medium": "company",
+   "date": "2026-12-31",
+   "about": "CompaniesMarketCap, companiesmarketcap.com"
+  },
   {
    "id": "c_eb3bbaf1174c",
    "title": "Plans and pricing",
@@ -193,6 +209,14 @@
    "medium": "press",
    "date": "2026-12-09",
    "about": "Carscoops, carscoops.com"
+  },
+  {
+   "id": "c_5de47df53e9e",
+   "title": "Stop Reporting Revenue Like It's 2021",
+   "url": "https://www.onlycfo.io/p/stop-reporting-arr-like-its-2021",
+   "medium": "newsletter",
+   "date": "2026-12-09",
+   "about": "OnlyCFO, onlycfo.io"
   },
   {
    "id": "c_67e1e3edb369",
@@ -473,6 +497,14 @@
    "medium": "press",
    "date": "2026-10-26",
    "about": "Crypto Briefing, cryptobriefing.com"
+  },
+  {
+   "id": "c_89d9210b5ee7",
+   "title": "Anthropic S-1 Analysis: How 7 Key Metrics Stack Up",
+   "url": "https://tomtunguz.com/anthropics-s1-grew-eleven-fold/",
+   "medium": "blog",
+   "date": "2026-10-26",
+   "about": "Tomasz Tunguz, tomtunguz.com"
   },
   {
    "id": "c_b6897e945c44",
@@ -1787,6 +1819,14 @@
    "about": "Stripe, stripe.com"
   },
   {
+   "id": "c_8903d4fd4c40",
+   "title": "Amazon Form 10-K, 2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+   "medium": "official",
+   "date": "2026-02",
+   "about": "Amazon, filed with the SEC, sec.gov"
+  },
+  {
    "id": "c_d0748fe7e561",
    "title": "Code is cheap. Show me the talk.",
    "url": "https://nadh.in/blog/code-is-cheap/",
@@ -2691,6 +2731,14 @@
    "about": "US Securities and Exchange Commission, sec.gov"
   },
   {
+   "id": "c_80d01a3367e2",
+   "title": "Leaf Group CEO Details Its Commerce-Focused Rebrand And Acquisition By Graham Holdings",
+   "url": "https://www.adexchanger.com/the-sell-sider/leaf-group-ceo-details-its-commerce-focused-rebrand-and-acquisition-by-graham-holdings/",
+   "medium": "press",
+   "date": "2022-01-19",
+   "about": "AdExchanger, adexchanger.com"
+  },
+  {
    "id": "c_99307954675c",
    "title": "Has Y Combinator's new deal changed the early-stage investing game?",
    "url": "https://techcrunch.com/2022/01/13/has-y-combinators-new-deal-changed-the-early-stage-investing-game",
@@ -2843,6 +2891,14 @@
    "about": "Starting Greatness, greatness.substack.com"
   },
   {
+   "id": "c_f9bef2fe3a05",
+   "title": "Benchmark's Bill Gurley, who led Uber deal, to stop writing new checks",
+   "url": "https://www.cnbc.com/2020/04/22/benchmarks-bill-gurley-who-led-uber-deal-to-stop-writing-new-checks.html",
+   "medium": "press",
+   "date": "2020-04-22",
+   "about": "CNBC, cnbc.com"
+  },
+  {
    "id": "c_6da2fe0d7adc",
    "title": "Zoom Reports Fourth Quarter and Fiscal Year 2020 Results",
    "url": "https://www.generation-nt.com/zoom-video-communications-reports-fourth-quarter-and-fiscal-year-2020-newswire-1973905.html",
@@ -2857,6 +2913,14 @@
    "medium": "official",
    "date": "2020-03",
    "about": "Salesforce, sec.gov"
+  },
+  {
+   "id": "c_29455b2cb38e",
+   "title": "Blackberry ends agreement with Chinese-manufacturer TCL to make, sell phones",
+   "url": "https://www.cbc.ca/news/canada/kitchener-waterloo/blackberry-waterloo-tcl-phone-mobile-1.5450031",
+   "medium": "press",
+   "date": "2020-02",
+   "about": "CBC News, cbc.ca"
   },
   {
    "id": "c_4df24e3ce4c7",
@@ -2883,12 +2947,36 @@
    "about": "Harvard Law School Forum, corpgov.law.harvard.edu"
   },
   {
+   "id": "c_3f107ff5b77e",
+   "title": "Bill Gurley on competitive advantages",
+   "url": "https://thecobf.com/forum/topic/16927-bill-gurley-on-competitive-advantages/",
+   "medium": "blog",
+   "date": "2019-07-15",
+   "about": "Corner of Berkshire and Fairfax, thecobf.com"
+  },
+  {
    "id": "c_5a901eea8993",
    "title": "Comparative well-being of the self-employed and paid employees in the USA",
    "url": "https://link.springer.com/article/10.1007/s11187-019-00221-1",
    "medium": "company",
    "date": "2019-07-01",
    "about": "Bencsik and Chuluun, Small Business Economics, link.springer.com"
+  },
+  {
+   "id": "c_98468e0fcaec",
+   "title": "11 big things: The winners of Uber's IPO",
+   "url": "https://www.yahoo.com/news/11-big-things-winners-ubers-050000357.html",
+   "medium": "press",
+   "date": "2019-05-12",
+   "about": "PitchBook, on Yahoo, yahoo.com"
+  },
+  {
+   "id": "c_4f794a578047",
+   "title": "Uber Technologies, Form S-1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543151/000119312519103850/d647752ds1.htm",
+   "medium": "official",
+   "date": "2019-04-11",
+   "about": "Uber, filed with the SEC, sec.gov"
   },
   {
    "id": "c_61f082664bcd",
@@ -3011,6 +3099,14 @@
    "about": "Tomasz Tunguz, tomtunguz.com"
   },
   {
+   "id": "c_52db58dc354d",
+   "title": "China's Alibaba Completes $4.2B Buyout of Online Video Giant Youku Tudou",
+   "url": "https://www.hollywoodreporter.com/business/business-news/chinas-alibaba-completes-42b-buyout-881318/",
+   "medium": "press",
+   "date": "2016-04-06",
+   "about": "The Hollywood Reporter, hollywoodreporter.com"
+  },
+  {
    "id": "c_497b6fec3037",
    "title": "Reconsider",
    "url": "https://m.signalvnoise.com/reconsider/",
@@ -3065,6 +3161,14 @@
    "medium": "press",
    "date": "2014-09-30",
    "about": "Fox Business, foxbusiness.com"
+  },
+  {
+   "id": "c_f838987735d6",
+   "title": "Uber gains for Benchmark, Menlo Ventures and Google Ventures",
+   "url": "https://fortune.com/2014/06/06/these-are-the-venture-firms-celebrating-ubers-massive-17b-valuation/",
+   "medium": "press",
+   "date": "2014-06-06",
+   "about": "Fortune, fortune.com"
   },
   {
    "id": "c_837c95bae9ed",
@@ -3187,6 +3291,22 @@
    "about": "NBC News, nbcnews.com"
   },
   {
+   "id": "c_b835c9d8dd17",
+   "title": "All Revenue is Not Created Equal: The Keys to the 10X Revenue Club",
+   "url": "https://abovethecrowd.com/2011/05/24/all-revenue-is-not-created-equal-the-keys-to-the-10x-revenue-club/",
+   "medium": "blog",
+   "date": "2011-05-24",
+   "about": "Above the Crowd, abovethecrowd.com"
+  },
+  {
+   "id": "c_f44697650122",
+   "title": "Youku.com prospectus, Form 424B4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1442596/000119312511146169/d424b4.htm",
+   "medium": "official",
+   "date": "2011-05",
+   "about": "Youku.com, filed with the SEC, sec.gov"
+  },
+  {
    "id": "c_9f6da1808e9a",
    "title": "SAY Media Acquires Dogster",
    "url": "https://techcrunch.com/2011/04/19/say-media-acquires-dogster-and-has-more-acquisitions-in-the-works",
@@ -3233,6 +3353,14 @@
    "medium": "blog",
    "date": "2009-07",
    "about": "Paul Graham, paulgraham.com"
+  },
+  {
+   "id": "c_659e8b6f65d3",
+   "title": "Another Look at Equity and Enterprise Valuation Based on Multiples",
+   "url": "https://care-mendoza.nd.edu/assets/152234/eastonequityvaluationusingsalesmultiples040209.pdf",
+   "medium": "paper",
+   "date": "2009-04",
+   "about": "Deng, Easton and Yeo, care-mendoza.nd.edu"
   },
   {
    "id": "c_e8ef6534c210",

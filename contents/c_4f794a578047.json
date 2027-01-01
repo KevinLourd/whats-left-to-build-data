@@ -1,0 +1,28 @@
+{
+ "id": "c_4f794a578047",
+ "title": "Uber Technologies, Form S-1",
+ "url": "https://www.sec.gov/Archives/edgar/data/1543151/000119312519103850/d647752ds1.htm",
+ "medium": "official",
+ "date": "2019-04-11",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_uber-filed-with-the-sec",
+   "slug": "uber-filed-with-the-sec",
+   "name": "Uber, filed with the SEC"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "all-revenue-is-not-created-equal"
+ ]
+}

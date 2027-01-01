@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 11,
+ "count": 12,
  "articles": [
   {
    "slug": "why-start-a-company-now",
@@ -110,6 +110,16 @@
    "hero": {
     "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/pg-default-alive-or-default-dead-8ad57c6c0e2b2da5.jpg",
     "alt": "Four bars show what 385 failed startups blamed: no money left 70%, a product too few wanted 43%, bad timing 29%, sales that cost too much 19%."
+   }
+  },
+  {
+   "slug": "all-revenue-is-not-created-equal",
+   "title": "All Revenue is Not Created Equal, Bill Gurley on what a sale is worth",
+   "summary": "Amazon sells more than any other company in the world, yet Apple is worth far more. Bill Gurley, an early investor in Uber, explained in 2011 why a dollar of sales is a treasure in one company and worth little in another. Where he was right, and where not.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/all-revenue-is-not-created-equal-7d6a7850feab051c.jpg",
+    "alt": "Bar chart: the price of one Uber share went from 7 cents in 2011, when Bill Gurley's firm bought, to $48.77 in 2015 and $45 in 2019."
    }
   }
  ]

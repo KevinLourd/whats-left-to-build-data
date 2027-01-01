@@ -1,0 +1,26 @@
+{
+ "id": "o_corner-of-berkshire-and-fairfax",
+ "slug": "corner-of-berkshire-and-fairfax",
+ "name": "Corner of Berkshire and Fairfax",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_3f107ff5b77e",
+     "title": "Bill Gurley on competitive advantages",
+     "url": "https://thecobf.com/forum/topic/16927-bill-gurley-on-competitive-advantages/",
+     "medium": "blog",
+     "date": "2019-07-15"
+    }
+   ]
+  }
+ ]
+}

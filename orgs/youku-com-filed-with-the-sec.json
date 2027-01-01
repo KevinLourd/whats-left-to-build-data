@@ -1,0 +1,26 @@
+{
+ "id": "o_youku-com-filed-with-the-sec",
+ "slug": "youku-com-filed-with-the-sec",
+ "name": "Youku.com, filed with the SEC",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_f44697650122",
+     "title": "Youku.com prospectus, Form 424B4",
+     "url": "https://www.sec.gov/Archives/edgar/data/1442596/000119312511146169/d424b4.htm",
+     "medium": "official",
+     "date": "2011-05"
+    }
+   ]
+  }
+ ]
+}

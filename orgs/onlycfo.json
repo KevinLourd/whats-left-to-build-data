@@ -1,0 +1,26 @@
+{
+ "id": "o_onlycfo",
+ "slug": "onlycfo",
+ "name": "OnlyCFO",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "newsletter",
+   "mediumName": "Newsletter",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_5de47df53e9e",
+     "title": "Stop Reporting Revenue Like It's 2021",
+     "url": "https://www.onlycfo.io/p/stop-reporting-arr-like-its-2021",
+     "medium": "newsletter",
+     "date": "2026-12-09"
+    }
+   ]
+  }
+ ]
+}

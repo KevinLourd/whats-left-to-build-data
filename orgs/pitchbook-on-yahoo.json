@@ -1,0 +1,26 @@
+{
+ "id": "o_pitchbook-on-yahoo",
+ "slug": "pitchbook-on-yahoo",
+ "name": "PitchBook, on Yahoo",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_98468e0fcaec",
+     "title": "11 big things: The winners of Uber's IPO",
+     "url": "https://www.yahoo.com/news/11-big-things-winners-ubers-050000357.html",
+     "medium": "press",
+     "date": "2019-05-12"
+    }
+   ]
+  }
+ ]
+}

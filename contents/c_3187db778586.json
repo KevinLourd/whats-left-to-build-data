@@ -1,0 +1,28 @@
+{
+ "id": "c_3187db778586",
+ "title": "Largest Companies by Marketcap",
+ "url": "https://companiesmarketcap.com/",
+ "medium": "company",
+ "date": "2026-12-31",
+ "host": "companiesmarketcap.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_companiesmarketcap",
+   "slug": "companiesmarketcap",
+   "name": "CompaniesMarketCap"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "all-revenue-is-not-created-equal"
+ ]
+}

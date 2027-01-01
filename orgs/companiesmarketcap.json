@@ -1,0 +1,33 @@
+{
+ "id": "o_companiesmarketcap",
+ "slug": "companiesmarketcap",
+ "name": "CompaniesMarketCap",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_7fcc8526ef74",
+     "title": "Companies ranked by revenue",
+     "url": "https://companiesmarketcap.com/largest-companies-by-revenue/",
+     "medium": "company",
+     "date": "2026-12-31"
+    },
+    {
+     "id": "c_3187db778586",
+     "title": "Largest Companies by Marketcap",
+     "url": "https://companiesmarketcap.com/",
+     "medium": "company",
+     "date": "2026-12-31"
+    }
+   ]
+  }
+ ]
+}

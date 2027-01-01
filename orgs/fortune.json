@@ -11,7 +11,7 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 4,
+   "count": 5,
    "contents": [
     {
      "id": "c_c7000f1cf7e9",
@@ -40,6 +40,13 @@
      "url": "https://fortune.com/2015/07/17/homejoy-closing-cleaning-google/",
      "medium": "press",
      "date": "2015-07-17"
+    },
+    {
+     "id": "c_f838987735d6",
+     "title": "Uber gains for Benchmark, Menlo Ventures and Google Ventures",
+     "url": "https://fortune.com/2014/06/06/these-are-the-venture-firms-celebrating-ubers-massive-17b-valuation/",
+     "medium": "press",
+     "date": "2014-06-06"
     }
    ]
   },
