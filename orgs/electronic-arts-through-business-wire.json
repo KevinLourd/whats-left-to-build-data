@@ -1,0 +1,26 @@
+{
+ "id": "o_electronic-arts-through-business-wire",
+ "slug": "electronic-arts-through-business-wire",
+ "name": "Electronic Arts, through Business Wire",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_f47c20b30d8f",
+     "title": "Electronic Arts Reports Q4 and FY26 Results",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-5-5-electronic-arts-reports-q4-and-fy26-results",
+     "medium": "company",
+     "date": "2026-05-05"
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 347,
+ "count": 374,
  "contents": [
   {
    "id": "c_eb3bbaf1174c",
@@ -195,6 +195,30 @@
    "about": "Zapier, zapier.com"
   },
   {
+   "id": "c_da916837d7ae",
+   "title": "Questions created in 2009",
+   "url": "https://api.stackexchange.com/2.3/questions?fromdate=1230768000&todate=1262303999&site=stackoverflow&filter=total",
+   "medium": "official",
+   "date": "2026-12",
+   "about": "Stack Exchange API, api.stackexchange.com"
+  },
+  {
+   "id": "c_bf30cd85aede",
+   "title": "Questions created in 2017",
+   "url": "https://api.stackexchange.com/2.3/questions?fromdate=1483228800&todate=1514764799&site=stackoverflow&filter=total",
+   "medium": "official",
+   "date": "2026-12",
+   "about": "Stack Exchange API, api.stackexchange.com"
+  },
+  {
+   "id": "c_b76064b7204c",
+   "title": "Questions created in 2015",
+   "url": "https://api.stackexchange.com/2.3/questions?fromdate=1420070400&todate=1451606399&site=stackoverflow&filter=total",
+   "medium": "official",
+   "date": "2026-12",
+   "about": "Stack Exchange API, api.stackexchange.com"
+  },
+  {
    "id": "c_8e7f3ff0c60a",
    "title": "Cybersecurity, Cloud Software Shine In A Mixed 2026 For SAAS",
    "url": "https://newsable.asianetnews.com/markets/cybersecurity-cloud-software-shine-in-a-mixed-2026-for-saas-articleshow-wiu02gc",
@@ -209,6 +233,54 @@
    "medium": "paper",
    "date": "2026-12",
    "about": "NBER, nber.org"
+  },
+  {
+   "id": "c_677148185d68",
+   "title": "Questions created in 2023",
+   "url": "https://api.stackexchange.com/2.3/questions?fromdate=1672531200&todate=1704067199&site=stackoverflow&filter=total",
+   "medium": "official",
+   "date": "2026-12",
+   "about": "Stack Exchange API, api.stackexchange.com"
+  },
+  {
+   "id": "c_67619926aded",
+   "title": "Questions created in 2011",
+   "url": "https://api.stackexchange.com/2.3/questions?fromdate=1293840000&todate=1325375999&site=stackoverflow&filter=total",
+   "medium": "official",
+   "date": "2026-12",
+   "about": "Stack Exchange API, api.stackexchange.com"
+  },
+  {
+   "id": "c_39b2a9aa0ac2",
+   "title": "Questions created in 2025",
+   "url": "https://api.stackexchange.com/2.3/questions?fromdate=1735689600&todate=1767225599&site=stackoverflow&filter=total",
+   "medium": "official",
+   "date": "2026-12",
+   "about": "Stack Exchange API, api.stackexchange.com"
+  },
+  {
+   "id": "c_31e7d6af5849",
+   "title": "Questions created in 2019",
+   "url": "https://api.stackexchange.com/2.3/questions?fromdate=1546300800&todate=1577836799&site=stackoverflow&filter=total",
+   "medium": "official",
+   "date": "2026-12",
+   "about": "Stack Exchange API, api.stackexchange.com"
+  },
+  {
+   "id": "c_2e1261cf0ab2",
+   "title": "Questions created in 2021",
+   "url": "https://api.stackexchange.com/2.3/questions?fromdate=1609459200&todate=1640995199&site=stackoverflow&filter=total",
+   "medium": "official",
+   "date": "2026-12",
+   "about": "Stack Exchange API, api.stackexchange.com"
+  },
+  {
+   "id": "c_2b4eca788e25",
+   "title": "Questions created in 2013",
+   "url": "https://api.stackexchange.com/2.3/questions?fromdate=1356998400&todate=1388534399&site=stackoverflow&filter=total",
+   "medium": "official",
+   "date": "2026-12",
+   "about": "Stack Exchange API, api.stackexchange.com"
   },
   {
    "id": "c_dc87cbfc12bb",
@@ -307,6 +379,14 @@
    "about": "Microsoft Research, arxiv.org"
   },
   {
+   "id": "c_78addcf2a722",
+   "title": "IBM Releases Third-Quarter Results",
+   "url": "https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS",
+   "medium": "company",
+   "date": "2026-10-21",
+   "about": "IBM, newsroom.ibm.com"
+  },
+  {
    "id": "c_d23a4c4cb1f2",
    "title": "Episode 855 | The Eight SaaS Moats that Still Work in the Age of AI",
    "url": "https://www.startupsfortherestofus.com/episodes/episode-855-the-eight-saas-moats-that-still-work-in-the-age-of-ai",
@@ -377,6 +457,14 @@
    "medium": "report",
    "date": "2026-10",
    "about": "DataReportal, datareportal.com"
+  },
+  {
+   "id": "c_13e8817fb9cf",
+   "title": "Stack Overflow now gets fewer than 1,000 questions a month. I counted via the API.",
+   "url": "https://dev.to/frankchu/stack-overflow-now-gets-fewer-than-1000-questions-a-month-i-counted-via-the-api-4ep1",
+   "medium": "blog",
+   "date": "2026-10",
+   "about": "DEV Community, dev.to"
   },
   {
    "id": "c_30b722c5b04f",
@@ -499,6 +587,14 @@
    "about": "OPB, opb.org"
   },
   {
+   "id": "c_356f7bd0eefa",
+   "title": "Meta and Nvidia plant flag in open-weight AI race led by Chinese Labs",
+   "url": "https://www.cnbc.com/2026/08/12/meta-nvidia-open-weight-ai-race-china.html",
+   "medium": "press",
+   "date": "2026-08-12",
+   "about": "CNBC, cnbc.com"
+  },
+  {
    "id": "c_6d70d6699ec8",
    "title": "Lessons from the world of AI startups",
    "url": "https://www.hbs.edu/bigs/rembrand-koning-interview-lessons-from-ai-startups",
@@ -561,6 +657,14 @@
    "medium": "company",
    "date": "2026-08-01",
    "about": "Yevgeniy Brikman, ybrikman.com"
+  },
+  {
+   "id": "c_347bd942bc04",
+   "title": "Profitability of Open-Source Software Product Development",
+   "url": "https://arxiv.org/abs/2608.02398",
+   "medium": "paper",
+   "date": "2026-08",
+   "about": "Singh, Ramasubbu, Kemerer and Hydari, arxiv.org"
   },
   {
    "id": "c_9737277308d9",
@@ -867,6 +971,14 @@
    "about": "Eze Vidra, vccafe.com"
   },
   {
+   "id": "c_f47c20b30d8f",
+   "title": "Electronic Arts Reports Q4 and FY26 Results",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-5-5-electronic-arts-reports-q4-and-fy26-results",
+   "medium": "company",
+   "date": "2026-05-05",
+   "about": "Electronic Arts, through Business Wire, financialcontent.com"
+  },
+  {
    "id": "c_6804d49e53b1",
    "title": "Deconstructing Cursor's Growth Playbook",
    "url": "https://thegtmnewsletter.substack.com/p/deconstructing-cursor-growth-playbook-4m-to-2b-arr",
@@ -1123,6 +1235,14 @@
    "about": "Zoom, finviz.com"
   },
   {
+   "id": "c_2cad770edf91",
+   "title": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2026",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026",
+   "medium": "company",
+   "date": "2026-02-25",
+   "about": "Nvidia, nvidianews.nvidia.com"
+  },
+  {
    "id": "c_66ac31d272e2",
    "title": "Why the “SaaSapocalypse” Shows Africa Must Own the AI Application Layer",
    "url": "https://launchbaseafrica.com/2026/02/18/why-the-saasapocalypse-shows-africa-must-own-the-ai-application-layer/",
@@ -1339,6 +1459,14 @@
    "about": "Madrona, madrona.com"
   },
   {
+   "id": "c_c910c08e6576",
+   "title": "Who's Afraid of Chinese Models?",
+   "url": "https://stratechery.com/2026/whos-afraid-of-chinese-models/",
+   "medium": "newsletter",
+   "date": "2026",
+   "about": "Stratechery, stratechery.com"
+  },
+  {
    "id": "c_ae33c0ffb993",
    "title": "How tech workers are feeling in 2026",
    "url": "https://www.lennysnewsletter.com/p/how-tech-workers-are-feeling-in-2026",
@@ -1425,6 +1553,22 @@
    "medium": "official",
    "date": "2025-11-18",
    "about": "US District Court, District of Columbia, excerpt by the University of Chicago, picker.uchicago.edu"
+  },
+  {
+   "id": "c_a31444b60a8f",
+   "title": "Nvidia hits $5 trillion valuation",
+   "url": "https://www.semafor.com/article/10/29/2025/nvidia-hits-5-trillion-valuation",
+   "medium": "press",
+   "date": "2025-10-29",
+   "about": "Semafor, semafor.com"
+  },
+  {
+   "id": "c_0d20e385411c",
+   "title": "Nvidia Becomes the First Company to Reach a $5 Trillion Market Value",
+   "url": "https://www.entrepreneur.com/business-news/nvidia-becomes-the-first-to-pass-5-trillion-in-market-value",
+   "medium": "press",
+   "date": "2025-10-29",
+   "about": "Entrepreneur, entrepreneur.com"
   },
   {
    "id": "c_d0f2fcb57af0",
@@ -1979,6 +2123,22 @@
    "about": "Techstars, web.archive.org"
   },
   {
+   "id": "c_09082fde25de",
+   "title": "Stack Overflow acquired by Prosus for a reported $1.8 billion",
+   "url": "https://techcrunch.com/2021/06/02/stack-overflow-acquired-by-prosus-for-a-reported-1-8-billion/",
+   "medium": "press",
+   "date": "2021-06-02",
+   "about": "TechCrunch, techcrunch.com"
+  },
+  {
+   "id": "c_08f7183e8929",
+   "title": "Kinda a big announcement",
+   "url": "https://www.joelonsoftware.com/2021/06/02/kinda-a-big-announcement/",
+   "medium": "blog",
+   "date": "2021-06-02",
+   "about": "Joel on Software, joelonsoftware.com"
+  },
+  {
    "id": "c_c43c2831e180",
    "title": "A new book aims to blow up assumptions about the best founding teams",
    "url": "https://techcrunch.com/2021/05/18/super_founders/",
@@ -2179,6 +2339,14 @@
    "about": "TechCrunch, techcrunch.com"
   },
   {
+   "id": "c_1b45b99effc5",
+   "title": "Laws of Tech: Commoditize Your Complement",
+   "url": "https://gwern.net/complement",
+   "medium": "blog",
+   "date": "2018",
+   "about": "Gwern.net, gwern.net"
+  },
+  {
    "id": "c_79539b71fe5d",
    "title": "Nvidia CEO: Software Is Eating the World, but AI Is Going to Eat Software",
    "url": "https://www.technologyreview.com/2017/05/12/151722/nvidia-ceo-software-is-eating-the-world-but-ai-is-going-to-eat-software/",
@@ -2273,6 +2441,14 @@
    "medium": "blog",
    "date": "2012-06-15",
    "about": "Ben Horowitz, a16z.com"
+  },
+  {
+   "id": "c_21e9903b54b4",
+   "title": "Oracle Form 10-K, fiscal 2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312512284007/d369484d10k.htm",
+   "medium": "official",
+   "date": "2012-06",
+   "about": "Oracle, filed with the SEC, sec.gov"
   },
   {
    "id": "c_512c8af94954",
@@ -2419,6 +2595,14 @@
    "about": "US Securities and Exchange Commission, sec.gov"
   },
   {
+   "id": "c_a96b5df5c134",
+   "title": "Nvidia Form 10-K, fiscal 2003",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104596903001196/d10k.htm",
+   "medium": "official",
+   "date": "2003",
+   "about": "Nvidia, filed with the SEC, sec.gov"
+  },
+  {
    "id": "c_4dec54d410a5",
    "title": "The Return to Independent Invention",
    "url": "https://ideas.repec.org/a/ecj/econjl/v113y2003i484p226-239.html",
@@ -2433,6 +2617,30 @@
    "medium": "report",
    "date": "2003",
    "about": "FundingUniverse, fundinguniverse.com"
+  },
+  {
+   "id": "c_822c0aeb7674",
+   "title": "Wed, 19 Jun 2002",
+   "url": "https://fishbowl.pastiche.org/2002/06/19/wed_19_jun_2002_055536_gmt",
+   "medium": "blog",
+   "date": "2002-06-19",
+   "about": "The Fishbowl, fishbowl.pastiche.org"
+  },
+  {
+   "id": "c_7fb6b813c601",
+   "title": "Strategy Letter V",
+   "url": "https://www.joelonsoftware.com/2002/06/12/strategy-letter-v/",
+   "medium": "blog",
+   "date": "2002-06-12",
+   "about": "Joel on Software, joelonsoftware.com"
+  },
+  {
+   "id": "c_98781c53c44d",
+   "title": "EA Revenues, Profits Beat the Street",
+   "url": "https://gamedeveloper.com/game-platforms/ea-revenues-profits-beat-the-street",
+   "medium": "press",
+   "date": "2002-05",
+   "about": "Game Developer, gamedeveloper.com"
   },
   {
    "id": "c_f5b38137bd40",
@@ -2625,6 +2833,14 @@
    "medium": "company",
    "date": null,
    "about": "Y Combinator, ycombinator.com"
+  },
+  {
+   "id": "c_67675a43d4cf",
+   "title": "About Joel Spolsky",
+   "url": "https://www.joelonsoftware.com/about-me/",
+   "medium": "blog",
+   "date": "",
+   "about": "Joel on Software, joelonsoftware.com"
   },
   {
    "id": "c_64493cf1e893",

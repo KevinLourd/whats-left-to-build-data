@@ -1,0 +1,28 @@
+{
+ "id": "c_356f7bd0eefa",
+ "title": "Meta and Nvidia plant flag in open-weight AI race led by Chinese Labs",
+ "url": "https://www.cnbc.com/2026/08/12/meta-nvidia-open-weight-ai-race-china.html",
+ "medium": "press",
+ "date": "2026-08-12",
+ "host": "cnbc.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_cnbc",
+   "slug": "cnbc",
+   "name": "CNBC"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "strategy-letter-v"
+ ]
+}

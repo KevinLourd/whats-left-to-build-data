@@ -1,0 +1,26 @@
+{
+ "id": "o_ibm",
+ "slug": "ibm",
+ "name": "IBM",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_78addcf2a722",
+     "title": "IBM Releases Third-Quarter Results",
+     "url": "https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS",
+     "medium": "company",
+     "date": "2026-10-21"
+    }
+   ]
+  }
+ ]
+}

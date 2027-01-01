@@ -1,0 +1,28 @@
+{
+ "id": "c_31e7d6af5849",
+ "title": "Questions created in 2019",
+ "url": "https://api.stackexchange.com/2.3/questions?fromdate=1546300800&todate=1577836799&site=stackoverflow&filter=total",
+ "medium": "official",
+ "date": "2026-12",
+ "host": "api.stackexchange.com",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_stack-exchange-api",
+   "slug": "stack-exchange-api",
+   "name": "Stack Exchange API"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "strategy-letter-v"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "c_67675a43d4cf",
+ "title": "About Joel Spolsky",
+ "url": "https://www.joelonsoftware.com/about-me/",
+ "medium": "blog",
+ "date": "",
+ "host": "joelonsoftware.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_joel-on-software",
+   "slug": "joel-on-software",
+   "name": "Joel on Software"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "strategy-letter-v"
+ ]
+}

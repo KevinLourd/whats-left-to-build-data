@@ -1,0 +1,28 @@
+{
+ "id": "c_08f7183e8929",
+ "title": "Kinda a big announcement",
+ "url": "https://www.joelonsoftware.com/2021/06/02/kinda-a-big-announcement/",
+ "medium": "blog",
+ "date": "2021-06-02",
+ "host": "joelonsoftware.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_joel-on-software",
+   "slug": "joel-on-software",
+   "name": "Joel on Software"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "strategy-letter-v"
+ ]
+}

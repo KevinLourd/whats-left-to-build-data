@@ -1,0 +1,26 @@
+{
+ "id": "o_nvidia-filed-with-the-sec",
+ "slug": "nvidia-filed-with-the-sec",
+ "name": "Nvidia, filed with the SEC",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_a96b5df5c134",
+     "title": "Nvidia Form 10-K, fiscal 2003",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104596903001196/d10k.htm",
+     "medium": "official",
+     "date": "2003"
+    }
+   ]
+  }
+ ]
+}

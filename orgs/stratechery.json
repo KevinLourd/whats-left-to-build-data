@@ -1,0 +1,26 @@
+{
+ "id": "o_stratechery",
+ "slug": "stratechery",
+ "name": "Stratechery",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "newsletter",
+   "mediumName": "Newsletter",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_c910c08e6576",
+     "title": "Who's Afraid of Chinese Models?",
+     "url": "https://stratechery.com/2026/whos-afraid-of-chinese-models/",
+     "medium": "newsletter",
+     "date": "2026"
+    }
+   ]
+  }
+ ]
+}

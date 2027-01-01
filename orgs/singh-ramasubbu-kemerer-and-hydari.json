@@ -1,0 +1,26 @@
+{
+ "id": "o_singh-ramasubbu-kemerer-and-hydari",
+ "slug": "singh-ramasubbu-kemerer-and-hydari",
+ "name": "Singh, Ramasubbu, Kemerer and Hydari",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_347bd942bc04",
+     "title": "Profitability of Open-Source Software Product Development",
+     "url": "https://arxiv.org/abs/2608.02398",
+     "medium": "paper",
+     "date": "2026-08"
+    }
+   ]
+  }
+ ]
+}

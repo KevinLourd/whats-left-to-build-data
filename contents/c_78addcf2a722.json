@@ -1,0 +1,28 @@
+{
+ "id": "c_78addcf2a722",
+ "title": "IBM Releases Third-Quarter Results",
+ "url": "https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS",
+ "medium": "company",
+ "date": "2026-10-21",
+ "host": "newsroom.ibm.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_ibm",
+   "slug": "ibm",
+   "name": "IBM"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "strategy-letter-v"
+ ]
+}

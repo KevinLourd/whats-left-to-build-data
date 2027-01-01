@@ -1,0 +1,28 @@
+{
+ "id": "c_7fb6b813c601",
+ "title": "Strategy Letter V",
+ "url": "https://www.joelonsoftware.com/2002/06/12/strategy-letter-v/",
+ "medium": "blog",
+ "date": "2002-06-12",
+ "host": "joelonsoftware.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_joel-on-software",
+   "slug": "joel-on-software",
+   "name": "Joel on Software"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "strategy-letter-v"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "o_joel-on-software",
+ "slug": "joel-on-software",
+ "name": "Joel on Software",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_08f7183e8929",
+     "title": "Kinda a big announcement",
+     "url": "https://www.joelonsoftware.com/2021/06/02/kinda-a-big-announcement/",
+     "medium": "blog",
+     "date": "2021-06-02"
+    },
+    {
+     "id": "c_7fb6b813c601",
+     "title": "Strategy Letter V",
+     "url": "https://www.joelonsoftware.com/2002/06/12/strategy-letter-v/",
+     "medium": "blog",
+     "date": "2002-06-12"
+    },
+    {
+     "id": "c_67675a43d4cf",
+     "title": "About Joel Spolsky",
+     "url": "https://www.joelonsoftware.com/about-me/",
+     "medium": "blog",
+     "date": ""
+    }
+   ]
+  }
+ ]
+}

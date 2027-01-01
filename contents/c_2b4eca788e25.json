@@ -1,0 +1,28 @@
+{
+ "id": "c_2b4eca788e25",
+ "title": "Questions created in 2013",
+ "url": "https://api.stackexchange.com/2.3/questions?fromdate=1356998400&todate=1388534399&site=stackoverflow&filter=total",
+ "medium": "official",
+ "date": "2026-12",
+ "host": "api.stackexchange.com",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_stack-exchange-api",
+   "slug": "stack-exchange-api",
+   "name": "Stack Exchange API"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "strategy-letter-v"
+ ]
+}

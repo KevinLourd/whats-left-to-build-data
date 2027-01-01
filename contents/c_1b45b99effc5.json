@@ -1,0 +1,28 @@
+{
+ "id": "c_1b45b99effc5",
+ "title": "Laws of Tech: Commoditize Your Complement",
+ "url": "https://gwern.net/complement",
+ "medium": "blog",
+ "date": "2018",
+ "host": "gwern.net",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_gwern-net",
+   "slug": "gwern-net",
+   "name": "Gwern.net"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "strategy-letter-v"
+ ]
+}

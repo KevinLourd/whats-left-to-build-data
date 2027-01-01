@@ -1,0 +1,28 @@
+{
+ "id": "c_98781c53c44d",
+ "title": "EA Revenues, Profits Beat the Street",
+ "url": "https://gamedeveloper.com/game-platforms/ea-revenues-profits-beat-the-street",
+ "medium": "press",
+ "date": "2002-05",
+ "host": "gamedeveloper.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_game-developer",
+   "slug": "game-developer",
+   "name": "Game Developer"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "strategy-letter-v"
+ ]
+}

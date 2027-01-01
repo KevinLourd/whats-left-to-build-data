@@ -1,0 +1,26 @@
+{
+ "id": "o_nvidia",
+ "slug": "nvidia",
+ "name": "Nvidia",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_2cad770edf91",
+     "title": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2026",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026",
+     "medium": "company",
+     "date": "2026-02-25"
+    }
+   ]
+  }
+ ]
+}

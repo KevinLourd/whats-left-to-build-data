@@ -11,7 +11,7 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 18,
+   "count": 19,
    "contents": [
     {
      "id": "c_891dfe02cead",
@@ -68,6 +68,13 @@
      "url": "https://techcrunch.com/2022/01/13/has-y-combinators-new-deal-changed-the-early-stage-investing-game",
      "medium": "press",
      "date": "2022-01-13"
+    },
+    {
+     "id": "c_09082fde25de",
+     "title": "Stack Overflow acquired by Prosus for a reported $1.8 billion",
+     "url": "https://techcrunch.com/2021/06/02/stack-overflow-acquired-by-prosus-for-a-reported-1-8-billion/",
+     "medium": "press",
+     "date": "2021-06-02"
     },
     {
      "id": "c_c43c2831e180",

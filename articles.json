@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 7,
+ "count": 8,
  "articles": [
   {
    "slug": "why-start-a-company-now",
@@ -50,6 +50,16 @@
    "hero": {
     "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/the-only-thing-that-matters-d0dda56d18429cb8.jpg",
     "alt": "Bar chart: yearly sales of Zoom rose from $61 million in 2017 to $4,869 million in 2026, with a leap in 2021."
+   }
+  },
+  {
+   "slug": "strategy-letter-v",
+   "title": "Strategy Letter V: the rule that explains free software, and the bet that failed",
+   "summary": "In 2002 Joel Spolsky explained why companies give software away, and asked who would want to sell video chips. One chip maker, Nvidia, later became the first company ever worth $5 trillion. The rule still holds, and Nvidia now follows it.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/strategy-letter-v-faa6781a4be11b2b.jpg",
+    "alt": "Bar chart: questions asked on Stack Overflow rose from 340,000 in 2009 to 2.2 million in 2015, then fell to 109,000 in 2025."
    }
   },
   {

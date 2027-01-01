@@ -1,0 +1,26 @@
+{
+ "id": "o_gwern-net",
+ "slug": "gwern-net",
+ "name": "Gwern.net",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_1b45b99effc5",
+     "title": "Laws of Tech: Commoditize Your Complement",
+     "url": "https://gwern.net/complement",
+     "medium": "blog",
+     "date": "2018"
+    }
+   ]
+  }
+ ]
+}

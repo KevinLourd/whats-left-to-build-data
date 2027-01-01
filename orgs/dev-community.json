@@ -11,8 +11,15 @@
   {
    "medium": "blog",
    "mediumName": "Blog",
-   "count": 1,
+   "count": 2,
    "contents": [
+    {
+     "id": "c_13e8817fb9cf",
+     "title": "Stack Overflow now gets fewer than 1,000 questions a month. I counted via the API.",
+     "url": "https://dev.to/frankchu/stack-overflow-now-gets-fewer-than-1000-questions-a-month-i-counted-via-the-api-4ep1",
+     "medium": "blog",
+     "date": "2026-10"
+    },
     {
      "id": "c_8fb4e2760857",
      "title": "29 Zapier + Make automations replaced in four weeks",

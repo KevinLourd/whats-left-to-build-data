@@ -1,0 +1,26 @@
+{
+ "id": "o_the-fishbowl",
+ "slug": "the-fishbowl",
+ "name": "The Fishbowl",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_822c0aeb7674",
+     "title": "Wed, 19 Jun 2002",
+     "url": "https://fishbowl.pastiche.org/2002/06/19/wed_19_jun_2002_055536_gmt",
+     "medium": "blog",
+     "date": "2002-06-19"
+    }
+   ]
+  }
+ ]
+}
