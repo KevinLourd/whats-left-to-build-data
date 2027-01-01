@@ -11,7 +11,7 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 2,
+   "count": 3,
    "contents": [
     {
      "id": "c_356f7bd0eefa",
@@ -19,6 +19,13 @@
      "url": "https://www.cnbc.com/2026/08/12/meta-nvidia-open-weight-ai-race-china.html",
      "medium": "press",
      "date": "2026-08-12"
+    },
+    {
+     "id": "c_738875fd2384",
+     "title": "Leadership expert on Sam Altman and delusional overconfident CEOs",
+     "url": "https://www.cnbc.com/2023/11/20/leadership-expert-on-sam-altman-and-delusionally-overconfident-ceos.html",
+     "medium": "press",
+     "date": "2023-11-20"
     },
     {
      "id": "c_f9bef2fe3a05",

@@ -1,0 +1,28 @@
+{
+ "id": "c_3954285072a6",
+ "title": "How to Be Successful, discussion",
+ "url": "https://news.ycombinator.com/item?id=18992914",
+ "medium": "blog",
+ "date": "2019-01-24",
+ "host": "news.ycombinator.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_hacker-news",
+   "slug": "hacker-news",
+   "name": "Hacker News"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "how-to-be-successful"
+ ]
+}

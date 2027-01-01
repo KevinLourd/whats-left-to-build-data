@@ -1,0 +1,26 @@
+{
+ "id": "o_european-economic-review",
+ "slug": "european-economic-review",
+ "name": "European Economic Review",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_6cc890c308d3",
+     "title": "Curb your enthusiasm: Optimistic entrepreneurs earn less",
+     "url": "https://econpapers.repec.org/RePEc:eee:eecrev:v:111:y:2019:i:c:p:53-69",
+     "medium": "paper",
+     "date": "2019"
+    }
+   ]
+  }
+ ]
+}

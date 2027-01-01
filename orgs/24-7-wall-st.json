@@ -1,0 +1,26 @@
+{
+ "id": "o_24-7-wall-st",
+ "slug": "24-7-wall-st",
+ "name": "24/7 Wall St.",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_ad15604dab50",
+     "title": "Sam Altman Owns No Direct Stake in OpenAI",
+     "url": "https://247wallst.com/investing/2026/11/19/sam-altman-owns-no-direct-stake-in-openai-and-now-he-regrets-it/",
+     "medium": "press",
+     "date": "2026-11-19"
+    }
+   ]
+  }
+ ]
+}

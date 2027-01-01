@@ -1,0 +1,26 @@
+{
+ "id": "o_openresearch",
+ "slug": "openresearch",
+ "name": "OpenResearch",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "report",
+   "mediumName": "Report",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_c49e7b9316f7",
+     "title": "Key Findings: Entrepreneurship",
+     "url": "https://www.openresearchlab.org/findings/entrepreneurship",
+     "medium": "report",
+     "date": "2024-07-21"
+    }
+   ]
+  }
+ ]
+}

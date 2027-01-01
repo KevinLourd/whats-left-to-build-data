@@ -1,0 +1,28 @@
+{
+ "id": "c_f6f062a4909c",
+ "title": "List of Falcon 9 and Falcon Heavy launches",
+ "url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches",
+ "medium": "company",
+ "date": "2026-12",
+ "host": "en.wikipedia.org",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_wikipedia",
+   "slug": "wikipedia",
+   "name": "Wikipedia"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "how-to-be-successful"
+ ]
+}

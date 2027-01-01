@@ -1,0 +1,26 @@
+{
+ "id": "o_hacker-news",
+ "slug": "hacker-news",
+ "name": "Hacker News",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_3954285072a6",
+     "title": "How to Be Successful, discussion",
+     "url": "https://news.ycombinator.com/item?id=18992914",
+     "medium": "blog",
+     "date": "2019-01-24"
+    }
+   ]
+  }
+ ]
+}

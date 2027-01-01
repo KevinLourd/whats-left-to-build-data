@@ -1,0 +1,28 @@
+{
+ "id": "c_e7db5f7861b3",
+ "title": "SpaceX Statistics",
+ "url": "https://www.elonx.net/spacex-statistics/",
+ "medium": "company",
+ "date": "2025",
+ "host": "elonx.net",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_elonx",
+   "slug": "elonx",
+   "name": "ElonX"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "how-to-be-successful"
+ ]
+}

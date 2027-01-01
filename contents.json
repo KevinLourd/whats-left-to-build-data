@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 565,
+ "count": 578,
  "contents": [
   {
    "id": "c_7fcc8526ef74",
@@ -275,6 +275,14 @@
    "about": "Zapier, zapier.com"
   },
   {
+   "id": "c_f6f062a4909c",
+   "title": "List of Falcon 9 and Falcon Heavy launches",
+   "url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches",
+   "medium": "company",
+   "date": "2026-12",
+   "about": "Wikipedia, en.wikipedia.org"
+  },
+  {
    "id": "c_da916837d7ae",
    "title": "Questions created in 2009",
    "url": "https://api.stackexchange.com/2.3/questions?fromdate=1230768000&todate=1262303999&site=stackoverflow&filter=total",
@@ -425,6 +433,14 @@
    "medium": "press",
    "date": "2026-11-23",
    "about": "tech-ish, tech-ish.com"
+  },
+  {
+   "id": "c_ad15604dab50",
+   "title": "Sam Altman Owns No Direct Stake in OpenAI",
+   "url": "https://247wallst.com/investing/2026/11/19/sam-altman-owns-no-direct-stake-in-openai-and-now-he-regrets-it/",
+   "medium": "press",
+   "date": "2026-11-19",
+   "about": "24/7 Wall St., 247wallst.com"
   },
   {
    "id": "c_eafc82240d9e",
@@ -641,6 +657,14 @@
    "medium": "blog",
    "date": "2026-10-13",
    "about": "Geoffrey Huntley, ghuntley.com"
+  },
+  {
+   "id": "c_71f79bac5e39",
+   "title": "Sam Altman says OpenAI will put its mission before its share price",
+   "url": "https://thenextweb.com/news/sam-altman-openai-mission-before-share-price-equity",
+   "medium": "press",
+   "date": "2026-10-09",
+   "about": "The Next Web, thenextweb.com"
   },
   {
    "id": "c_77223d09a79d",
@@ -931,6 +955,14 @@
    "about": "Atlassian, sec.gov"
   },
   {
+   "id": "c_834066c9b47a",
+   "title": "The AI Employment Gap for Young Workers Has Widened to 19%",
+   "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
+   "medium": "report",
+   "date": "2026-08-12",
+   "about": "Stanford Digital Economy Lab, digitaleconomy.stanford.edu"
+  },
+  {
    "id": "c_356f7bd0eefa",
    "title": "Meta and Nvidia plant flag in open-weight AI race led by Chinese Labs",
    "url": "https://www.cnbc.com/2026/08/12/meta-nvidia-open-weight-ai-race-china.html",
@@ -961,6 +993,14 @@
    "medium": "blog",
    "date": "2026-08-09",
    "about": "Takuya Matsuyama, devas.life"
+  },
+  {
+   "id": "c_8f3f60494b82",
+   "title": "The Mars Launch Window Opens in November 2026",
+   "url": "https://www.19fortyfive.com/2026/08/the-mars-launch-window-opens-in-november-2026-and-closes-about-a-month-later-the-next-one-is-in-2029/",
+   "medium": "press",
+   "date": "2026-08-09",
+   "about": "19FortyFive, 19fortyfive.com"
   },
   {
    "id": "c_1d33892ead9b",
@@ -2083,6 +2123,14 @@
    "about": "Ethan Mollick, oneusefulthing.org"
   },
   {
+   "id": "c_209f1b13769f",
+   "title": "2025 Orbital Launch Attempts by Country",
+   "url": "https://payloadspace.com/2025-orbital-launch-attempts-by-country/",
+   "medium": "press",
+   "date": "2026-01-07",
+   "about": "Payload, payloadspace.com"
+  },
+  {
    "id": "c_324a7db19c99",
    "title": "Instagram boss: 'Authenticity is becoming infinitely reproducible'",
    "url": "https://musically.com/2026/01/05/instagram-boss-authenticity-is-becoming-infinitely-reproducible/",
@@ -2619,6 +2667,14 @@
    "about": "Alphabet, filed with the SEC, sec.gov"
   },
   {
+   "id": "c_e7db5f7861b3",
+   "title": "SpaceX Statistics",
+   "url": "https://www.elonx.net/spacex-statistics/",
+   "medium": "company",
+   "date": "2025",
+   "about": "ElonX, elonx.net"
+  },
+  {
    "id": "c_70ae5216e5ed",
    "title": "Entrepreneurs of Scheller: Paige Todd",
    "url": "https://www.scheller.gatech.edu/news/2025/entrepreneurs-of-scheller-paige-todd.html",
@@ -2737,6 +2793,14 @@
    "medium": "report",
    "date": "2024-08-01",
    "about": "University of Sussex, sussex.ac.uk"
+  },
+  {
+   "id": "c_c49e7b9316f7",
+   "title": "Key Findings: Entrepreneurship",
+   "url": "https://www.openresearchlab.org/findings/entrepreneurship",
+   "medium": "report",
+   "date": "2024-07-21",
+   "about": "OpenResearch, openresearchlab.org"
   },
   {
    "id": "c_d0f9633d425a",
@@ -2881,6 +2945,14 @@
    "medium": "press",
    "date": "2023-11-23",
    "about": "Data Center Dynamics, datacenterdynamics.com"
+  },
+  {
+   "id": "c_738875fd2384",
+   "title": "Leadership expert on Sam Altman and delusional overconfident CEOs",
+   "url": "https://www.cnbc.com/2023/11/20/leadership-expert-on-sam-altman-and-delusionally-overconfident-ceos.html",
+   "medium": "press",
+   "date": "2023-11-20",
+   "about": "CNBC, cnbc.com"
   },
   {
    "id": "c_040fc7e85e40",
@@ -3411,6 +3483,14 @@
    "about": "TechCrunch, techcrunch.com"
   },
   {
+   "id": "c_65c8fc108304",
+   "title": "Updates from YC",
+   "url": "https://www.ycombinator.com/blog/updates-from-yc/",
+   "medium": "company",
+   "date": "2019-03-08",
+   "about": "Y Combinator, ycombinator.com"
+  },
+  {
    "id": "c_5f61732e1739",
    "title": "To Deny Oneself Is a Luxury",
    "url": "https://reallifemag.com/dispatches/to-deny-oneself-is-a-luxury/",
@@ -3433,6 +3513,30 @@
    "medium": "official",
    "date": "2019-02",
    "about": "US Census Bureau, www2.census.gov"
+  },
+  {
+   "id": "c_3a2d5b75b5ce",
+   "title": "How To Be Successful",
+   "url": "https://blog.samaltman.com/how-to-be-successful",
+   "medium": "blog",
+   "date": "2019-01-24",
+   "about": "Sam Altman, blog.samaltman.com"
+  },
+  {
+   "id": "c_3954285072a6",
+   "title": "How to Be Successful, discussion",
+   "url": "https://news.ycombinator.com/item?id=18992914",
+   "medium": "blog",
+   "date": "2019-01-24",
+   "about": "Hacker News, news.ycombinator.com"
+  },
+  {
+   "id": "c_6cc890c308d3",
+   "title": "Curb your enthusiasm: Optimistic entrepreneurs earn less",
+   "url": "https://econpapers.repec.org/RePEc:eee:eecrev:v:111:y:2019:i:c:p:53-69",
+   "medium": "paper",
+   "date": "2019",
+   "about": "European Economic Review, econpapers.repec.org"
   },
   {
    "id": "c_0913cee9ba23",

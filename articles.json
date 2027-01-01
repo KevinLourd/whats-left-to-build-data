@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 16,
+ "count": 17,
  "articles": [
   {
    "slug": "why-start-a-company-now",
@@ -130,6 +130,16 @@
    "hero": {
     "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/pg-default-alive-or-default-dead-8ad57c6c0e2b2da5.jpg",
     "alt": "Four bars show what 385 failed startups blamed: no money left 70%, a product too few wanted 43%, bad timing 29%, sales that cost too much 19%."
+   }
+  },
+  {
+   "slug": "how-to-be-successful",
+   "title": "How To Be Successful, Sam Altman on a belief close to delusion",
+   "summary": "SpaceX made more than half of the world's rocket launches in 2025. Sam Altman had seen why in its factory, and built a list of 13 habits around a belief close to delusion. A study of optimists disagrees, and Altman broke his own rule about owning shares.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/how-to-be-successful-66c214428e5cc534.jpg",
+    "alt": "Bar chart: SpaceX launched 21 Falcon rockets in 2018, 13 in 2019, and then more every year up to 165 in 2025."
    }
   },
   {

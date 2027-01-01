@@ -1,0 +1,26 @@
+{
+ "id": "o_19fortyfive",
+ "slug": "19fortyfive",
+ "name": "19FortyFive",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_8f3f60494b82",
+     "title": "The Mars Launch Window Opens in November 2026",
+     "url": "https://www.19fortyfive.com/2026/08/the-mars-launch-window-opens-in-november-2026-and-closes-about-a-month-later-the-next-one-is-in-2029/",
+     "medium": "press",
+     "date": "2026-08-09"
+    }
+   ]
+  }
+ ]
+}

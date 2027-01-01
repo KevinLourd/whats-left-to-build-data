@@ -11,7 +11,7 @@
   {
    "medium": "company",
    "mediumName": "Company page",
-   "count": 18,
+   "count": 19,
    "contents": [
     {
      "id": "c_95c59cd446a3",
@@ -54,6 +54,13 @@
      "url": "https://www.ycombinator.com/blog/a-new-standard-deal",
      "medium": "company",
      "date": "2020-06-26"
+    },
+    {
+     "id": "c_65c8fc108304",
+     "title": "Updates from YC",
+     "url": "https://www.ycombinator.com/blog/updates-from-yc/",
+     "medium": "company",
+     "date": "2019-03-08"
     },
     {
      "id": "c_837c95bae9ed",

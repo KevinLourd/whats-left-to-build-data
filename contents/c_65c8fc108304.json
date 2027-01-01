@@ -1,0 +1,28 @@
+{
+ "id": "c_65c8fc108304",
+ "title": "Updates from YC",
+ "url": "https://www.ycombinator.com/blog/updates-from-yc/",
+ "medium": "company",
+ "date": "2019-03-08",
+ "host": "ycombinator.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_y-combinator",
+   "slug": "y-combinator",
+   "name": "Y Combinator"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "how-to-be-successful"
+ ]
+}

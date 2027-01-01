@@ -1,0 +1,28 @@
+{
+ "id": "c_3a2d5b75b5ce",
+ "title": "How To Be Successful",
+ "url": "https://blog.samaltman.com/how-to-be-successful",
+ "medium": "blog",
+ "date": "2019-01-24",
+ "host": "blog.samaltman.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_sam-altman",
+   "slug": "sam-altman",
+   "name": "Sam Altman"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "how-to-be-successful"
+ ]
+}
