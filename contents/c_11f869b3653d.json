@@ -1,0 +1,28 @@
+{
+ "id": "c_11f869b3653d",
+ "title": "The Microstructure of AI Diffusion: Evidence from Firms, Business Functions, and Worker Tasks",
+ "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-25.html",
+ "medium": "paper",
+ "date": null,
+ "host": "census.gov",
+ "mediumName": "Paper",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_us-census-bureau",
+   "slug": "us-census-bureau",
+   "name": "US Census Bureau"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "left-for-humans"
+ ],
+ "articles": []
+}

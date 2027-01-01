@@ -1,0 +1,26 @@
+{
+ "id": "o_microsoft-research",
+ "slug": "microsoft-research",
+ "name": "Microsoft Research",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_b6897e945c44",
+     "title": "Working with AI: Measuring the Applicability of Generative AI to Occupations",
+     "url": "https://arxiv.org/abs/2507.07935",
+     "medium": "paper",
+     "date": "2026-10-23"
+    }
+   ]
+  }
+ ]
+}

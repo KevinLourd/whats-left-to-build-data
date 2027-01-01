@@ -1,0 +1,28 @@
+{
+ "id": "c_99510fdbecf3",
+ "title": "Observed exposure by job, December 2026 update",
+ "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv",
+ "medium": "report",
+ "date": "2026-12-15",
+ "host": "huggingface.co",
+ "mediumName": "Report",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_anthropic",
+   "slug": "anthropic",
+   "name": "Anthropic"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "left-for-humans"
+ ],
+ "articles": []
+}

@@ -1,0 +1,306 @@
+{
+ "id": "left-for-humans",
+ "title": "What is left for humans?",
+ "question": "What is left for humans?",
+ "answer": "AI already covers about half of software and data work, 14% of running a company, and under 2% of building, repair, factory, food, cleaning and driving work.",
+ "dataDate": "2025-11-20",
+ "unit": "% of work time already covered by AI in each kind of job",
+ "method": "The data comes from Anthropic, the company that sells the AI Claude, and from use of its own product. Anthropic lists the tasks of each US job and checks which ones people really do with Claude at work. A task handed over entirely counts in full, a task done together with a person counts half, and tasks weigh by the time they take. Anthropic gives one score per job; the average per group is computed here, each job weighted by its number of US workers. The average of all jobs is 14.5%. The file came out on 15 December 2026 and covers use seen in August and November 2025. The same computation on an earlier file gives 35% for computer jobs where Anthropic printed 33%, so each figure can be a few points off. Work done with ChatGPT, Gemini, Copilot or robots is missing, so the real share can be higher. A low figure means that little use was seen. A high figure says nothing about whether the jobs are gone.",
+ "leftOut": [
+  "Share of all Claude chats by kind of work (October 2026): newer, but it says what AI is used for, not how much of each kind of work is still done without it.",
+  "US Census survey by business function (15 functions): counts firms that use AI at least once in a function, not the amount of work, and the paper prints most functions only in a chart.",
+  "Eurostat AI use by purpose (7 purposes, 2025: 6.9% of firms for marketing or sales, 1.2% for logistics): counts firms, too few kinds of work, and the 2026 figures were not in the database when read.",
+  "OpenAI's ChatGPT study: sorts messages by topic, not by kind of work, and stops in mid 2025.",
+  "Microsoft's Copilot study: a score of how well AI fits a job, not a share of the work, from chats of 2024.",
+  "Theoretical exposure scores (Eloundou et al.): predictions, not measured use.",
+  "Military jobs: absent from the dataset. Legislators: no worker count, and their score is 0."
+ ],
+ "context": [
+  {
+   "text": "Jobs in building, repairs, factories, farming, cooking, cleaning and driving employ about 50 million of the 141 million US workers counted here, or 36 of every 100. In each of these seven groups, AI covers under 2% of the work time.",
+   "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+  },
+  {
+   "text": "On the Claude app in October 2026, people handed the whole task to the AI in 51% of chats and worked on it with the AI in 49%.",
+   "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/tree/main/v1.0"
+  },
+  {
+   "text": "When companies plug Claude into their own software, 93% of exchanges hand the whole task to the AI (October 2026).",
+   "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/tree/main/v1.0"
+  },
+  {
+   "text": "30% of US workers had jobs where Anthropic saw too little use of its AI to count any (March 2026 version of the measure).",
+   "source": "https://www.anthropic.com/research/labor-market-impacts"
+  },
+  {
+   "text": "US workers surveyed by Anthropic in October 2026 think AI could do 44% of their work tasks alone, up from 36% in April. This is an opinion, not measured use.",
+   "source": "https://www.anthropic.com/research/economic-index-december-2026-report"
+  },
+  {
+   "text": "Among US firms that use AI, 52% use it for sales and marketing, 45% for strategy and 41% for IT. Only 18% of all firms use AI in a business function (November 2025 to January 2026).",
+   "source": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-25.html"
+  },
+  {
+   "text": "In the European Union, 20% of firms with 10 or more employees used AI in 2025, up from 13.5% in 2024.",
+   "source": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20251211-2"
+  },
+  {
+   "text": "Writing is the first use of ChatGPT at work: 40% of work messages in June 2025. The study comes from OpenAI, which makes ChatGPT, with a Harvard economist.",
+   "source": "https://cdn.openai.com/pdf/a253471f-8260-40c6-a2cc-aa93fe9f142e/economic-research-chatgpt-usage-paper.pdf"
+  },
+  {
+   "text": "Microsoft read 200,000 Copilot chats from 2024: AI helps most with finding, writing and sharing information.",
+   "source": "https://arxiv.org/abs/2507.07935"
+  }
+ ],
+ "drawing": {
+  "kind": "bars",
+  "groups": [
+   {
+    "name": "Share of work time already covered by AI",
+    "rows": [
+     {
+      "label": "Writing software and working with data",
+      "value": 51.9,
+      "shown": "52%",
+      "note": "Highest job in the group: Computer Programmers, 75%.",
+      "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+     },
+     {
+      "label": "Office work and customer service",
+      "value": 35.7,
+      "shown": "36%",
+      "note": "Highest job in the group: Data Entry Keyers, 74%.",
+      "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+     },
+     {
+      "label": "Finance, hiring and market research",
+      "value": 33.3,
+      "shown": "33%",
+      "note": "Highest job in the group: Market Research Analysts and Marketing Specialists, 65%.",
+      "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+     },
+     {
+      "label": "Selling",
+      "value": 27.9,
+      "shown": "28%",
+      "note": "Highest job in the group: Travel Agents, 66%.",
+      "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+     },
+     {
+      "label": "Legal work",
+      "value": 24.2,
+      "shown": "24%",
+      "note": "Highest job in the group: Judges, Magistrate Judges, and Magistrates, 31%.",
+      "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+     },
+     {
+      "label": "Writing, design and media",
+      "value": 20.2,
+      "shown": "20%",
+      "note": "Highest job in the group: Public Relations Specialists, 52%.",
+      "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+     },
+     {
+      "label": "Teaching",
+      "value": 19.2,
+      "shown": "19%",
+      "note": "Highest job in the group: Mathematical Science Teachers, Postsecondary, 43%.",
+      "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+     },
+     {
+      "label": "Running a company or a team",
+      "value": 13.9,
+      "shown": "14%",
+      "note": "Highest job in the group: Financial Managers, 39%.",
+      "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+     },
+     {
+      "label": "Science and lab research",
+      "value": 10.2,
+      "shown": "10%",
+      "note": "Highest job in the group: Political Scientists, 45%.",
+      "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+     },
+     {
+      "label": "Social work and counseling",
+      "value": 6.2,
+      "shown": "6%",
+      "note": "Highest job in the group: Educational, Guidance, and Career Counselors and Advisors, 22%.",
+      "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+     },
+     {
+      "label": "Treating patients",
+      "value": 5.8,
+      "shown": "6%",
+      "note": "Highest job in the group: Medical Records Specialists, 67%.",
+      "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+     },
+     {
+      "label": "Engineering and designing buildings",
+      "value": 5.2,
+      "shown": "5%",
+      "note": "Highest job in the group: Computer Hardware Engineers, 15%.",
+      "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+     },
+     {
+      "label": "Police, fire and security",
+      "value": 3.2,
+      "shown": "3%",
+      "note": "Highest job in the group: Police and Sheriff's Patrol Officers, 12%.",
+      "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+     },
+     {
+      "label": "Helping nurses and caring for the sick",
+      "value": 2.3,
+      "shown": "2%",
+      "note": "Highest job in the group: Medical Transcriptionists, 64%.",
+      "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+     },
+     {
+      "label": "Haircuts, childcare and personal care",
+      "value": 2.1,
+      "shown": "2%",
+      "note": "Highest job in the group: Concierges, 19%.",
+      "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+     },
+     {
+      "label": "Repairing machines and equipment",
+      "value": 1.6,
+      "shown": "2%",
+      "note": "Highest job in the group: Computer, Automated Teller, and Office Machine Repairers, 11%.",
+      "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+     },
+     {
+      "label": "Building and construction",
+      "value": 1.4,
+      "shown": "1%",
+      "note": "Highest job in the group: First-Line Supervisors of Construction Trades and Extraction Workers, 5%.",
+      "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+     },
+     {
+      "label": "Farming, fishing and forestry",
+      "value": 1.3,
+      "shown": "1%",
+      "note": "Highest job in the group: Farmworkers and Laborers, Crop, Nursery, and Greenhouse, 2%.",
+      "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+     },
+     {
+      "label": "Making things in factories",
+      "value": 0.9,
+      "shown": "0.9%",
+      "note": "Highest job in the group: Computer Numerically Controlled Tool Programmers, 26%.",
+      "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+     },
+     {
+      "label": "Cooking and serving food",
+      "value": 0.9,
+      "shown": "0.9%",
+      "note": "Highest job in the group: Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop, 7%.",
+      "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+     },
+     {
+      "label": "Cleaning and gardening",
+      "value": 0.8,
+      "shown": "0.8%",
+      "note": "Highest job in the group: First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers, 11%.",
+      "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+     },
+     {
+      "label": "Driving and moving goods",
+      "value": 0.2,
+      "shown": "0.2%",
+      "note": "Highest job in the group: Passenger Attendants, 12%.",
+      "source": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv"
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "medium": "report",
+   "mediumName": "Report",
+   "count": 4,
+   "contents": [
+    {
+     "id": "c_e7ba39a08203",
+     "title": "Anthropic Economic Index data, release 2026-10, v1.0",
+     "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/tree/main/v1.0",
+     "medium": "report",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "c_c71cee1a244d",
+     "title": "Anthropic Economic Index report: Undercurrents",
+     "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+     "medium": "report",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "c_99510fdbecf3",
+     "title": "Observed exposure by job, December 2026 update",
+     "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv",
+     "medium": "report",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "c_b460cfe39b58",
+     "title": "Labor market impacts of AI: A new measure and early evidence",
+     "url": "https://www.anthropic.com/research/labor-market-impacts",
+     "medium": "report",
+     "date": "2026-03-05"
+    }
+   ]
+  },
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_b6897e945c44",
+     "title": "Working with AI: Measuring the Applicability of Generative AI to Occupations",
+     "url": "https://arxiv.org/abs/2507.07935",
+     "medium": "paper",
+     "date": "2026-10-23"
+    },
+    {
+     "id": "c_a29ba593f4ad",
+     "title": "How People Use ChatGPT",
+     "url": "https://cdn.openai.com/pdf/a253471f-8260-40c6-a2cc-aa93fe9f142e/economic-research-chatgpt-usage-paper.pdf",
+     "medium": "paper",
+     "date": "2025-09-15"
+    },
+    {
+     "id": "c_11f869b3653d",
+     "title": "The Microstructure of AI Diffusion: Evidence from Firms, Business Functions, and Worker Tasks",
+     "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-25.html",
+     "medium": "paper",
+     "date": null
+    }
+   ]
+  },
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_33c627c7b23f",
+     "title": "20% of EU enterprises use AI technologies",
+     "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20251211-2",
+     "medium": "official",
+     "date": "2025-12-11"
+    },
+    {
+     "id": "c_37ca2d7e17f1",
+     "title": "Occupational Employment and Wage Statistics, May 2025, national file (read through the Internet Archive copy)",
+     "url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+     "medium": "official",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

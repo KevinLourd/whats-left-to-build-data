@@ -1,0 +1,28 @@
+{
+ "id": "c_c71cee1a244d",
+ "title": "Anthropic Economic Index report: Undercurrents",
+ "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+ "medium": "report",
+ "date": "2026-12-15",
+ "host": "anthropic.com",
+ "mediumName": "Report",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_anthropic",
+   "slug": "anthropic",
+   "name": "Anthropic"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "left-for-humans"
+ ],
+ "articles": []
+}

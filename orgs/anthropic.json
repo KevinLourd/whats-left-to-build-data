@@ -9,6 +9,41 @@
  "maps": [],
  "contents": [
   {
+   "medium": "report",
+   "mediumName": "Report",
+   "count": 4,
+   "contents": [
+    {
+     "id": "c_e7ba39a08203",
+     "title": "Anthropic Economic Index data, release 2026-10, v1.0",
+     "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/tree/main/v1.0",
+     "medium": "report",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "c_c71cee1a244d",
+     "title": "Anthropic Economic Index report: Undercurrents",
+     "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+     "medium": "report",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "c_99510fdbecf3",
+     "title": "Observed exposure by job, December 2026 update",
+     "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv",
+     "medium": "report",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "c_b460cfe39b58",
+     "title": "Labor market impacts of AI: A new measure and early evidence",
+     "url": "https://www.anthropic.com/research/labor-market-impacts",
+     "medium": "report",
+     "date": "2026-03-05"
+    }
+   ]
+  },
+  {
    "medium": "company",
    "mediumName": "Company page",
    "count": 2,

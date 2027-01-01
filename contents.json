@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 263,
+ "count": 272,
  "contents": [
   {
    "id": "c_eb3bbaf1174c",
@@ -65,6 +65,30 @@
    "medium": "official",
    "date": "2026-12-18",
    "about": "INSEE, insee.fr"
+  },
+  {
+   "id": "c_e7ba39a08203",
+   "title": "Anthropic Economic Index data, release 2026-10, v1.0",
+   "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/tree/main/v1.0",
+   "medium": "report",
+   "date": "2026-12-15",
+   "about": "Anthropic, huggingface.co"
+  },
+  {
+   "id": "c_c71cee1a244d",
+   "title": "Anthropic Economic Index report: Undercurrents",
+   "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "medium": "report",
+   "date": "2026-12-15",
+   "about": "Anthropic, anthropic.com"
+  },
+  {
+   "id": "c_99510fdbecf3",
+   "title": "Observed exposure by job, December 2026 update",
+   "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/labor_market_impacts/2026_12/job_exposure.csv",
+   "medium": "report",
+   "date": "2026-12-15",
+   "about": "Anthropic, huggingface.co"
   },
   {
    "id": "c_6b5f839bddcf",
@@ -177,6 +201,14 @@
    "medium": "official",
    "date": "2026-10-29",
    "about": "Companies House, gov.uk"
+  },
+  {
+   "id": "c_b6897e945c44",
+   "title": "Working with AI: Measuring the Applicability of Generative AI to Occupations",
+   "url": "https://arxiv.org/abs/2507.07935",
+   "medium": "paper",
+   "date": "2026-10-23",
+   "about": "Microsoft Research, arxiv.org"
   },
   {
    "id": "c_d23a4c4cb1f2",
@@ -803,6 +835,14 @@
    "about": "Shamillah Bankiya, dawncapital.com"
   },
   {
+   "id": "c_b460cfe39b58",
+   "title": "Labor market impacts of AI: A new measure and early evidence",
+   "url": "https://www.anthropic.com/research/labor-market-impacts",
+   "medium": "report",
+   "date": "2026-03-05",
+   "about": "Anthropic, anthropic.com"
+  },
+  {
    "id": "c_859e3d9dd216",
    "title": "Services: The New Software",
    "url": "https://sequoiacap.com/article/services-the-new-software/",
@@ -1043,6 +1083,14 @@
    "about": "Jamin Ball, cloudedjudgement.substack.com"
   },
   {
+   "id": "c_33c627c7b23f",
+   "title": "20% of EU enterprises use AI technologies",
+   "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20251211-2",
+   "medium": "official",
+   "date": "2025-12-11",
+   "about": "Eurostat, ec.europa.eu"
+  },
+  {
    "id": "c_cdad95384edb",
    "title": "The SaaS Retention Report: The AI churn wave",
    "url": "https://chartmogul.com/reports/saas-retention-the-ai-churn-wave/",
@@ -1081,6 +1129,14 @@
    "medium": "podcast",
    "date": "2025-09-24",
    "about": "Des Traynor, cheekypint.substack.com"
+  },
+  {
+   "id": "c_a29ba593f4ad",
+   "title": "How People Use ChatGPT",
+   "url": "https://cdn.openai.com/pdf/a253471f-8260-40c6-a2cc-aa93fe9f142e/economic-research-chatgpt-usage-paper.pdf",
+   "medium": "paper",
+   "date": "2025-09-15",
+   "about": "OpenAI, cdn.openai.com"
   },
   {
    "id": "c_5dcd2d84a483",
@@ -2035,6 +2091,14 @@
    "about": "Ry Walker, rywalker.com"
   },
   {
+   "id": "c_37ca2d7e17f1",
+   "title": "Occupational Employment and Wage Statistics, May 2025, national file (read through the Internet Archive copy)",
+   "url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+   "medium": "official",
+   "date": null,
+   "about": "US Bureau of Labor Statistics, bls.gov"
+  },
+  {
    "id": "c_2f3832a0c927",
    "title": "Techstars FAQ",
    "url": "https://www.techstars.com/faq",
@@ -2097,6 +2161,14 @@
    "medium": "blog",
    "date": null,
    "about": "ACLU, aclu.org"
+  },
+  {
+   "id": "c_11f869b3653d",
+   "title": "The Microstructure of AI Diffusion: Evidence from Firms, Business Functions, and Worker Tasks",
+   "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-25.html",
+   "medium": "paper",
+   "date": null,
+   "about": "US Census Bureau, census.gov"
   },
   {
    "id": "c_0e37f9f9cc8b",

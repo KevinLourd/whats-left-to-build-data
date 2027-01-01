@@ -1,7 +1,15 @@
 {
  "schema": 1,
- "count": 1,
+ "count": 2,
  "maps": [
+  {
+   "id": "left-for-humans",
+   "title": "What is left for humans?",
+   "question": "What is left for humans?",
+   "answer": "AI already covers about half of software and data work, 14% of running a company, and under 2% of building, repair, factory, food, cleaning and driving work.",
+   "dataDate": "2025-11-20",
+   "sources": 9
+  },
   {
    "id": "where-they-stand",
    "title": "Where they stand",

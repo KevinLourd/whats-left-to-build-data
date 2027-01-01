@@ -1,0 +1,28 @@
+{
+ "id": "c_b6897e945c44",
+ "title": "Working with AI: Measuring the Applicability of Generative AI to Occupations",
+ "url": "https://arxiv.org/abs/2507.07935",
+ "medium": "paper",
+ "date": "2026-10-23",
+ "host": "arxiv.org",
+ "mediumName": "Paper",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_microsoft-research",
+   "slug": "microsoft-research",
+   "name": "Microsoft Research"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "left-for-humans"
+ ],
+ "articles": []
+}

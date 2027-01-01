@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 132,
+ "count": 137,
  "orgs": [
   {
    "id": "o_37signals",
@@ -87,7 +87,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 2,
+   "contents": 6,
    "maps": []
   },
   {
@@ -407,6 +407,17 @@
    "country": null,
    "people": 1,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_eurostat",
+   "slug": "eurostat",
+   "name": "Eurostat",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -839,6 +850,17 @@
    "maps": []
   },
   {
+   "id": "o_microsoft-research",
+   "slug": "microsoft-research",
+   "name": "Microsoft Research",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_mit-sloan-school-of-management",
    "slug": "mit-sloan-school-of-management",
    "name": "MIT Sloan School of Management",
@@ -963,6 +985,17 @@
    "id": "o_opb",
    "slug": "opb",
    "name": "OPB",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_openai",
+   "slug": "openai",
+   "name": "OpenAI",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -1364,6 +1397,28 @@
    "country": null,
    "people": 1,
    "contents": 4,
+   "maps": []
+  },
+  {
+   "id": "o_us-bureau-of-labor-statistics",
+   "slug": "us-bureau-of-labor-statistics",
+   "name": "US Bureau of Labor Statistics",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_us-census-bureau",
+   "slug": "us-census-bureau",
+   "name": "US Census Bureau",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {

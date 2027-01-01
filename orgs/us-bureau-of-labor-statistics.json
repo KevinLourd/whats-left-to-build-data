@@ -1,0 +1,26 @@
+{
+ "id": "o_us-bureau-of-labor-statistics",
+ "slug": "us-bureau-of-labor-statistics",
+ "name": "US Bureau of Labor Statistics",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_37ca2d7e17f1",
+     "title": "Occupational Employment and Wage Statistics, May 2025, national file (read through the Internet Archive copy)",
+     "url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+     "medium": "official",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

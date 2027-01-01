@@ -1,0 +1,28 @@
+{
+ "id": "c_a29ba593f4ad",
+ "title": "How People Use ChatGPT",
+ "url": "https://cdn.openai.com/pdf/a253471f-8260-40c6-a2cc-aa93fe9f142e/economic-research-chatgpt-usage-paper.pdf",
+ "medium": "paper",
+ "date": "2025-09-15",
+ "host": "cdn.openai.com",
+ "mediumName": "Paper",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_openai",
+   "slug": "openai",
+   "name": "OpenAI"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "left-for-humans"
+ ],
+ "articles": []
+}

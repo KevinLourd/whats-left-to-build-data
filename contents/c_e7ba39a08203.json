@@ -1,0 +1,28 @@
+{
+ "id": "c_e7ba39a08203",
+ "title": "Anthropic Economic Index data, release 2026-10, v1.0",
+ "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/tree/main/v1.0",
+ "medium": "report",
+ "date": "2026-12-15",
+ "host": "huggingface.co",
+ "mediumName": "Report",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_anthropic",
+   "slug": "anthropic",
+   "name": "Anthropic"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "left-for-humans"
+ ],
+ "articles": []
+}
