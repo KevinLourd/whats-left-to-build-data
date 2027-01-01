@@ -9,6 +9,27 @@
  "maps": [],
  "contents": [
   {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_e830aa723945",
+     "title": "Zoom income statement, same annual report",
+     "url": "https://www.sec.gov/Archives/edgar/data/1585521/000158552126000030/R5.htm",
+     "medium": "official",
+     "date": "2026-02-27"
+    },
+    {
+     "id": "c_4845875e24a0",
+     "title": "Zoom annual report (Form 10-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1585521/000158552126000030/zm-20260131.htm",
+     "medium": "official",
+     "date": "2026-02-27"
+    }
+   ]
+  },
+  {
    "medium": "company",
    "mediumName": "Company page",
    "count": 1,

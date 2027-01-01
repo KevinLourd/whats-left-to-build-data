@@ -1,0 +1,28 @@
+{
+ "id": "c_9fc653de447a",
+ "title": "Workday annual report (Form 10-K)",
+ "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/wday-20260131.htm",
+ "medium": "official",
+ "date": "2026-03-06",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_workday",
+   "slug": "workday",
+   "name": "Workday"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "people-needed"
+ ],
+ "articles": []
+}

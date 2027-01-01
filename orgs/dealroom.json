@@ -1,0 +1,33 @@
+{
+ "id": "o_dealroom",
+ "slug": "dealroom",
+ "name": "Dealroom",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_eafc82240d9e",
+     "title": "Perplexity crosses $1B run rate as Srinivas says revenue grew 4-5x while headcount rose 10-20% | Dealroom News",
+     "url": "https://dealroom.co/news/173438-perplexity-crosses-1b-annual-run-rate/",
+     "medium": "press",
+     "date": "2026-11-17"
+    },
+    {
+     "id": "c_37953951051f",
+     "title": "Burning $4M a month: Inside Higgsfield's dash to a $1B ARR | Dealroom News",
+     "url": "https://dealroom.co/news/talk-jszn8rFtxm4-burning-4m-a-month-inside-higgsfields-dash-to-a-1b-arr/",
+     "medium": "press",
+     "date": "2026-09-29"
+    }
+   ]
+  }
+ ]
+}

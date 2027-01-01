@@ -1,0 +1,33 @@
+{
+ "id": "o_dropbox",
+ "slug": "dropbox",
+ "name": "Dropbox",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_dcea0cc3fdc6",
+     "title": "Dropbox income statement, same annual report",
+     "url": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000008/R5.htm",
+     "medium": "official",
+     "date": "2026-02-20"
+    },
+    {
+     "id": "c_86e048c14a39",
+     "title": "Dropbox annual report (Form 10-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000008/dbx-20251231.htm",
+     "medium": "official",
+     "date": "2026-02-20"
+    }
+   ]
+  }
+ ]
+}

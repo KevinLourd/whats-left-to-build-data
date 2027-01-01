@@ -1,0 +1,28 @@
+{
+ "id": "c_159c3ae1cf6f",
+ "title": "Anthropic Files Its S-1, LessWrong",
+ "url": "https://lesswrong.com/posts/dbdz6zb6qjaq6yHKs/anthropic-files-its-s-1",
+ "medium": "blog",
+ "date": null,
+ "host": "lesswrong.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_lesswrong",
+   "slug": "lesswrong",
+   "name": "LessWrong"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "people-needed"
+ ],
+ "articles": []
+}

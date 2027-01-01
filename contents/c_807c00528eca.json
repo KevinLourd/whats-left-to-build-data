@@ -21,7 +21,9 @@
  "licence": null,
  "licenceUrl": null,
  "facts": [],
- "maps": [],
+ "maps": [
+  "people-needed"
+ ],
  "articles": [
   "what-happens-to-saas"
  ]

@@ -1,0 +1,28 @@
+{
+ "id": "c_ab5849bb56c9",
+ "title": "Salesforce annual report (Form 10-K)",
+ "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm",
+ "medium": "official",
+ "date": "2026-03-02",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_salesforce",
+   "slug": "salesforce",
+   "name": "Salesforce"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "people-needed"
+ ],
+ "articles": []
+}

@@ -1,0 +1,28 @@
+{
+ "id": "c_449713697e77",
+ "title": "Intuit income statement, same annual report",
+ "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/R3.htm",
+ "medium": "official",
+ "date": "2026-09-09",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_intuit",
+   "slug": "intuit",
+   "name": "Intuit"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "people-needed"
+ ],
+ "articles": []
+}

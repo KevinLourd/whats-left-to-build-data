@@ -1,0 +1,26 @@
+{
+ "id": "o_aleph",
+ "slug": "aleph",
+ "name": "Aleph",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_650301e4da60",
+     "title": "What's a good SaaS gross margin? (2026 benchmarks)",
+     "url": "https://www.getaleph.com/answers/saas-gross-margin-2026",
+     "medium": "blog",
+     "date": "2026-06-17"
+    }
+   ]
+  }
+ ]
+}

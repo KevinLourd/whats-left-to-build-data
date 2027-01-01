@@ -1,0 +1,28 @@
+{
+ "id": "c_68c9e72773f9",
+ "title": "Snowflake annual report (Form 10-K)",
+ "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/snow-20260131.htm",
+ "medium": "official",
+ "date": "2026-03-20",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_snowflake",
+   "slug": "snowflake",
+   "name": "Snowflake"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "people-needed"
+ ],
+ "articles": []
+}

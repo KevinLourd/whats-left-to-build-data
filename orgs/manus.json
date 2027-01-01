@@ -1,0 +1,26 @@
+{
+ "id": "o_manus",
+ "slug": "manus",
+ "name": "Manus",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_c26c5265e438",
+     "title": "Manus Update: $100M ARR, $125M revenue run-rate",
+     "url": "https://manus.im/blog/manus-100m-arr",
+     "medium": "company",
+     "date": "2025-12-17"
+    }
+   ]
+  }
+ ]
+}

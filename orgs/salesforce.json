@@ -11,8 +11,15 @@
   {
    "medium": "official",
    "mediumName": "Official document",
-   "count": 3,
+   "count": 4,
    "contents": [
+    {
+     "id": "c_ab5849bb56c9",
+     "title": "Salesforce annual report (Form 10-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm",
+     "medium": "official",
+     "date": "2026-03-02"
+    },
     {
      "id": "c_807c00528eca",
      "title": "Salesforce income statement, same annual report",

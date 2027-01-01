@@ -1,0 +1,26 @@
+{
+ "id": "o_higgsfield",
+ "slug": "higgsfield",
+ "name": "Higgsfield",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_d103d4c1f6a9",
+     "title": "Higgsfield Crosses $1B Annualized Revenue Run Rate Milestone",
+     "url": "https://higgsfield.ai/blog/higgsfield-1b-annualized-revenue-run-rate",
+     "medium": "company",
+     "date": "2026-09-29"
+    }
+   ]
+  }
+ ]
+}

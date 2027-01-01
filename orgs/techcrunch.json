@@ -11,8 +11,15 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 19,
+   "count": 24,
    "contents": [
+    {
+     "id": "c_128bc514045b",
+     "title": "ElevenLabs' CEO on margins, IPO timing, and telling customers they're talking to a bot | TechCrunch",
+     "url": "https://techcrunch.com/2026/09/24/twenty-minutes-with-the-ceo-of-elevenlabs-now-reportedly-valued-at-22-billion/",
+     "medium": "press",
+     "date": "2026-09-24"
+    },
     {
      "id": "c_891dfe02cead",
      "title": "Sam Altman makes 'mic drop' offer to every Y Combinator startup",
@@ -28,11 +35,39 @@
      "date": "2026-04-04"
     },
     {
+     "id": "c_5d01ad12cb14",
+     "title": "Lovable says it added $100M in revenue last month alone, with just 146 employees | TechCrunch",
+     "url": "https://techcrunch.com/2026/03/11/lovable-says-it-added-100m-in-revenue-last-month-alone-with-just-146-employees/",
+     "medium": "press",
+     "date": "2026-03-11"
+    },
+    {
      "id": "c_e449ef0ca527",
      "title": "OpenAI's Sora app is struggling after its stellar launch",
      "url": "https://techcrunch.com/2026/01/29/openais-sora-app-is-struggling-after-its-stellar-launch/",
      "medium": "press",
      "date": "2026-01-29"
+    },
+    {
+     "id": "c_3ca2407f0a16",
+     "title": "Synthesia hits $4B valuation, lets employees cash out | TechCrunch",
+     "url": "https://techcrunch.com/2026/01/26/synthesia-hits-4b-valuation-lets-employees-cash-in",
+     "medium": "press",
+     "date": "2026-01-26"
+    },
+    {
+     "id": "c_aca6e095ebcf",
+     "title": "AI PowerPoint-killer Gamma hits $2.1B valuation, $100M ARR, founder says  | TechCrunch",
+     "url": "https://techcrunch.com/?p=3066533",
+     "medium": "press",
+     "date": "2025-11-10"
+    },
+    {
+     "id": "c_64ec0df3eb4b",
+     "title": "After nine years of grinding, Replit finally found its market. Can it keep it? | TechCrunch",
+     "url": "https://techcrunch.com/2025/10/02/after-nine-years-of-grinding-replit-finally-found-its-market-can-it-keep-it",
+     "medium": "press",
+     "date": "2025-10-03"
     },
     {
      "id": "c_f3d2a509f4ab",

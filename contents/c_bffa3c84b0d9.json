@@ -1,0 +1,28 @@
+{
+ "id": "c_bffa3c84b0d9",
+ "title": "Adobe income statement, same annual report",
+ "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/R5.htm",
+ "medium": "official",
+ "date": "2026-01-15",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_adobe",
+   "slug": "adobe",
+   "name": "Adobe"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "people-needed"
+ ],
+ "articles": []
+}

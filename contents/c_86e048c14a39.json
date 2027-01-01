@@ -1,0 +1,28 @@
+{
+ "id": "c_86e048c14a39",
+ "title": "Dropbox annual report (Form 10-K)",
+ "url": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000008/dbx-20251231.htm",
+ "medium": "official",
+ "date": "2026-02-20",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_dropbox",
+   "slug": "dropbox",
+   "name": "Dropbox"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "people-needed"
+ ],
+ "articles": []
+}

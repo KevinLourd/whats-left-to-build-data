@@ -42,6 +42,27 @@
      "date": "2021-02"
     }
    ]
+  },
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_f236ce44ce86",
+     "title": "Okta income statement, same annual report",
+     "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000020/R5.htm",
+     "medium": "official",
+     "date": "2026-03-05"
+    },
+    {
+     "id": "c_b8e6d8270bcc",
+     "title": "Okta annual report (Form 10-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000020/okta-20260131.htm",
+     "medium": "official",
+     "date": "2026-03-05"
+    }
+   ]
   }
  ]
 }

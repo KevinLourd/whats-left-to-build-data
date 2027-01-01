@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 201,
+ "count": 222,
  "orgs": [
   {
    "id": "o_36kr-from-the-information",
@@ -58,6 +58,17 @@
    "maps": []
   },
   {
+   "id": "o_adobe",
+   "slug": "adobe",
+   "name": "Adobe",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 2,
+   "maps": []
+  },
+  {
    "id": "o_air-street-capital",
    "slug": "air-street-capital",
    "name": "Air Street Capital",
@@ -77,6 +88,17 @@
    "country": null,
    "people": 1,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_aleph",
+   "slug": "aleph",
+   "name": "Aleph",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -153,7 +175,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 3,
    "maps": []
   },
   {
@@ -252,7 +274,7 @@
    "domain": "bvp.com",
    "country": null,
    "people": 2,
-   "contents": 4,
+   "contents": 5,
    "maps": []
   },
   {
@@ -303,6 +325,17 @@
    "id": "o_cb-insights",
    "slug": "cb-insights",
    "name": "CB Insights",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_chai-press-release-via-pr-newswire",
+   "slug": "chai-press-release-via-pr-newswire",
+   "name": "Chai press release via PR Newswire",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -377,6 +410,17 @@
    "maps": []
   },
   {
+   "id": "o_companies-history",
+   "slug": "companies-history",
+   "name": "Companies History",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_companies-house",
    "slug": "companies-house",
    "name": "Companies House",
@@ -421,6 +465,28 @@
    "maps": []
   },
   {
+   "id": "o_crypto-briefing",
+   "slug": "crypto-briefing",
+   "name": "Crypto Briefing",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_cursor",
+   "slug": "cursor",
+   "name": "Cursor",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_cx-today",
    "slug": "cx-today",
    "name": "CX Today",
@@ -440,6 +506,17 @@
    "country": null,
    "people": 0,
    "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_datadog",
+   "slug": "datadog",
+   "name": "Datadog",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 2,
    "maps": []
   },
   {
@@ -476,6 +553,17 @@
    "maps": []
   },
   {
+   "id": "o_dealroom",
+   "slug": "dealroom",
+   "name": "Dealroom",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 2,
+   "maps": []
+  },
+  {
    "id": "o_destatis",
    "slug": "destatis",
    "name": "Destatis",
@@ -506,6 +594,17 @@
    "country": null,
    "people": 0,
    "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_dropbox",
+   "slug": "dropbox",
+   "name": "Dropbox",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 2,
    "maps": []
   },
   {
@@ -572,6 +671,17 @@
    "country": null,
    "people": 1,
    "contents": 3,
+   "maps": []
+  },
+  {
+   "id": "o_elevenlabs",
+   "slug": "elevenlabs",
+   "name": "ElevenLabs",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -817,6 +927,17 @@
    "maps": []
   },
   {
+   "id": "o_glean",
+   "slug": "glean",
+   "name": "Glean",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_golance",
    "slug": "golance",
    "name": "goLance",
@@ -905,6 +1026,28 @@
    "maps": []
   },
   {
+   "id": "o_harvey",
+   "slug": "harvey",
+   "name": "Harvey",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_higgsfield",
+   "slug": "higgsfield",
+   "name": "Higgsfield",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_honeycomb",
    "slug": "honeycomb",
    "name": "Honeycomb",
@@ -913,6 +1056,17 @@
    "country": null,
    "people": 1,
    "contents": 3,
+   "maps": []
+  },
+  {
+   "id": "o_hubspot",
+   "slug": "hubspot",
+   "name": "HubSpot",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 2,
    "maps": []
   },
   {
@@ -979,6 +1133,17 @@
    "country": null,
    "people": 0,
    "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_intuit",
+   "slug": "intuit",
+   "name": "Intuit",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 2,
    "maps": []
   },
   {
@@ -1092,6 +1257,17 @@
    "maps": []
   },
   {
+   "id": "o_lesswrong",
+   "slug": "lesswrong",
+   "name": "LessWrong",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_london-school-of-economics-school-of-public-policy",
    "slug": "london-school-of-economics-school-of-public-policy",
    "name": "London School of Economics, School of Public Policy",
@@ -1117,6 +1293,17 @@
    "id": "o_make",
    "slug": "make",
    "name": "Make",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_manus",
+   "slug": "manus",
+   "name": "Manus",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -1407,7 +1594,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 4,
+   "contents": 6,
    "maps": []
   },
   {
@@ -1627,7 +1814,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 2,
+   "contents": 3,
    "maps": []
   },
   {
@@ -1649,7 +1836,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 5,
+   "contents": 6,
    "maps": []
   },
   {
@@ -1682,7 +1869,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 3,
+   "contents": 5,
    "maps": []
   },
   {
@@ -1752,6 +1939,17 @@
    "maps": []
   },
   {
+   "id": "o_snowflake",
+   "slug": "snowflake",
+   "name": "Snowflake",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 2,
+   "maps": []
+  },
+  {
    "id": "o_stack-exchange-api",
    "slug": "stack-exchange-api",
    "name": "Stack Exchange API",
@@ -1760,6 +1958,17 @@
    "country": null,
    "people": 0,
    "contents": 9,
+   "maps": []
+  },
+  {
+   "id": "o_startbase",
+   "slug": "startbase",
+   "name": "Startbase",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -1858,7 +2067,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 19,
+   "contents": 24,
    "maps": []
   },
   {
@@ -1931,6 +2140,17 @@
    "id": "o_the-gtm-newsletter",
    "slug": "the-gtm-newsletter",
    "name": "The GTM Newsletter",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_the-motley-fool",
+   "slug": "the-motley-fool",
+   "name": "The Motley Fool",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -2115,6 +2335,17 @@
    "maps": []
   },
   {
+   "id": "o_workday",
+   "slug": "workday",
+   "name": "Workday",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 2,
+   "maps": []
+  },
+  {
    "id": "o_world-bank",
    "slug": "world-bank",
    "name": "World Bank",
@@ -2199,7 +2430,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 3,
    "maps": []
   },
   {

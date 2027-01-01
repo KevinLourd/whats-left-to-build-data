@@ -1,0 +1,28 @@
+{
+ "id": "c_e830aa723945",
+ "title": "Zoom income statement, same annual report",
+ "url": "https://www.sec.gov/Archives/edgar/data/1585521/000158552126000030/R5.htm",
+ "medium": "official",
+ "date": "2026-02-27",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_zoom",
+   "slug": "zoom",
+   "name": "Zoom"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "people-needed"
+ ],
+ "articles": []
+}

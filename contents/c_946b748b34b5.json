@@ -1,0 +1,28 @@
+{
+ "id": "c_946b748b34b5",
+ "title": "Harvey's Three Year Anniversary",
+ "url": "https://www.harvey.ai/en-US/blog/harveys-three-year-anniversary",
+ "medium": "company",
+ "date": "2025-08-04",
+ "host": "harvey.ai",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_harvey",
+   "slug": "harvey",
+   "name": "Harvey"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "people-needed"
+ ],
+ "articles": []
+}

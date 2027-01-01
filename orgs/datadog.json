@@ -1,0 +1,33 @@
+{
+ "id": "o_datadog",
+ "slug": "datadog",
+ "name": "Datadog",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_832f981a0af3",
+     "title": "Datadog annual report (Form 10-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm",
+     "medium": "official",
+     "date": "2026-02-18"
+    },
+    {
+     "id": "c_6c142e0c3955",
+     "title": "Datadog income statement, same annual report",
+     "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/R5.htm",
+     "medium": "official",
+     "date": "2026-02-18"
+    }
+   ]
+  }
+ ]
+}

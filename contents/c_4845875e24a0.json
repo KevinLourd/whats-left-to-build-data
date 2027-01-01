@@ -1,0 +1,28 @@
+{
+ "id": "c_4845875e24a0",
+ "title": "Zoom annual report (Form 10-K)",
+ "url": "https://www.sec.gov/Archives/edgar/data/1585521/000158552126000030/zm-20260131.htm",
+ "medium": "official",
+ "date": "2026-02-27",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_zoom",
+   "slug": "zoom",
+   "name": "Zoom"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "people-needed"
+ ],
+ "articles": []
+}

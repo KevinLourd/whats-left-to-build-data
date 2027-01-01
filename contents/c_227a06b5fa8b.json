@@ -1,0 +1,28 @@
+{
+ "id": "c_227a06b5fa8b",
+ "title": "Atlassian annual report (Form 10-K)",
+ "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/team-20260630.htm",
+ "medium": "official",
+ "date": "2026-08-14",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_atlassian",
+   "slug": "atlassian",
+   "name": "Atlassian"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "people-needed"
+ ],
+ "articles": []
+}

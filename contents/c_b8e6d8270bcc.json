@@ -1,0 +1,28 @@
+{
+ "id": "c_b8e6d8270bcc",
+ "title": "Okta annual report (Form 10-K)",
+ "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000020/okta-20260131.htm",
+ "medium": "official",
+ "date": "2026-03-05",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_okta",
+   "slug": "okta",
+   "name": "Okta"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "people-needed"
+ ],
+ "articles": []
+}

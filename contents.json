@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 396,
+ "count": 441,
  "contents": [
   {
    "id": "c_eb3bbaf1174c",
@@ -331,6 +331,14 @@
    "about": "Takuya Matsuyama, devas.life"
   },
   {
+   "id": "c_eafc82240d9e",
+   "title": "Perplexity crosses $1B run rate as Srinivas says revenue grew 4-5x while headcount rose 10-20% | Dealroom News",
+   "url": "https://dealroom.co/news/173438-perplexity-crosses-1b-annual-run-rate/",
+   "medium": "press",
+   "date": "2026-11-17",
+   "about": "Dealroom, dealroom.co"
+  },
+  {
    "id": "c_869c12ad7df2",
    "title": "Generative AI can empower entrepreneurs, but also entrap them",
    "url": "https://mitsloan.mit.edu/press/generative-ai-can-empower-entrepreneurs-also-entrap-them",
@@ -403,6 +411,22 @@
    "about": "ServiceNow, sec.gov"
   },
   {
+   "id": "c_c6c28b77df01",
+   "title": "5 Key Numbers From Anthropic's S-1 Filing | The Motley Fool",
+   "url": "https://www.fool.com/investing/2026/10/26/5-key-numbers-from-anthropic-s-s-1-filing/",
+   "medium": "press",
+   "date": "2026-10-26",
+   "about": "The Motley Fool, fool.com"
+  },
+  {
+   "id": "c_a90c34cbaa87",
+   "title": "Anthropic’s revenue per employee climbs to $6.6 million",
+   "url": "https://cryptobriefing.com/anthropic-revenue-per-employee-6-6-million/",
+   "medium": "press",
+   "date": "2026-10-26",
+   "about": "Crypto Briefing, cryptobriefing.com"
+  },
+  {
    "id": "c_b6897e945c44",
    "title": "Working with AI: Measuring the Applicability of Generative AI to Occupations",
    "url": "https://arxiv.org/abs/2507.07935",
@@ -419,12 +443,28 @@
    "about": "IBM, newsroom.ibm.com"
   },
   {
+   "id": "c_085ae603f96c",
+   "title": "Legora Raises $550 Million and Reaches a Valuation of $8.8 Billion | Startbase",
+   "url": "https://www.startbase.com/news/legora-sammelt-550-millionen-dollar-ein-und-erreicht-bewertung-von-88-milliarden-dollar/",
+   "medium": "press",
+   "date": "2026-10-21",
+   "about": "Startbase, startbase.com"
+  },
+  {
    "id": "c_d23a4c4cb1f2",
    "title": "Episode 855 | The Eight SaaS Moats that Still Work in the Age of AI",
    "url": "https://www.startupsfortherestofus.com/episodes/episode-855-the-eight-saas-moats-that-still-work-in-the-age-of-ai",
    "medium": "podcast",
    "date": "2026-10-20",
    "about": "Rob Walling, startupsfortherestofus.com"
+  },
+  {
+   "id": "c_9f7548a861a1",
+   "title": "Synthesia Revenue 2027: $113.2M Filed, $150M ARR, $4B Valuation",
+   "url": "https://www.companieshistory.com/?p=51858",
+   "medium": "press",
+   "date": "2026-10-17",
+   "about": "Companies History, companieshistory.com"
   },
   {
    "id": "c_34d0dee1ccee",
@@ -499,6 +539,38 @@
    "about": "DEV Community, dev.to"
   },
   {
+   "id": "c_8b5f9c73f57d",
+   "title": "ElevenLabs Reaches $22bn Valuation After Employee Tender",
+   "url": "https://elevenlabs.io/blog/tender-22bn",
+   "medium": "company",
+   "date": "2026-09-30",
+   "about": "ElevenLabs, elevenlabs.io"
+  },
+  {
+   "id": "c_d103d4c1f6a9",
+   "title": "Higgsfield Crosses $1B Annualized Revenue Run Rate Milestone",
+   "url": "https://higgsfield.ai/blog/higgsfield-1b-annualized-revenue-run-rate",
+   "medium": "company",
+   "date": "2026-09-29",
+   "about": "Higgsfield, higgsfield.ai"
+  },
+  {
+   "id": "c_37953951051f",
+   "title": "Burning $4M a month: Inside Higgsfield's dash to a $1B ARR | Dealroom News",
+   "url": "https://dealroom.co/news/talk-jszn8rFtxm4-burning-4m-a-month-inside-higgsfields-dash-to-a-1b-arr/",
+   "medium": "press",
+   "date": "2026-09-29",
+   "about": "Dealroom, dealroom.co"
+  },
+  {
+   "id": "c_128bc514045b",
+   "title": "ElevenLabs' CEO on margins, IPO timing, and telling customers they're talking to a bot | TechCrunch",
+   "url": "https://techcrunch.com/2026/09/24/twenty-minutes-with-the-ceo-of-elevenlabs-now-reportedly-valued-at-22-billion/",
+   "medium": "press",
+   "date": "2026-09-24",
+   "about": "TechCrunch, techcrunch.com"
+  },
+  {
    "id": "c_30b722c5b04f",
    "title": "Africa's start-ups are building on Chinese AI",
    "url": "https://techcentral.co.za/tcs-lexi-novitske-norrsken22-chinese-ai/286444/",
@@ -523,12 +595,28 @@
    "about": "Pieter Levels, levels.io"
   },
   {
+   "id": "c_449713697e77",
+   "title": "Intuit income statement, same annual report",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/R3.htm",
+   "medium": "official",
+   "date": "2026-09-09",
+   "about": "Intuit, sec.gov"
+  },
+  {
    "id": "c_2f24113986b6",
    "title": "Douyin overtakes WeChat in average time spent per user for the first time",
    "url": "https://technode.com/2026/09/09/douyin-overtakes-wechat-average-time-spent-per-user/",
    "medium": "press",
    "date": "2026-09-09",
    "about": "TechNode, technode.com"
+  },
+  {
+   "id": "c_2324c04ed2e4",
+   "title": "Intuit annual report (Form 10-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm",
+   "medium": "official",
+   "date": "2026-09-09",
+   "about": "Intuit, sec.gov"
   },
   {
    "id": "c_031eb2727742",
@@ -625,6 +713,22 @@
    "medium": "official",
    "date": "2026-08-17",
    "about": "Eurostat, ec.europa.eu"
+  },
+  {
+   "id": "c_c915238884c8",
+   "title": "Atlassian income statement, same annual report",
+   "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/R5.htm",
+   "medium": "official",
+   "date": "2026-08-14",
+   "about": "Atlassian, sec.gov"
+  },
+  {
+   "id": "c_227a06b5fa8b",
+   "title": "Atlassian annual report (Form 10-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/team-20260630.htm",
+   "medium": "official",
+   "date": "2026-08-14",
+   "about": "Atlassian, sec.gov"
   },
   {
    "id": "c_356f7bd0eefa",
@@ -771,12 +875,28 @@
    "about": "9to5Mac, reporting The New York Times and Sensor Tower, 9to5mac.com"
   },
   {
+   "id": "c_26aeb699332a",
+   "title": "Conversation with CHAI AI: $100M ARR, App Store Review, and what motivates AI research",
+   "url": "https://www.webull.com/news/15216962524750848",
+   "medium": "company",
+   "date": "2026-07-12",
+   "about": "Chai press release via PR Newswire, webull.com"
+  },
+  {
    "id": "c_7373b0ec8fdd",
    "title": "The value of software in a Fable world",
    "url": "https://justinjackson.ca/software-fable",
    "medium": "blog",
    "date": "2026-07-11",
    "about": "Justin Jackson, justinjackson.ca"
+  },
+  {
+   "id": "c_fbef032e6f8b",
+   "title": "The Builder’s Economy: 10 Metrics from ICONIQ’s Newest 2026 State of AI Report | SaaStrAI",
+   "url": "https://saastr.com/the-builders-economy-10-metrics-from-iconiqs-newest-2026-state-of-ai-report",
+   "medium": "blog",
+   "date": "2026-07-10",
+   "about": "SaaStr, saastr.com"
   },
   {
    "id": "c_3f7b7495f81e",
@@ -841,6 +961,14 @@
    "medium": "substack",
    "date": "2026-06-18",
    "about": "Elena Verna, elenaverna.com"
+  },
+  {
+   "id": "c_650301e4da60",
+   "title": "What's a good SaaS gross margin? (2026 benchmarks)",
+   "url": "https://www.getaleph.com/answers/saas-gross-margin-2026",
+   "medium": "blog",
+   "date": "2026-06-17",
+   "about": "Aleph, getaleph.com"
   },
   {
    "id": "c_e12724fda620",
@@ -1163,6 +1291,22 @@
    "about": "Variety, variety.com"
   },
   {
+   "id": "c_f1e16cfbc7b2",
+   "title": "Snowflake income statement, same annual report",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/R5.htm",
+   "medium": "official",
+   "date": "2026-03-20",
+   "about": "Snowflake, sec.gov"
+  },
+  {
+   "id": "c_68c9e72773f9",
+   "title": "Snowflake annual report (Form 10-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/snow-20260131.htm",
+   "medium": "official",
+   "date": "2026-03-20",
+   "about": "Snowflake, sec.gov"
+  },
+  {
    "id": "c_59b752eadc04",
    "title": "The bespoke software revolution? I'm not buying it.",
    "url": "https://world.hey.com/jason/the-bespoke-software-revolution-i-m-not-buying-it-4bfad9ec",
@@ -1185,6 +1329,14 @@
    "medium": "blog",
    "date": "2026-03-13",
    "about": "Arvid Kahl, thebootstrappedfounder.com"
+  },
+  {
+   "id": "c_5d01ad12cb14",
+   "title": "Lovable says it added $100M in revenue last month alone, with just 146 employees | TechCrunch",
+   "url": "https://techcrunch.com/2026/03/11/lovable-says-it-added-100m-in-revenue-last-month-alone-with-just-146-employees/",
+   "medium": "press",
+   "date": "2026-03-11",
+   "about": "TechCrunch, techcrunch.com"
   },
   {
    "id": "c_f281eddacb30",
@@ -1211,12 +1363,44 @@
    "about": "Julien Bek, tbpn-digest.vercel.app"
   },
   {
+   "id": "c_bb68710f152f",
+   "title": "Workday income statement, same annual report",
+   "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/R5.htm",
+   "medium": "official",
+   "date": "2026-03-06",
+   "about": "Workday, sec.gov"
+  },
+  {
+   "id": "c_9fc653de447a",
+   "title": "Workday annual report (Form 10-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/wday-20260131.htm",
+   "medium": "official",
+   "date": "2026-03-06",
+   "about": "Workday, sec.gov"
+  },
+  {
+   "id": "c_f236ce44ce86",
+   "title": "Okta income statement, same annual report",
+   "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000020/R5.htm",
+   "medium": "official",
+   "date": "2026-03-05",
+   "about": "Okta, sec.gov"
+  },
+  {
    "id": "c_c44fb352395e",
    "title": "Beyond vibe coding: crossing the chasm to enterprise-grade AI apps",
    "url": "https://www.dawncapital.com/content-hub/beyond-vibe-coding-crossing-the-chasm-to-enterprise-grade-ai-apps",
    "medium": "blog",
    "date": "2026-03-05",
    "about": "Shamillah Bankiya, dawncapital.com"
+  },
+  {
+   "id": "c_b8e6d8270bcc",
+   "title": "Okta annual report (Form 10-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000020/okta-20260131.htm",
+   "medium": "official",
+   "date": "2026-03-05",
+   "about": "Okta, sec.gov"
   },
   {
    "id": "c_b460cfe39b58",
@@ -1259,6 +1443,14 @@
    "about": "Melissa Kwan, melissakwan.com"
   },
   {
+   "id": "c_ab5849bb56c9",
+   "title": "Salesforce annual report (Form 10-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm",
+   "medium": "official",
+   "date": "2026-03-02",
+   "about": "Salesforce, sec.gov"
+  },
+  {
    "id": "c_807c00528eca",
    "title": "Salesforce income statement, same annual report",
    "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/R5.htm",
@@ -1275,12 +1467,28 @@
    "about": "Ashu Garg, foundationcapital.com"
   },
   {
+   "id": "c_e830aa723945",
+   "title": "Zoom income statement, same annual report",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585521/000158552126000030/R5.htm",
+   "medium": "official",
+   "date": "2026-02-27",
+   "about": "Zoom, sec.gov"
+  },
+  {
    "id": "c_610f78e2c710",
    "title": "AI Killed My SaaS",
    "url": "https://writing.pointnine.com/p/ai-killed-my-saas",
    "medium": "substack",
    "date": "2026-02-27",
    "about": "Christoph Janz, writing.pointnine.com"
+  },
+  {
+   "id": "c_4845875e24a0",
+   "title": "Zoom annual report (Form 10-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585521/000158552126000030/zm-20260131.htm",
+   "medium": "official",
+   "date": "2026-02-27",
+   "about": "Zoom, sec.gov"
   },
   {
    "id": "c_4e868ee16988",
@@ -1297,6 +1505,38 @@
    "medium": "company",
    "date": "2026-02-25",
    "about": "Nvidia, nvidianews.nvidia.com"
+  },
+  {
+   "id": "c_dcea0cc3fdc6",
+   "title": "Dropbox income statement, same annual report",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000008/R5.htm",
+   "medium": "official",
+   "date": "2026-02-20",
+   "about": "Dropbox, sec.gov"
+  },
+  {
+   "id": "c_86e048c14a39",
+   "title": "Dropbox annual report (Form 10-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000008/dbx-20251231.htm",
+   "medium": "official",
+   "date": "2026-02-20",
+   "about": "Dropbox, sec.gov"
+  },
+  {
+   "id": "c_832f981a0af3",
+   "title": "Datadog annual report (Form 10-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm",
+   "medium": "official",
+   "date": "2026-02-18",
+   "about": "Datadog, sec.gov"
+  },
+  {
+   "id": "c_6c142e0c3955",
+   "title": "Datadog income statement, same annual report",
+   "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/R5.htm",
+   "medium": "official",
+   "date": "2026-02-18",
+   "about": "Datadog, sec.gov"
   },
   {
    "id": "c_66ac31d272e2",
@@ -1361,6 +1601,22 @@
    "medium": "official",
    "date": "2026-02-12",
    "about": "Elena Simintzi, kenan-flagler.unc.edu"
+  },
+  {
+   "id": "c_81060ad5367d",
+   "title": "HubSpot annual report (Form 10-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526046646/hubs-20251231.htm",
+   "medium": "official",
+   "date": "2026-02-11",
+   "about": "HubSpot, sec.gov"
+  },
+  {
+   "id": "c_54d5641eea90",
+   "title": "HubSpot income statement, same annual report",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526046646/R4.htm",
+   "medium": "official",
+   "date": "2026-02-11",
+   "about": "HubSpot, sec.gov"
   },
   {
    "id": "c_8d90a9f9e598",
@@ -1451,6 +1707,22 @@
    "about": "TechCrunch, techcrunch.com"
   },
   {
+   "id": "c_df11b98ad34e",
+   "title": "ServiceNow income statement, same annual report",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/R5.htm",
+   "medium": "official",
+   "date": "2026-01-29",
+   "about": "ServiceNow, sec.gov"
+  },
+  {
+   "id": "c_9d5c68573aef",
+   "title": "ServiceNow annual report (Form 10-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm",
+   "medium": "official",
+   "date": "2026-01-29",
+   "about": "ServiceNow, sec.gov"
+  },
+  {
    "id": "c_6e28e377fb9b",
    "title": "ServiceNow Reports Fourth Quarter and Full-Year 2025 Financial Results",
    "url": "https://investor.servicenow.com/news/news-details/2026/ServiceNow-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results-Board-of-Directors-Authorizes-Additional-5B-for-Share-Repurchase-Program/default.aspx",
@@ -1467,12 +1739,36 @@
    "about": "Ethan Mollick, oneusefulthing.org"
   },
   {
+   "id": "c_3ca2407f0a16",
+   "title": "Synthesia hits $4B valuation, lets employees cash out | TechCrunch",
+   "url": "https://techcrunch.com/2026/01/26/synthesia-hits-4b-valuation-lets-employees-cash-in",
+   "medium": "press",
+   "date": "2026-01-26",
+   "about": "TechCrunch, techcrunch.com"
+  },
+  {
    "id": "c_cd4b7d934934",
    "title": "Netflix Tops 325 Million Subscribers",
    "url": "https://au.variety.com/2026/tv/news/netflix-q4-2025-financial-earnings-subscribers-32133",
    "medium": "press",
    "date": "2026-01-21",
    "about": "Variety, au.variety.com"
+  },
+  {
+   "id": "c_bffa3c84b0d9",
+   "title": "Adobe income statement, same annual report",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/R5.htm",
+   "medium": "official",
+   "date": "2026-01-15",
+   "about": "Adobe, sec.gov"
+  },
+  {
+   "id": "c_60dc3672f757",
+   "title": "Adobe annual report (Form 10-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "medium": "official",
+   "date": "2026-01-15",
+   "about": "Adobe, sec.gov"
   },
   {
    "id": "c_6f2a2dc7d28a",
@@ -1547,6 +1843,14 @@
    "about": "Fox Business, foxbusiness.com"
   },
   {
+   "id": "c_c26c5265e438",
+   "title": "Manus Update: $100M ARR, $125M revenue run-rate",
+   "url": "https://manus.im/blog/manus-100m-arr",
+   "medium": "company",
+   "date": "2025-12-17",
+   "about": "Manus, manus.im"
+  },
+  {
    "id": "c_21af1d47e886",
    "title": "Vibe Coding Won’t Kill SaaS",
    "url": "https://thebootstrappedfounder.com/vibe-coding-wont-kill-saas/",
@@ -1587,6 +1891,14 @@
    "about": "Pew Research Center, pewresearch.org"
   },
   {
+   "id": "c_4d012ef20cb8",
+   "title": "Glean Surpasses $200M in ARR for Enterprise AI, Doubling Revenue in Nine Months | Glean Press",
+   "url": "https://www.glean.com/press/glean-surpasses-200m-in-arr-for-enterprise-ai-doubling-revenue-in-nine-months",
+   "medium": "company",
+   "date": "2025-12-08",
+   "about": "Glean, glean.com"
+  },
+  {
    "id": "c_49f2277eee09",
    "title": "Techstars portfolio, archived page",
    "url": "https://web.archive.org/web/20251201061935/https://www.techstars.com/portfolio",
@@ -1619,6 +1931,22 @@
    "about": "US District Court, District of Columbia, excerpt by the University of Chicago, picker.uchicago.edu"
   },
   {
+   "id": "c_ad339dd161ae",
+   "title": "Past, Present, and Future · Cursor",
+   "url": "https://cursor.com/blog/series-d",
+   "medium": "company",
+   "date": "2025-11-13",
+   "about": "Cursor, cursor.com"
+  },
+  {
+   "id": "c_aca6e095ebcf",
+   "title": "AI PowerPoint-killer Gamma hits $2.1B valuation, $100M ARR, founder says  | TechCrunch",
+   "url": "https://techcrunch.com/?p=3066533",
+   "medium": "press",
+   "date": "2025-11-10",
+   "about": "TechCrunch, techcrunch.com"
+  },
+  {
    "id": "c_a31444b60a8f",
    "title": "Nvidia hits $5 trillion valuation",
    "url": "https://www.semafor.com/article/10/29/2025/nvidia-hits-5-trillion-valuation",
@@ -1641,6 +1969,14 @@
    "medium": "report",
    "date": "2025-10-28",
    "about": "Nithin Kaimal, bvp.com"
+  },
+  {
+   "id": "c_64ec0df3eb4b",
+   "title": "After nine years of grinding, Replit finally found its market. Can it keep it? | TechCrunch",
+   "url": "https://techcrunch.com/2025/10/02/after-nine-years-of-grinding-replit-finally-found-its-market-can-it-keep-it",
+   "medium": "press",
+   "date": "2025-10-03",
+   "about": "TechCrunch, techcrunch.com"
   },
   {
    "id": "c_f0400d6f3e41",
@@ -1675,6 +2011,14 @@
    "about": "Nathan Benaich, feeds.buzzsprout.com"
   },
   {
+   "id": "c_946b748b34b5",
+   "title": "Harvey's Three Year Anniversary",
+   "url": "https://www.harvey.ai/en-US/blog/harveys-three-year-anniversary",
+   "medium": "company",
+   "date": "2025-08-04",
+   "about": "Harvey, harvey.ai"
+  },
+  {
    "id": "c_37448bf9115a",
    "title": "Services are the next software: Why the AI revolution will look different than you think",
    "url": "https://www.calcalistech.com/ctechnews/article/s1g5bt2vgg",
@@ -1689,6 +2033,14 @@
    "medium": "substack",
    "date": "2025-08-01",
    "about": "Elena Verna, elenaverna.com"
+  },
+  {
+   "id": "c_40e0502c6a42",
+   "title": "The State of AI 2025 | Bessemer Venture Partners",
+   "url": "https://www.bvp.com/atlas/the-state-of-ai-2025",
+   "medium": "report",
+   "date": "2025-08",
+   "about": "Bessemer Venture Partners, bvp.com"
   },
   {
    "id": "c_bbdf08ab9cfe",
@@ -3137,6 +3489,14 @@
    "medium": "report",
    "date": null,
    "about": "Sacra, sacra.com"
+  },
+  {
+   "id": "c_159c3ae1cf6f",
+   "title": "Anthropic Files Its S-1, LessWrong",
+   "url": "https://lesswrong.com/posts/dbdz6zb6qjaq6yHKs/anthropic-files-its-s-1",
+   "medium": "blog",
+   "date": null,
+   "about": "LessWrong, lesswrong.com"
   },
   {
    "id": "c_140d0a6f9f9b",

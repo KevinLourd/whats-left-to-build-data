@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 3,
+ "count": 4,
  "maps": [
   {
    "id": "left-for-humans",
@@ -17,6 +17,14 @@
    "answer": "Outside offshore centres, Estonia leads with 26.8 new companies per 1,000 working-age people in 2024, against 19.2 in the United Kingdom, 6.82 in France and 0.18 in India.",
    "dataDate": "2024-12-31",
    "sources": 12
+  },
+  {
+   "id": "people-needed",
+   "title": "How few people does it take?",
+   "question": "How few people does it take?",
+   "answer": "The median young AI company here brings in about $1.4M a year per employee, against $496K at the median listed software company.",
+   "dataDate": "2026-12-29",
+   "sources": 46
   },
   {
    "id": "where-they-stand",

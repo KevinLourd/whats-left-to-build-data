@@ -1,0 +1,28 @@
+{
+ "id": "c_9d5c68573aef",
+ "title": "ServiceNow annual report (Form 10-K)",
+ "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm",
+ "medium": "official",
+ "date": "2026-01-29",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_servicenow",
+   "slug": "servicenow",
+   "name": "ServiceNow"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "people-needed"
+ ],
+ "articles": []
+}

@@ -1,0 +1,28 @@
+{
+ "id": "c_ad339dd161ae",
+ "title": "Past, Present, and Future · Cursor",
+ "url": "https://cursor.com/blog/series-d",
+ "medium": "company",
+ "date": "2025-11-13",
+ "host": "cursor.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_cursor",
+   "slug": "cursor",
+   "name": "Cursor"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "people-needed"
+ ],
+ "articles": []
+}

@@ -1,0 +1,604 @@
+{
+ "id": "people-needed",
+ "title": "How few people does it take?",
+ "question": "How few people does it take?",
+ "answer": "The median young AI company here brings in about $1.4M a year per employee, against $496K at the median listed software company.",
+ "dataDate": "2026-12-29",
+ "unit": "US dollars of yearly revenue per employee",
+ "method": "Each bar is yearly revenue divided by employees, computed here for every company. For the listed software companies, both figures come from the last annual report. For the young AI companies, revenue is a recent month or quarter stretched to twelve months, and the headcount was stated within six months of it by the company, its leaders or press that names its source. Anthropic is the exception: its figure is twelve months of real revenue to 30 September 2026. A stretched month sits above reported revenue when a company grows fast, and monthly customers can leave. Many figures of young companies are minimums, given without an audit. Contractors and outsourced staff are left out on both sides. Part of the revenue of AI companies goes straight to model and cloud providers, so profit per employee is a different question. Companies with striking numbers are the ones that publish them: the AI group shows what is possible.",
+ "leftOut": [
+  "OpenAI: its revenue and headcount both come from press reports citing unnamed people.",
+  "Midjourney: revenue and headcount come from outside estimates that conflict (from 11 to 173 people) and carry no matching dates.",
+  "Perplexity: run rate of $1 billion stated in November 2026, but no headcount from the company, and outside counts conflict.",
+  "Cognition: run rate of $492 million stated in May 2026, no headcount stated by the company.",
+  "HeyGen: $200 million stated in June 2026, but only its own revenue per employee ratio, no headcount.",
+  "Sierra: more than $400 million stated in October 2026, headcounts are outside estimates only.",
+  "Mistral AI: run rate above $400 million stated in February 2026, headcounts are outside estimates that conflict.",
+  "Mercor: publishes gross revenue before paying its contractors, a different definition.",
+  "OpenEvidence and Genspark: revenue found only as outside estimates.",
+  "Turbopuffer: the $100 million with 37 employees is a target for the year, not a figure reached."
+ ],
+ "context": [
+  {
+   "text": "Anthropic employed about 5,300 people at the end of September 2026 and brought in $35 billion over twelve months, 84% of the $41.5 billion of Salesforce, which has 83,334 people, 16 times more.",
+   "source": "https://cryptobriefing.com/anthropic-revenue-per-employee-6-6-million/"
+  },
+  {
+   "text": "Being an AI company is no guarantee: Legora and Glean each have about 1,000 people and bring in about $200K per person.",
+   "source": "https://www.startbase.com/news/legora-sammelt-550-millionen-dollar-ein-und-erreicht-bewertung-von-88-milliarden-dollar/"
+  },
+  {
+   "text": "AI products of surveyed software companies kept 45% of revenue as gross margin in 2025, with 53% projected for 2026 (ICONIQ survey, reported by SaaStr).",
+   "source": "https://saastr.com/the-builders-economy-10-metrics-from-iconiqs-newest-2026-state-of-ai-report"
+  },
+  {
+   "text": "Software companies kept a median 80% of software revenue as gross margin in 2025.",
+   "source": "https://www.getaleph.com/answers/saas-gross-margin-2026"
+  },
+  {
+   "text": "The fastest growing AI startups surveyed by Bessemer averaged about 25% gross margin.",
+   "source": "https://www.bvp.com/atlas/the-state-of-ai-2025"
+  },
+  {
+   "text": "Steadier AI startups in the same Bessemer study averaged about 60% gross margin and about $164K of recurring revenue per full-time employee in their first year.",
+   "source": "https://www.bvp.com/atlas/the-state-of-ai-2025"
+  },
+  {
+   "text": "Perplexity, which pays other labs for part of its models, put its gross margin at about 56%, according to its chief executive.",
+   "source": "https://dealroom.co/news/173438-perplexity-crosses-1b-annual-run-rate/"
+  },
+  {
+   "text": "A counterexample: Anthropic, which makes its own models, shows an 85% gross margin for the first half of 2026 on the cost of revenue in its IPO filing, as computed by The Motley Fool.",
+   "source": "https://www.fool.com/investing/2026/10/26/5-key-numbers-from-anthropic-s-s-1-filing/"
+  }
+ ],
+ "drawing": {
+  "kind": "bars",
+  "groups": [
+   {
+    "name": "Young AI companies",
+    "rows": [
+     {
+      "label": "Chai",
+      "value": 6666667,
+      "shown": "$6.7M",
+      "note": "15 people, yearly pace of $100 million, 2026.",
+      "source": "https://www.webull.com/news/15216962524750848"
+     },
+     {
+      "label": "Anthropic",
+      "value": 6603774,
+      "shown": "$6.6M",
+      "note": "5,300 people, revenue of $35.0 billion, 2026.",
+      "source": "https://lesswrong.com/posts/dbdz6zb6qjaq6yHKs/anthropic-files-its-s-1"
+     },
+     {
+      "label": "Cursor",
+      "value": 3333333,
+      "shown": "$3.3M",
+      "note": "300 people, yearly pace of $1.0 billion, 2025.",
+      "source": "https://cursor.com/blog/series-d"
+     },
+     {
+      "label": "Lovable",
+      "value": 2739726,
+      "shown": "$2.7M",
+      "note": "146 people, yearly pace of $400 million, 2026.",
+      "source": "https://techcrunch.com/2026/03/11/lovable-says-it-added-100m-in-revenue-last-month-alone-with-just-146-employees/"
+     },
+     {
+      "label": "Higgsfield",
+      "value": 2500000,
+      "shown": "$2.5M",
+      "note": "400 people, yearly pace of $1.0 billion, 2026.",
+      "source": "https://higgsfield.ai/blog/higgsfield-1b-annualized-revenue-run-rate"
+     },
+     {
+      "label": "Gamma",
+      "value": 2000000,
+      "shown": "$2.0M",
+      "note": "50 people, yearly pace of $100 million, 2025.",
+      "source": "https://techcrunch.com/?p=3066533"
+     },
+     {
+      "label": "Replit",
+      "value": 1363636,
+      "shown": "$1.4M",
+      "note": "110 people, yearly pace of $150 million, 2025.",
+      "source": "https://techcrunch.com/2025/10/02/after-nine-years-of-grinding-replit-finally-found-its-market-can-it-keep-it"
+     },
+     {
+      "label": "Manus",
+      "value": 1190476,
+      "shown": "$1.2M",
+      "note": "105 people, yearly pace of $125 million, 2025.",
+      "source": "https://manus.im/blog/manus-100m-arr"
+     },
+     {
+      "label": "ElevenLabs",
+      "value": 750000,
+      "shown": "$750K",
+      "note": "800 people, yearly pace of $600 million, 2026.",
+      "source": "https://techcrunch.com/2026/09/24/twenty-minutes-with-the-ceo-of-elevenlabs-now-reportedly-valued-at-22-billion/"
+     },
+     {
+      "label": "Synthesia",
+      "value": 300000,
+      "shown": "$300K",
+      "note": "500 people, yearly pace of $150 million, 2026.",
+      "source": "https://www.companieshistory.com/?p=51858"
+     },
+     {
+      "label": "Harvey",
+      "value": 285714,
+      "shown": "$286K",
+      "note": "350 people, yearly pace of $100 million, 2025.",
+      "source": "https://www.harvey.ai/en-US/blog/harveys-three-year-anniversary"
+     },
+     {
+      "label": "Legora",
+      "value": 200000,
+      "shown": "$200K",
+      "note": "1,000 people, yearly pace of $200 million, 2026.",
+      "source": "https://www.startbase.com/news/legora-sammelt-550-millionen-dollar-ein-und-erreicht-bewertung-von-88-milliarden-dollar/"
+     },
+     {
+      "label": "Glean",
+      "value": 200000,
+      "shown": "$200K",
+      "note": "1,000 people, yearly pace of $200 million, 2025.",
+      "source": "https://www.glean.com/press/glean-surpasses-200m-in-arr-for-enterprise-ai-doubling-revenue-in-nine-months"
+     }
+    ]
+   },
+   {
+    "name": "Listed software companies",
+    "rows": [
+     {
+      "label": "Dropbox",
+      "value": 1193090,
+      "shown": "$1.2M",
+      "note": "2,113 people, revenue of $2.5 billion, 2025.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000008/R5.htm"
+     },
+     {
+      "label": "Intuit",
+      "value": 1153118,
+      "shown": "$1.2M",
+      "note": "18,600 people, revenue of $21.4 billion, 2026.",
+      "source": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/R3.htm"
+     },
+     {
+      "label": "Adobe",
+      "value": 757940,
+      "shown": "$758K",
+      "note": "31,360 people, revenue of $23.8 billion, 2025.",
+      "source": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/R5.htm"
+     },
+     {
+      "label": "Zoom",
+      "value": 654580,
+      "shown": "$655K",
+      "note": "7,438 people, revenue of $4.9 billion, 2026.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1585521/000158552126000030/R5.htm"
+     },
+     {
+      "label": "Snowflake",
+      "value": 516992,
+      "shown": "$517K",
+      "note": "9,060 people, revenue of $4.7 billion, 2026.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/R5.htm"
+     },
+     {
+      "label": "Salesforce",
+      "value": 498296,
+      "shown": "$498K",
+      "note": "83,334 people, revenue of $41.5 billion, 2026.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/R5.htm"
+     },
+     {
+      "label": "Atlassian",
+      "value": 494121,
+      "shown": "$494K",
+      "note": "13,301 people, revenue of $6.6 billion, 2026.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/R5.htm"
+     },
+     {
+      "label": "Okta",
+      "value": 458530,
+      "shown": "$459K",
+      "note": "6,366 people, revenue of $2.9 billion, 2026.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000020/R5.htm"
+     },
+     {
+      "label": "ServiceNow",
+      "value": 454929,
+      "shown": "$455K",
+      "note": "29,187 people, revenue of $13.3 billion, 2025.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/R5.htm"
+     },
+     {
+      "label": "Workday",
+      "value": 454857,
+      "shown": "$455K",
+      "note": "21,000 people, revenue of $9.6 billion, 2026.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/R5.htm"
+     },
+     {
+      "label": "Datadog",
+      "value": 423106,
+      "shown": "$423K",
+      "note": "8,100 people, revenue of $3.4 billion, 2025.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/R5.htm"
+     },
+     {
+      "label": "HubSpot",
+      "value": 352541,
+      "shown": "$353K",
+      "note": "8,882 people, revenue of $3.1 billion, 2025.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526046646/R4.htm"
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 24,
+   "contents": [
+    {
+     "id": "c_449713697e77",
+     "title": "Intuit income statement, same annual report",
+     "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/R3.htm",
+     "medium": "official",
+     "date": "2026-09-09"
+    },
+    {
+     "id": "c_2324c04ed2e4",
+     "title": "Intuit annual report (Form 10-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm",
+     "medium": "official",
+     "date": "2026-09-09"
+    },
+    {
+     "id": "c_c915238884c8",
+     "title": "Atlassian income statement, same annual report",
+     "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/R5.htm",
+     "medium": "official",
+     "date": "2026-08-14"
+    },
+    {
+     "id": "c_227a06b5fa8b",
+     "title": "Atlassian annual report (Form 10-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000036/team-20260630.htm",
+     "medium": "official",
+     "date": "2026-08-14"
+    },
+    {
+     "id": "c_f1e16cfbc7b2",
+     "title": "Snowflake income statement, same annual report",
+     "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/R5.htm",
+     "medium": "official",
+     "date": "2026-03-20"
+    },
+    {
+     "id": "c_68c9e72773f9",
+     "title": "Snowflake annual report (Form 10-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/snow-20260131.htm",
+     "medium": "official",
+     "date": "2026-03-20"
+    },
+    {
+     "id": "c_bb68710f152f",
+     "title": "Workday income statement, same annual report",
+     "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/R5.htm",
+     "medium": "official",
+     "date": "2026-03-06"
+    },
+    {
+     "id": "c_9fc653de447a",
+     "title": "Workday annual report (Form 10-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/wday-20260131.htm",
+     "medium": "official",
+     "date": "2026-03-06"
+    },
+    {
+     "id": "c_f236ce44ce86",
+     "title": "Okta income statement, same annual report",
+     "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000020/R5.htm",
+     "medium": "official",
+     "date": "2026-03-05"
+    },
+    {
+     "id": "c_b8e6d8270bcc",
+     "title": "Okta annual report (Form 10-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000020/okta-20260131.htm",
+     "medium": "official",
+     "date": "2026-03-05"
+    },
+    {
+     "id": "c_ab5849bb56c9",
+     "title": "Salesforce annual report (Form 10-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm",
+     "medium": "official",
+     "date": "2026-03-02"
+    },
+    {
+     "id": "c_807c00528eca",
+     "title": "Salesforce income statement, same annual report",
+     "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/R5.htm",
+     "medium": "official",
+     "date": "2026-03-02"
+    },
+    {
+     "id": "c_e830aa723945",
+     "title": "Zoom income statement, same annual report",
+     "url": "https://www.sec.gov/Archives/edgar/data/1585521/000158552126000030/R5.htm",
+     "medium": "official",
+     "date": "2026-02-27"
+    },
+    {
+     "id": "c_4845875e24a0",
+     "title": "Zoom annual report (Form 10-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1585521/000158552126000030/zm-20260131.htm",
+     "medium": "official",
+     "date": "2026-02-27"
+    },
+    {
+     "id": "c_dcea0cc3fdc6",
+     "title": "Dropbox income statement, same annual report",
+     "url": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000008/R5.htm",
+     "medium": "official",
+     "date": "2026-02-20"
+    },
+    {
+     "id": "c_86e048c14a39",
+     "title": "Dropbox annual report (Form 10-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000008/dbx-20251231.htm",
+     "medium": "official",
+     "date": "2026-02-20"
+    },
+    {
+     "id": "c_832f981a0af3",
+     "title": "Datadog annual report (Form 10-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm",
+     "medium": "official",
+     "date": "2026-02-18"
+    },
+    {
+     "id": "c_6c142e0c3955",
+     "title": "Datadog income statement, same annual report",
+     "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/R5.htm",
+     "medium": "official",
+     "date": "2026-02-18"
+    },
+    {
+     "id": "c_81060ad5367d",
+     "title": "HubSpot annual report (Form 10-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526046646/hubs-20251231.htm",
+     "medium": "official",
+     "date": "2026-02-11"
+    },
+    {
+     "id": "c_54d5641eea90",
+     "title": "HubSpot income statement, same annual report",
+     "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526046646/R4.htm",
+     "medium": "official",
+     "date": "2026-02-11"
+    },
+    {
+     "id": "c_df11b98ad34e",
+     "title": "ServiceNow income statement, same annual report",
+     "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/R5.htm",
+     "medium": "official",
+     "date": "2026-01-29"
+    },
+    {
+     "id": "c_9d5c68573aef",
+     "title": "ServiceNow annual report (Form 10-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm",
+     "medium": "official",
+     "date": "2026-01-29"
+    },
+    {
+     "id": "c_bffa3c84b0d9",
+     "title": "Adobe income statement, same annual report",
+     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/R5.htm",
+     "medium": "official",
+     "date": "2026-01-15"
+    },
+    {
+     "id": "c_60dc3672f757",
+     "title": "Adobe annual report (Form 10-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+     "medium": "official",
+     "date": "2026-01-15"
+    }
+   ]
+  },
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 11,
+   "contents": [
+    {
+     "id": "c_eafc82240d9e",
+     "title": "Perplexity crosses $1B run rate as Srinivas says revenue grew 4-5x while headcount rose 10-20% | Dealroom News",
+     "url": "https://dealroom.co/news/173438-perplexity-crosses-1b-annual-run-rate/",
+     "medium": "press",
+     "date": "2026-11-17"
+    },
+    {
+     "id": "c_c6c28b77df01",
+     "title": "5 Key Numbers From Anthropic's S-1 Filing | The Motley Fool",
+     "url": "https://www.fool.com/investing/2026/10/26/5-key-numbers-from-anthropic-s-s-1-filing/",
+     "medium": "press",
+     "date": "2026-10-26"
+    },
+    {
+     "id": "c_a90c34cbaa87",
+     "title": "Anthropic’s revenue per employee climbs to $6.6 million",
+     "url": "https://cryptobriefing.com/anthropic-revenue-per-employee-6-6-million/",
+     "medium": "press",
+     "date": "2026-10-26"
+    },
+    {
+     "id": "c_085ae603f96c",
+     "title": "Legora Raises $550 Million and Reaches a Valuation of $8.8 Billion | Startbase",
+     "url": "https://www.startbase.com/news/legora-sammelt-550-millionen-dollar-ein-und-erreicht-bewertung-von-88-milliarden-dollar/",
+     "medium": "press",
+     "date": "2026-10-21"
+    },
+    {
+     "id": "c_9f7548a861a1",
+     "title": "Synthesia Revenue 2027: $113.2M Filed, $150M ARR, $4B Valuation",
+     "url": "https://www.companieshistory.com/?p=51858",
+     "medium": "press",
+     "date": "2026-10-17"
+    },
+    {
+     "id": "c_37953951051f",
+     "title": "Burning $4M a month: Inside Higgsfield's dash to a $1B ARR | Dealroom News",
+     "url": "https://dealroom.co/news/talk-jszn8rFtxm4-burning-4m-a-month-inside-higgsfields-dash-to-a-1b-arr/",
+     "medium": "press",
+     "date": "2026-09-29"
+    },
+    {
+     "id": "c_128bc514045b",
+     "title": "ElevenLabs' CEO on margins, IPO timing, and telling customers they're talking to a bot | TechCrunch",
+     "url": "https://techcrunch.com/2026/09/24/twenty-minutes-with-the-ceo-of-elevenlabs-now-reportedly-valued-at-22-billion/",
+     "medium": "press",
+     "date": "2026-09-24"
+    },
+    {
+     "id": "c_5d01ad12cb14",
+     "title": "Lovable says it added $100M in revenue last month alone, with just 146 employees | TechCrunch",
+     "url": "https://techcrunch.com/2026/03/11/lovable-says-it-added-100m-in-revenue-last-month-alone-with-just-146-employees/",
+     "medium": "press",
+     "date": "2026-03-11"
+    },
+    {
+     "id": "c_3ca2407f0a16",
+     "title": "Synthesia hits $4B valuation, lets employees cash out | TechCrunch",
+     "url": "https://techcrunch.com/2026/01/26/synthesia-hits-4b-valuation-lets-employees-cash-in",
+     "medium": "press",
+     "date": "2026-01-26"
+    },
+    {
+     "id": "c_aca6e095ebcf",
+     "title": "AI PowerPoint-killer Gamma hits $2.1B valuation, $100M ARR, founder says  | TechCrunch",
+     "url": "https://techcrunch.com/?p=3066533",
+     "medium": "press",
+     "date": "2025-11-10"
+    },
+    {
+     "id": "c_64ec0df3eb4b",
+     "title": "After nine years of grinding, Replit finally found its market. Can it keep it? | TechCrunch",
+     "url": "https://techcrunch.com/2025/10/02/after-nine-years-of-grinding-replit-finally-found-its-market-can-it-keep-it",
+     "medium": "press",
+     "date": "2025-10-03"
+    }
+   ]
+  },
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 7,
+   "contents": [
+    {
+     "id": "c_8b5f9c73f57d",
+     "title": "ElevenLabs Reaches $22bn Valuation After Employee Tender",
+     "url": "https://elevenlabs.io/blog/tender-22bn",
+     "medium": "company",
+     "date": "2026-09-30"
+    },
+    {
+     "id": "c_d103d4c1f6a9",
+     "title": "Higgsfield Crosses $1B Annualized Revenue Run Rate Milestone",
+     "url": "https://higgsfield.ai/blog/higgsfield-1b-annualized-revenue-run-rate",
+     "medium": "company",
+     "date": "2026-09-29"
+    },
+    {
+     "id": "c_26aeb699332a",
+     "title": "Conversation with CHAI AI: $100M ARR, App Store Review, and what motivates AI research",
+     "url": "https://www.webull.com/news/15216962524750848",
+     "medium": "company",
+     "date": "2026-07-12"
+    },
+    {
+     "id": "c_c26c5265e438",
+     "title": "Manus Update: $100M ARR, $125M revenue run-rate",
+     "url": "https://manus.im/blog/manus-100m-arr",
+     "medium": "company",
+     "date": "2025-12-17"
+    },
+    {
+     "id": "c_4d012ef20cb8",
+     "title": "Glean Surpasses $200M in ARR for Enterprise AI, Doubling Revenue in Nine Months | Glean Press",
+     "url": "https://www.glean.com/press/glean-surpasses-200m-in-arr-for-enterprise-ai-doubling-revenue-in-nine-months",
+     "medium": "company",
+     "date": "2025-12-08"
+    },
+    {
+     "id": "c_ad339dd161ae",
+     "title": "Past, Present, and Future · Cursor",
+     "url": "https://cursor.com/blog/series-d",
+     "medium": "company",
+     "date": "2025-11-13"
+    },
+    {
+     "id": "c_946b748b34b5",
+     "title": "Harvey's Three Year Anniversary",
+     "url": "https://www.harvey.ai/en-US/blog/harveys-three-year-anniversary",
+     "medium": "company",
+     "date": "2025-08-04"
+    }
+   ]
+  },
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_fbef032e6f8b",
+     "title": "The Builder’s Economy: 10 Metrics from ICONIQ’s Newest 2026 State of AI Report | SaaStrAI",
+     "url": "https://saastr.com/the-builders-economy-10-metrics-from-iconiqs-newest-2026-state-of-ai-report",
+     "medium": "blog",
+     "date": "2026-07-10"
+    },
+    {
+     "id": "c_650301e4da60",
+     "title": "What's a good SaaS gross margin? (2026 benchmarks)",
+     "url": "https://www.getaleph.com/answers/saas-gross-margin-2026",
+     "medium": "blog",
+     "date": "2026-06-17"
+    },
+    {
+     "id": "c_159c3ae1cf6f",
+     "title": "Anthropic Files Its S-1, LessWrong",
+     "url": "https://lesswrong.com/posts/dbdz6zb6qjaq6yHKs/anthropic-files-its-s-1",
+     "medium": "blog",
+     "date": null
+    }
+   ]
+  },
+  {
+   "medium": "report",
+   "mediumName": "Report",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_40e0502c6a42",
+     "title": "The State of AI 2025 | Bessemer Venture Partners",
+     "url": "https://www.bvp.com/atlas/the-state-of-ai-2025",
+     "medium": "report",
+     "date": "2025-08"
+    }
+   ]
+  }
+ ]
+}

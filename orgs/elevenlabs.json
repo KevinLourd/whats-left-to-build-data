@@ -1,0 +1,26 @@
+{
+ "id": "o_elevenlabs",
+ "slug": "elevenlabs",
+ "name": "ElevenLabs",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_8b5f9c73f57d",
+     "title": "ElevenLabs Reaches $22bn Valuation After Employee Tender",
+     "url": "https://elevenlabs.io/blog/tender-22bn",
+     "medium": "company",
+     "date": "2026-09-30"
+    }
+   ]
+  }
+ ]
+}

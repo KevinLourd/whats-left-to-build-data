@@ -1,0 +1,28 @@
+{
+ "id": "c_832f981a0af3",
+ "title": "Datadog annual report (Form 10-K)",
+ "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm",
+ "medium": "official",
+ "date": "2026-02-18",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_datadog",
+   "slug": "datadog",
+   "name": "Datadog"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "people-needed"
+ ],
+ "articles": []
+}

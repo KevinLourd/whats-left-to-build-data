@@ -35,6 +35,27 @@
      "date": "2026-01-28"
     }
    ]
+  },
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_df11b98ad34e",
+     "title": "ServiceNow income statement, same annual report",
+     "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/R5.htm",
+     "medium": "official",
+     "date": "2026-01-29"
+    },
+    {
+     "id": "c_9d5c68573aef",
+     "title": "ServiceNow annual report (Form 10-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm",
+     "medium": "official",
+     "date": "2026-01-29"
+    }
+   ]
   }
  ]
 }

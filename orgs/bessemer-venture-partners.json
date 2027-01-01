@@ -24,7 +24,7 @@
   {
    "medium": "report",
    "mediumName": "Report",
-   "count": 2,
+   "count": 3,
    "contents": [
     {
      "id": "c_d590ee1f259e",
@@ -39,6 +39,13 @@
      "url": "https://www.bvp.com/atlas/roadmap-reinventing-indias-it-sector-with-ai-services",
      "medium": "report",
      "date": "2025-10-28"
+    },
+    {
+     "id": "c_40e0502c6a42",
+     "title": "The State of AI 2025 | Bessemer Venture Partners",
+     "url": "https://www.bvp.com/atlas/the-state-of-ai-2025",
+     "medium": "report",
+     "date": "2025-08"
     }
    ]
   },

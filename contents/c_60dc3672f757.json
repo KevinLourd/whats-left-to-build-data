@@ -1,0 +1,28 @@
+{
+ "id": "c_60dc3672f757",
+ "title": "Adobe annual report (Form 10-K)",
+ "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+ "medium": "official",
+ "date": "2026-01-15",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_adobe",
+   "slug": "adobe",
+   "name": "Adobe"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [
+  "people-needed"
+ ],
+ "articles": []
+}
