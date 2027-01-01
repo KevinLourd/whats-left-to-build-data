@@ -1,0 +1,26 @@
+{
+ "id": "o_starting-greatness",
+ "slug": "starting-greatness",
+ "name": "Starting Greatness",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "podcast",
+   "mediumName": "Podcast",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_7d1a087e310b",
+     "title": "Andy Rachleff on How to Know If You've Got Product Market Fit",
+     "url": "https://greatness.substack.com/p/andy-rachleff-on-how-to-know-if-youve",
+     "medium": "podcast",
+     "date": "2020-05-09"
+    }
+   ]
+  }
+ ]
+}

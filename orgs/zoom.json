@@ -1,0 +1,26 @@
+{
+ "id": "o_zoom",
+ "slug": "zoom",
+ "name": "Zoom",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_4e868ee16988",
+     "title": "Zoom Communications Reports Fourth Quarter and Fiscal Year 2026 Financial Results",
+     "url": "https://finviz.com/news/322420/zoom-communications-reports-fourth-quarter-and-fiscal-year-2026-financial-results",
+     "medium": "company",
+     "date": "2026-02-25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "c_afbb943eb4f2",
+ "title": "Podcast Digest, extract of The A16Z Show",
+ "url": "https://rohitkaulcoder.github.io/podcast-digest/digest_2026-03-31.html",
+ "medium": "podcast",
+ "date": "2026-03-31",
+ "host": "rohitkaulcoder.github.io",
+ "mediumName": "Podcast",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_podcast-digest",
+   "slug": "podcast-digest",
+   "name": "Podcast Digest"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "the-only-thing-that-matters"
+ ]
+}

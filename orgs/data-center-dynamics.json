@@ -1,0 +1,26 @@
+{
+ "id": "o_data-center-dynamics",
+ "slug": "data-center-dynamics",
+ "name": "Data Center Dynamics",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_9677636af816",
+     "title": "Broadcom completes $69bn VMware acquisition",
+     "url": "https://datacenterdynamics.com/en/news/broadcom-completes-69bn-vmware-acquisition",
+     "medium": "press",
+     "date": "2023-11-23"
+    }
+   ]
+  }
+ ]
+}

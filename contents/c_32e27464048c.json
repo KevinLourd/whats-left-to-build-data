@@ -1,0 +1,28 @@
+{
+ "id": "c_32e27464048c",
+ "title": "The only thing that matters",
+ "url": "https://pmarchive.com/guide_to_startups_part4.html",
+ "medium": "blog",
+ "date": "2007-06-25",
+ "host": "pmarchive.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_marc-andreessen",
+   "slug": "marc-andreessen",
+   "name": "Marc Andreessen"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "the-only-thing-that-matters"
+ ]
+}

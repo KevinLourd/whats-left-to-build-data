@@ -1,0 +1,26 @@
+{
+ "id": "o_zoom-on-generation-nt",
+ "slug": "zoom-on-generation-nt",
+ "name": "Zoom, on Génération-NT",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_6da2fe0d7adc",
+     "title": "Zoom Reports Fourth Quarter and Fiscal Year 2020 Results",
+     "url": "https://www.generation-nt.com/zoom-video-communications-reports-fourth-quarter-and-fiscal-year-2020-newswire-1973905.html",
+     "medium": "company",
+     "date": "2020-03-04"
+    }
+   ]
+  }
+ ]
+}

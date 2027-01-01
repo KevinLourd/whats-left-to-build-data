@@ -1,0 +1,26 @@
+{
+ "id": "o_computerworld",
+ "slug": "computerworld",
+ "name": "Computerworld",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_7d6ef93e4ef0",
+     "title": "HP to acquire Opsware for $1.6 billion",
+     "url": "https://www.computerworld.com/article/1474781/hp-to-acquire-opsware-for-1-6-billion.html",
+     "medium": "press",
+     "date": "2007-07-23"
+    }
+   ]
+  }
+ ]
+}

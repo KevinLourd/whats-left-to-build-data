@@ -1,0 +1,26 @@
+{
+ "id": "o_harvard-law-school-forum",
+ "slug": "harvard-law-school-forum",
+ "name": "Harvard Law School Forum",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_3809e8b5f0b8",
+     "title": "How Do Venture Capitalists Make Decisions?",
+     "url": "https://corpgov.law.harvard.edu/2019/08/20/how-do-venture-capitalists-make-decisions",
+     "medium": "paper",
+     "date": "2019-08-20"
+    }
+   ]
+  }
+ ]
+}

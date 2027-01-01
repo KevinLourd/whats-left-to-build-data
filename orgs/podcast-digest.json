@@ -1,0 +1,26 @@
+{
+ "id": "o_podcast-digest",
+ "slug": "podcast-digest",
+ "name": "Podcast Digest",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "podcast",
+   "mediumName": "Podcast",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_afbb943eb4f2",
+     "title": "Podcast Digest, extract of The A16Z Show",
+     "url": "https://rohitkaulcoder.github.io/podcast-digest/digest_2026-03-31.html",
+     "medium": "podcast",
+     "date": "2026-03-31"
+    }
+   ]
+  }
+ ]
+}

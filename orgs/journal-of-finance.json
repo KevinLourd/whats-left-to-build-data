@@ -1,0 +1,26 @@
+{
+ "id": "o_journal-of-finance",
+ "slug": "journal-of-finance",
+ "name": "Journal of Finance",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_e8ef6534c210",
+     "title": "Should Investors Bet on the Jockey or the Horse?",
+     "url": "https://ideas.repec.org/a/bla/jfinan/v64y2009i1p75-115.html",
+     "medium": "paper",
+     "date": "2009-02"
+    }
+   ]
+  }
+ ]
+}

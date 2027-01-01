@@ -1,0 +1,28 @@
+{
+ "id": "c_69f4ea649211",
+ "title": "Netscape annual report, 1997",
+ "url": "https://www.sec.gov/Archives/edgar/data/0000944458/000104746998012170/0001047469-98-012170.txt",
+ "medium": "official",
+ "date": "1998",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_us-securities-and-exchange-commission",
+   "slug": "us-securities-and-exchange-commission",
+   "name": "US Securities and Exchange Commission"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "the-only-thing-that-matters"
+ ]
+}

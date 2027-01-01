@@ -1,0 +1,28 @@
+{
+ "id": "c_c97c27c4e769",
+ "title": "Zoom, results of fiscal year 2022",
+ "url": "https://www.sec.gov/Archives/edgar/data/0001585521/000158552122000024/zm-20220228ex991.htm",
+ "medium": "official",
+ "date": "2022-02-28",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_us-securities-and-exchange-commission",
+   "slug": "us-securities-and-exchange-commission",
+   "name": "US Securities and Exchange Commission"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "the-only-thing-that-matters"
+ ]
+}

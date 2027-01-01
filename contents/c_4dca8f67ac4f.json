@@ -1,0 +1,38 @@
+{
+ "id": "c_4dca8f67ac4f",
+ "title": "The Revenge of the Fat Guy",
+ "url": "https://a16z.com/the-revenge-of-the-fat-guy/",
+ "medium": "blog",
+ "date": "2010-03-20",
+ "host": "a16z.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_ben-horowitz",
+   "slug": "ben-horowitz",
+   "name": "Ben Horowitz"
+  },
+  {
+   "id": "o_andreessen-horowitz",
+   "slug": "andreessen-horowitz",
+   "name": "Andreessen Horowitz"
+  },
+  {
+   "id": "o_ben-horowitz-andreessen-horowitz",
+   "slug": "ben-horowitz-andreessen-horowitz",
+   "name": "Ben Horowitz, Andreessen Horowitz"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "the-only-thing-that-matters"
+ ]
+}

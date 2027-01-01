@@ -1,0 +1,26 @@
+{
+ "id": "o_the-next-web",
+ "slug": "the-next-web",
+ "name": "The Next Web",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_7a51172cef5f",
+     "title": "3 reasons why almost every VC investor passed on Zoom",
+     "url": "https://thenextweb.com/news/3-reasons-why-almost-every-vc-investor-passed-on-zoom",
+     "medium": "press",
+     "date": "2021-01-26"
+    }
+   ]
+  }
+ ]
+}

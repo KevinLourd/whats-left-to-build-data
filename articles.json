@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 1,
+ "count": 2,
  "articles": [
   {
    "slug": "why-start-a-company-now",
@@ -10,6 +10,16 @@
    "hero": {
     "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/why-start-a-company-now-f3b6878f78998cc1.jpg",
     "alt": "Bar chart: out of 100 American requests to open a business, 11 became employers within a year in 2012, 8 in 2019 and 5 in 2023."
+   }
+  },
+  {
+   "slug": "the-only-thing-that-matters",
+   "title": "The only thing that matters: the first cause behind the death of startups",
+   "summary": "In 2007 Marc Andreessen wrote that a startup lives or dies by its market. Of 385 that closed since 2023, 43% agree. Yet he called video meetings a hopeless market, where Zoom now sells for billions.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/the-only-thing-that-matters-d0dda56d18429cb8.jpg",
+    "alt": "Bar chart: yearly sales of Zoom rose from $61 million in 2017 to $4,869 million in 2026, with a leap in 2021."
    }
   }
  ]

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 232,
+ "count": 249,
  "contents": [
   {
    "id": "c_eb3bbaf1174c",
@@ -699,6 +699,14 @@
    "about": "Jackson G. Lu, arxiv.org"
   },
   {
+   "id": "c_afbb943eb4f2",
+   "title": "Podcast Digest, extract of The A16Z Show",
+   "url": "https://rohitkaulcoder.github.io/podcast-digest/digest_2026-03-31.html",
+   "medium": "podcast",
+   "date": "2026-03-31",
+   "about": "Podcast Digest, rohitkaulcoder.github.io"
+  },
+  {
    "id": "c_300beb4c3b86",
    "title": "The SaaSpocalypse Won't Kill SaaS",
    "url": "https://julien.danjou.info/blog/the-saaspocalypse-wont-kill-saas/",
@@ -801,6 +809,14 @@
    "medium": "substack",
    "date": "2026-02-27",
    "about": "Christoph Janz, writing.pointnine.com"
+  },
+  {
+   "id": "c_4e868ee16988",
+   "title": "Zoom Communications Reports Fourth Quarter and Fiscal Year 2026 Financial Results",
+   "url": "https://finviz.com/news/322420/zoom-communications-reports-fourth-quarter-and-fiscal-year-2026-financial-results",
+   "medium": "company",
+   "date": "2026-02-25",
+   "about": "Zoom, finviz.com"
   },
   {
    "id": "c_66ac31d272e2",
@@ -915,6 +931,14 @@
    "about": "Kailash Nadh, nadh.in"
   },
   {
+   "id": "c_6e28e377fb9b",
+   "title": "ServiceNow Reports Fourth Quarter and Full-Year 2025 Financial Results",
+   "url": "https://investor.servicenow.com/news/news-details/2026/ServiceNow-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results-Board-of-Directors-Authorizes-Additional-5B-for-Share-Repurchase-Program/default.aspx",
+   "medium": "company",
+   "date": "2026-01-28",
+   "about": "ServiceNow, investor.servicenow.com"
+  },
+  {
    "id": "c_fe25f5f4d8d3",
    "title": "Management as AI superpower",
    "url": "https://www.oneusefulthing.org/p/management-as-ai-superpower",
@@ -969,6 +993,14 @@
    "medium": "substack",
    "date": "2025-12-12",
    "about": "Jamin Ball, cloudedjudgement.substack.com"
+  },
+  {
+   "id": "c_cdad95384edb",
+   "title": "The SaaS Retention Report: The AI churn wave",
+   "url": "https://chartmogul.com/reports/saas-retention-the-ai-churn-wave/",
+   "medium": "report",
+   "date": "2025-12-10",
+   "about": "ChartMogul, chartmogul.com"
   },
   {
    "id": "c_49f2277eee09",
@@ -1275,6 +1307,14 @@
    "about": "Okta, okta.com"
   },
   {
+   "id": "c_023fbcdb14fa",
+   "title": "Zoom, results of fiscal year 2024",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585521/000158552124000025/zm-20240226ex991.htm",
+   "medium": "official",
+   "date": "2024-02-26",
+   "about": "US Securities and Exchange Commission, sec.gov"
+  },
+  {
    "id": "c_b9576d9518fd",
    "title": "My strategy to survive the generative AI era as an indie developer",
    "url": "https://www.devas.life/im-trying-to-sell-my-productive-vibes/",
@@ -1305,6 +1345,14 @@
    "medium": "company",
    "date": "2023-12",
    "about": "Techstars, web.archive.org"
+  },
+  {
+   "id": "c_9677636af816",
+   "title": "Broadcom completes $69bn VMware acquisition",
+   "url": "https://datacenterdynamics.com/en/news/broadcom-completes-69bn-vmware-acquisition",
+   "medium": "press",
+   "date": "2023-11-23",
+   "about": "Data Center Dynamics, datacenterdynamics.com"
   },
   {
    "id": "c_287d473300c3",
@@ -1371,6 +1419,14 @@
    "about": "Y Combinator, ycombinator.com"
   },
   {
+   "id": "c_c97c27c4e769",
+   "title": "Zoom, results of fiscal year 2022",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001585521/000158552122000024/zm-20220228ex991.htm",
+   "medium": "official",
+   "date": "2022-02-28",
+   "about": "US Securities and Exchange Commission, sec.gov"
+  },
+  {
    "id": "c_99307954675c",
    "title": "Has Y Combinator's new deal changed the early-stage investing game?",
    "url": "https://techcrunch.com/2022/01/13/has-y-combinators-new-deal-changed-the-early-stage-investing-game",
@@ -1411,6 +1467,14 @@
    "about": "Okta, okta.com"
   },
   {
+   "id": "c_7a51172cef5f",
+   "title": "3 reasons why almost every VC investor passed on Zoom",
+   "url": "https://thenextweb.com/news/3-reasons-why-almost-every-vc-investor-passed-on-zoom",
+   "medium": "press",
+   "date": "2021-01-26",
+   "about": "The Next Web, thenextweb.com"
+  },
+  {
    "id": "c_32bff6f0646d",
    "title": "Techstars portfolio, archived page",
    "url": "https://web.archive.org/web/20201206123814/https://www.techstars.com/portfolio",
@@ -1435,6 +1499,22 @@
    "about": "Y Combinator, ycombinator.com"
   },
   {
+   "id": "c_7d1a087e310b",
+   "title": "Andy Rachleff on How to Know If You've Got Product Market Fit",
+   "url": "https://greatness.substack.com/p/andy-rachleff-on-how-to-know-if-youve",
+   "medium": "podcast",
+   "date": "2020-05-09",
+   "about": "Starting Greatness, greatness.substack.com"
+  },
+  {
+   "id": "c_6da2fe0d7adc",
+   "title": "Zoom Reports Fourth Quarter and Fiscal Year 2020 Results",
+   "url": "https://www.generation-nt.com/zoom-video-communications-reports-fourth-quarter-and-fiscal-year-2020-newswire-1973905.html",
+   "medium": "company",
+   "date": "2020-03-04",
+   "about": "Zoom, on Génération-NT, generation-nt.com"
+  },
+  {
    "id": "c_4df24e3ce4c7",
    "title": "Techstars's new CEO on the state of the famed accelerator",
    "url": "https://techcrunch.com/2019/11/27/techstarss-new-ceo-on-the-state-of-the-famed-accelerator-and-whats-next-for-2020",
@@ -1451,12 +1531,28 @@
    "about": "Georgia Tech College of Engineering, coe.gatech.edu"
   },
   {
+   "id": "c_3809e8b5f0b8",
+   "title": "How Do Venture Capitalists Make Decisions?",
+   "url": "https://corpgov.law.harvard.edu/2019/08/20/how-do-venture-capitalists-make-decisions",
+   "medium": "paper",
+   "date": "2019-08-20",
+   "about": "Harvard Law School Forum, corpgov.law.harvard.edu"
+  },
+  {
    "id": "c_5a901eea8993",
    "title": "Comparative well-being of the self-employed and paid employees in the USA",
    "url": "https://link.springer.com/article/10.1007/s11187-019-00221-1",
    "medium": "company",
    "date": "2019-07-01",
    "about": "Bencsik and Chuluun, Small Business Economics, link.springer.com"
+  },
+  {
+   "id": "c_61f082664bcd",
+   "title": "Zoom, filing for its stock market entry",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585521/000119312519083351/d642624ds1.htm",
+   "medium": "official",
+   "date": "2019-03-22",
+   "about": "US Securities and Exchange Commission, sec.gov"
   },
   {
    "id": "c_930b80ecb8d5",
@@ -1531,12 +1627,28 @@
    "about": "Mixergy, mixergy.com"
   },
   {
+   "id": "c_4dca8f67ac4f",
+   "title": "The Revenge of the Fat Guy",
+   "url": "https://a16z.com/the-revenge-of-the-fat-guy/",
+   "medium": "blog",
+   "date": "2010-03-20",
+   "about": "Ben Horowitz, Andreessen Horowitz, Ben Horowitz, Andreessen Horowitz, a16z.com"
+  },
+  {
    "id": "c_74b53f1458a6",
    "title": "TechStars Grades Itself",
    "url": "https://om.co/gigaom/techstars-grades-itself/",
    "medium": "blog",
    "date": "2010-03-14",
    "about": "Om Malik, om.co"
+  },
+  {
+   "id": "c_e8ef6534c210",
+   "title": "Should Investors Bet on the Jockey or the Horse?",
+   "url": "https://ideas.repec.org/a/bla/jfinan/v64y2009i1p75-115.html",
+   "medium": "paper",
+   "date": "2009-02",
+   "about": "Journal of Finance, ideas.repec.org"
   },
   {
    "id": "c_a3a9dd9ffab0",
@@ -1547,12 +1659,36 @@
    "about": "TechCrunch, techcrunch.com"
   },
   {
+   "id": "c_7d6ef93e4ef0",
+   "title": "HP to acquire Opsware for $1.6 billion",
+   "url": "https://www.computerworld.com/article/1474781/hp-to-acquire-opsware-for-1-6-billion.html",
+   "medium": "press",
+   "date": "2007-07-23",
+   "about": "Computerworld, computerworld.com"
+  },
+  {
+   "id": "c_32e27464048c",
+   "title": "The only thing that matters",
+   "url": "https://pmarchive.com/guide_to_startups_part4.html",
+   "medium": "blog",
+   "date": "2007-06-25",
+   "about": "Marc Andreessen, pmarchive.com"
+  },
+  {
    "id": "c_57599107142c",
    "title": "TechStars Summer Camp for Entrepreneurs: Winners Selected",
    "url": "https://techcrunch.com/2007/04/18/techstars-makes-selections-start-up-summer-camp-for-10-teams",
    "medium": "press",
    "date": "2007-04-18",
    "about": "TechCrunch, techcrunch.com"
+  },
+  {
+   "id": "c_69f4ea649211",
+   "title": "Netscape annual report, 1997",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000944458/000104746998012170/0001047469-98-012170.txt",
+   "medium": "official",
+   "date": "1998",
+   "about": "US Securities and Exchange Commission, sec.gov"
   },
   {
    "id": "c_f9167979a696",

@@ -18,7 +18,7 @@
   {
    "medium": "blog",
    "mediumName": "Blog",
-   "count": 1,
+   "count": 2,
    "contents": [
     {
      "id": "c_5cb60e3a2e70",
@@ -26,6 +26,13 @@
      "url": "https://a16z.com/death-of-software-nah/",
      "medium": "blog",
      "date": "2026-02-06"
+    },
+    {
+     "id": "c_4dca8f67ac4f",
+     "title": "The Revenge of the Fat Guy",
+     "url": "https://a16z.com/the-revenge-of-the-fat-guy/",
+     "medium": "blog",
+     "date": "2010-03-20"
     }
    ]
   },

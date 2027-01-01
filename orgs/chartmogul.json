@@ -1,0 +1,26 @@
+{
+ "id": "o_chartmogul",
+ "slug": "chartmogul",
+ "name": "ChartMogul",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "report",
+   "mediumName": "Report",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_cdad95384edb",
+     "title": "The SaaS Retention Report: The AI churn wave",
+     "url": "https://chartmogul.com/reports/saas-retention-the-ai-churn-wave/",
+     "medium": "report",
+     "date": "2025-12-10"
+    }
+   ]
+  }
+ ]
+}

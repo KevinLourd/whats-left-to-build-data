@@ -1,0 +1,28 @@
+{
+ "id": "c_023fbcdb14fa",
+ "title": "Zoom, results of fiscal year 2024",
+ "url": "https://www.sec.gov/Archives/edgar/data/1585521/000158552124000025/zm-20240226ex991.htm",
+ "medium": "official",
+ "date": "2024-02-26",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_us-securities-and-exchange-commission",
+   "slug": "us-securities-and-exchange-commission",
+   "name": "US Securities and Exchange Commission"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "the-only-thing-that-matters"
+ ]
+}
