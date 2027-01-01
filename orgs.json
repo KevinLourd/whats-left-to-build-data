@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 316,
+ "count": 317,
  "orgs": [
   {
    "id": "o_19fortyfive",
@@ -3398,7 +3398,18 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 20,
+   "contents": 30,
+   "maps": []
+  },
+  {
+   "id": "o_y-combinator-kept-by-the-internet-archive",
+   "slug": "y-combinator-kept-by-the-internet-archive",
+   "name": "Y Combinator, kept by the Internet Archive",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 4,
    "maps": []
   },
   {

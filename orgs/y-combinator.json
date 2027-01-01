@@ -11,8 +11,15 @@
   {
    "medium": "company",
    "mediumName": "Company page",
-   "count": 19,
+   "count": 25,
    "contents": [
+    {
+     "id": "c_8a3d3a0877b3",
+     "title": "Press",
+     "url": "https://www.ycombinator.com/press",
+     "medium": "company",
+     "date": "2026-12-30"
+    },
     {
      "id": "c_95c59cd446a3",
      "title": "The YC Startup Directory",
@@ -35,6 +42,27 @@
      "date": "2026-02-05"
     },
     {
+     "id": "c_a9e8ddc6285c",
+     "title": "Y Combinator, archived page",
+     "url": "https://web.archive.org/web/20251001035723/https://www.ycombinator.com/",
+     "medium": "company",
+     "date": "2025"
+    },
+    {
+     "id": "c_2a7421d40010",
+     "title": "Y Combinator, archived page",
+     "url": "https://web.archive.org/web/20240106212413/https://www.ycombinator.com/press",
+     "medium": "company",
+     "date": "2024"
+    },
+    {
+     "id": "c_eb252562a3b7",
+     "title": "Y Combinator, archived page",
+     "url": "https://web.archive.org/web/20231002122348/https://www.ycombinator.com/",
+     "medium": "company",
+     "date": "2023"
+    },
+    {
      "id": "c_1c953905e0ee",
      "title": "Welcome Home, Garry Tan",
      "url": "https://www.ycombinator.com/blog/welcome-home-garry-tan",
@@ -49,6 +77,20 @@
      "date": "2022-01-11"
     },
     {
+     "id": "c_a57b1c5342c6",
+     "title": "Y Combinator, archived page",
+     "url": "https://web.archive.org/web/20221001123722/https://www.ycombinator.com/press",
+     "medium": "company",
+     "date": "2022"
+    },
+    {
+     "id": "c_dc490f6f7f9d",
+     "title": "Y Combinator, archived page",
+     "url": "https://web.archive.org/web/20211001104753/https://www.ycombinator.com/",
+     "medium": "company",
+     "date": "2021"
+    },
+    {
      "id": "c_4360478e95ca",
      "title": "A New Standard Deal",
      "url": "https://www.ycombinator.com/blog/a-new-standard-deal",
@@ -56,11 +98,39 @@
      "date": "2020-06-26"
     },
     {
+     "id": "c_961be54be162",
+     "title": "Y Combinator, archived page",
+     "url": "https://web.archive.org/web/20201004080441/https://www.ycombinator.com/press/",
+     "medium": "company",
+     "date": "2020"
+    },
+    {
      "id": "c_65c8fc108304",
      "title": "Updates from YC",
      "url": "https://www.ycombinator.com/blog/updates-from-yc/",
      "medium": "company",
      "date": "2019-03-08"
+    },
+    {
+     "id": "c_193e512dc19d",
+     "title": "Y Combinator, archived page",
+     "url": "https://web.archive.org/web/20191002043511/https://www.ycombinator.com/",
+     "medium": "company",
+     "date": "2019"
+    },
+    {
+     "id": "c_9f731438cd0d",
+     "title": "YC stats",
+     "url": "https://www.ycombinator.com/blog/yc-stats",
+     "medium": "company",
+     "date": "2015-08-26"
+    },
+    {
+     "id": "c_c193db4d7660",
+     "title": "Y Combinator, archived page",
+     "url": "https://web.archive.org/web/20151004074014/http://www.ycombinator.com/",
+     "medium": "company",
+     "date": "2015"
     },
     {
      "id": "c_837c95bae9ed",
@@ -117,42 +187,42 @@
      "url": "https://www.ycombinator.com/companies/zapier",
      "medium": "company",
      "date": null
-    },
-    {
-     "id": "c_9eca34821a14",
-     "title": "Reddit",
-     "url": "https://www.ycombinator.com/companies/reddit",
-     "medium": "company",
-     "date": null
-    },
-    {
-     "id": "c_822eadffe65c",
-     "title": "Dropbox",
-     "url": "https://www.ycombinator.com/companies/dropbox",
-     "medium": "company",
-     "date": null
-    },
-    {
-     "id": "c_7ab39bd73faa",
-     "title": "Heroku",
-     "url": "https://www.ycombinator.com/companies/heroku",
-     "medium": "company",
-     "date": null
-    },
-    {
-     "id": "c_292d34dc2778",
-     "title": "Frequently Asked Questions",
-     "url": "https://www.ycombinator.com/faq",
-     "medium": "company",
-     "date": null
     }
    ]
   },
   {
    "medium": "official",
    "mediumName": "Official document",
-   "count": 1,
+   "count": 5,
    "contents": [
+    {
+     "id": "c_4deb221cce95",
+     "title": "Y Combinator, home page in October 2018",
+     "url": "https://web.archive.org/web/20181001233756/http://www.ycombinator.com/",
+     "medium": "official",
+     "date": "2018-10"
+    },
+    {
+     "id": "c_91bf739e52ad",
+     "title": "Y Combinator, home page in October 2017",
+     "url": "https://web.archive.org/web/20171002004046/http://www.ycombinator.com/",
+     "medium": "official",
+     "date": "2017-10"
+    },
+    {
+     "id": "c_a3b13e14b08c",
+     "title": "Y Combinator, home page in October 2016",
+     "url": "https://web.archive.org/web/20161003095843/http://www.ycombinator.com/",
+     "medium": "official",
+     "date": "2016-10"
+    },
+    {
+     "id": "c_f36babc1d78c",
+     "title": "Y Combinator, home page in October 2014",
+     "url": "https://web.archive.org/web/20141001003442/http://www.ycombinator.com/",
+     "medium": "official",
+     "date": "2014-10"
+    },
     {
      "id": "c_aec14136956d",
      "title": "Homejoy",

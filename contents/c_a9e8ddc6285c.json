@@ -1,0 +1,26 @@
+{
+ "id": "c_a9e8ddc6285c",
+ "title": "Y Combinator, archived page",
+ "url": "https://web.archive.org/web/20251001035723/https://www.ycombinator.com/",
+ "medium": "company",
+ "date": "2025",
+ "host": "web.archive.org",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_y-combinator",
+   "slug": "y-combinator",
+   "name": "Y Combinator"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

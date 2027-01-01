@@ -4,12 +4,12 @@
  "accelerators": [
   {
    "slug": "y-combinator",
-   "title": "Y Combinator: of 6,429 startups since 2005, 68% are active and 18% are not",
-   "summary": "Y Combinator is an American school for startups that invests $500,000 in each one and takes at least 7%. Airbnb, Stripe and Dropbox came out of it. Its directory lists 6,429 names since 2005: 68% are active, 18% inactive, 14% acquired and 22 are on the stock market.",
+   "title": "Y Combinator expected no money from its first eight startups",
+   "summary": "Y Combinator gives very young companies $500,000 and three months of coaching for a small share of each. Airbnb and Stripe started there. How a summer experiment began, what its startups became, how many closed, and what other investors hold against it.",
    "date": "2027-01-01",
    "hero": {
-    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/y-combinator-b5e223fa0be3ead0.png",
-    "alt": "Card for Y Combinator, San Francisco, founded in 2005: 6,429 startups listed, $500,000 per startup, 22 public companies."
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/y-combinator-8db7a3832de2e944.jpg",
+    "alt": "Bar chart: the companies Y Combinator backed were worth at least $30 billion together in 2014 and over $1.6 trillion in 2026, by its own count."
    },
    "name": "Y Combinator",
    "about": {

@@ -1,0 +1,26 @@
+{
+ "id": "c_9f731438cd0d",
+ "title": "YC stats",
+ "url": "https://www.ycombinator.com/blog/yc-stats",
+ "medium": "company",
+ "date": "2015-08-26",
+ "host": "ycombinator.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_y-combinator",
+   "slug": "y-combinator",
+   "name": "Y Combinator"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

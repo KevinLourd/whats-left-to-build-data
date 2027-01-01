@@ -1,0 +1,31 @@
+{
+ "id": "c_91bf739e52ad",
+ "title": "Y Combinator, home page in October 2017",
+ "url": "https://web.archive.org/web/20171002004046/http://www.ycombinator.com/",
+ "medium": "official",
+ "date": "2017-10",
+ "host": "web.archive.org",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_y-combinator-kept-by-the-internet-archive",
+   "slug": "y-combinator-kept-by-the-internet-archive",
+   "name": "Y Combinator, kept by the Internet Archive"
+  },
+  {
+   "id": "o_y-combinator",
+   "slug": "y-combinator",
+   "name": "Y Combinator"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

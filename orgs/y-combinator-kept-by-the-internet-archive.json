@@ -1,0 +1,47 @@
+{
+ "id": "o_y-combinator-kept-by-the-internet-archive",
+ "slug": "y-combinator-kept-by-the-internet-archive",
+ "name": "Y Combinator, kept by the Internet Archive",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 4,
+   "contents": [
+    {
+     "id": "c_4deb221cce95",
+     "title": "Y Combinator, home page in October 2018",
+     "url": "https://web.archive.org/web/20181001233756/http://www.ycombinator.com/",
+     "medium": "official",
+     "date": "2018-10"
+    },
+    {
+     "id": "c_91bf739e52ad",
+     "title": "Y Combinator, home page in October 2017",
+     "url": "https://web.archive.org/web/20171002004046/http://www.ycombinator.com/",
+     "medium": "official",
+     "date": "2017-10"
+    },
+    {
+     "id": "c_a3b13e14b08c",
+     "title": "Y Combinator, home page in October 2016",
+     "url": "https://web.archive.org/web/20161003095843/http://www.ycombinator.com/",
+     "medium": "official",
+     "date": "2016-10"
+    },
+    {
+     "id": "c_f36babc1d78c",
+     "title": "Y Combinator, home page in October 2014",
+     "url": "https://web.archive.org/web/20141001003442/http://www.ycombinator.com/",
+     "medium": "official",
+     "date": "2014-10"
+    }
+   ]
+  }
+ ]
+}

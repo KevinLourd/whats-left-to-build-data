@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 618,
+ "count": 628,
  "contents": [
   {
    "id": "c_7fcc8526ef74",
@@ -25,6 +25,14 @@
    "medium": "report",
    "date": "2026-12-30",
    "about": "Graphtreon, graphtreon.com"
+  },
+  {
+   "id": "c_8a3d3a0877b3",
+   "title": "Press",
+   "url": "https://www.ycombinator.com/press",
+   "medium": "company",
+   "date": "2026-12-30",
+   "about": "Y Combinator, ycombinator.com"
   },
   {
    "id": "c_eb3bbaf1174c",
@@ -2763,6 +2771,14 @@
    "about": "ElonX, elonx.net"
   },
   {
+   "id": "c_a9e8ddc6285c",
+   "title": "Y Combinator, archived page",
+   "url": "https://web.archive.org/web/20251001035723/https://www.ycombinator.com/",
+   "medium": "company",
+   "date": "2025",
+   "about": "Y Combinator, web.archive.org"
+  },
+  {
    "id": "c_70ae5216e5ed",
    "title": "Entrepreneurs of Scheller: Paige Todd",
    "url": "https://www.scheller.gatech.edu/news/2025/entrepreneurs-of-scheller-paige-todd.html",
@@ -3011,6 +3027,14 @@
    "about": "Founders' Co-op, founderscoop.com"
   },
   {
+   "id": "c_2a7421d40010",
+   "title": "Y Combinator, archived page",
+   "url": "https://web.archive.org/web/20240106212413/https://www.ycombinator.com/press",
+   "medium": "company",
+   "date": "2024",
+   "about": "Y Combinator, web.archive.org"
+  },
+  {
    "id": "c_2c0c01aa116b",
    "title": "Verpakkingsvrije supermarkt Pieter Pot failliet verklaard",
    "url": "https://nos.nl/l/2501547",
@@ -3163,6 +3187,14 @@
    "about": "Airbnb, s26.q4cdn.com"
   },
   {
+   "id": "c_eb252562a3b7",
+   "title": "Y Combinator, archived page",
+   "url": "https://web.archive.org/web/20231002122348/https://www.ycombinator.com/",
+   "medium": "company",
+   "date": "2023",
+   "about": "Y Combinator, web.archive.org"
+  },
+  {
    "id": "c_99d4739b77cc",
    "title": "Y Combinator Dominates Startup Accelerator Programs",
    "url": "https://www.institutionalinvestor.com/article/2bstq9vxi7ne4vl8tx43k/portfolio/y-combinator-dominates-startup-accelerator-programs-for-investment-value",
@@ -3299,6 +3331,14 @@
    "about": "Alphabet, filed with the SEC, sec.gov"
   },
   {
+   "id": "c_a57b1c5342c6",
+   "title": "Y Combinator, archived page",
+   "url": "https://web.archive.org/web/20221001123722/https://www.ycombinator.com/press",
+   "medium": "company",
+   "date": "2022",
+   "about": "Y Combinator, web.archive.org"
+  },
+  {
    "id": "c_7fb184b230cd",
    "title": "Techstars portfolio, archived page",
    "url": "https://web.archive.org/web/20211204083243/https://www.techstars.com/portfolio",
@@ -3377,6 +3417,14 @@
    "medium": "press",
    "date": "2021-01-26",
    "about": "The Next Web, thenextweb.com"
+  },
+  {
+   "id": "c_dc490f6f7f9d",
+   "title": "Y Combinator, archived page",
+   "url": "https://web.archive.org/web/20211001104753/https://www.ycombinator.com/",
+   "medium": "company",
+   "date": "2021",
+   "about": "Y Combinator, web.archive.org"
   },
   {
    "id": "c_0dfcf73d8ba0",
@@ -3513,6 +3561,14 @@
    "medium": "official",
    "date": "2020",
    "about": "Alphabet, filed with the SEC, sec.gov"
+  },
+  {
+   "id": "c_961be54be162",
+   "title": "Y Combinator, archived page",
+   "url": "https://web.archive.org/web/20201004080441/https://www.ycombinator.com/press/",
+   "medium": "company",
+   "date": "2020",
+   "about": "Y Combinator, web.archive.org"
   },
   {
    "id": "c_4df24e3ce4c7",
@@ -3659,12 +3715,28 @@
    "about": "European Economic Review, econpapers.repec.org"
   },
   {
+   "id": "c_193e512dc19d",
+   "title": "Y Combinator, archived page",
+   "url": "https://web.archive.org/web/20191002043511/https://www.ycombinator.com/",
+   "medium": "company",
+   "date": "2019",
+   "about": "Y Combinator, web.archive.org"
+  },
+  {
    "id": "c_0913cee9ba23",
    "title": "The Blitzscaling Basics",
    "url": "https://www.strategy-business.com/article/The-Blitzscaling-Basics?gko=d2402",
    "medium": "press",
    "date": "2018-10-01",
    "about": "strategy+business, strategy-business.com"
+  },
+  {
+   "id": "c_4deb221cce95",
+   "title": "Y Combinator, home page in October 2018",
+   "url": "https://web.archive.org/web/20181001233756/http://www.ycombinator.com/",
+   "medium": "official",
+   "date": "2018-10",
+   "about": "Y Combinator, kept by the Internet Archive, Y Combinator, web.archive.org"
   },
   {
    "id": "c_5ec7709d914a",
@@ -3705,6 +3777,14 @@
    "medium": "blog",
    "date": "2018",
    "about": "Gwern.net, gwern.net"
+  },
+  {
+   "id": "c_91bf739e52ad",
+   "title": "Y Combinator, home page in October 2017",
+   "url": "https://web.archive.org/web/20171002004046/http://www.ycombinator.com/",
+   "medium": "official",
+   "date": "2017-10",
+   "about": "Y Combinator, kept by the Internet Archive, Y Combinator, web.archive.org"
   },
   {
    "id": "c_0d2e1af92b0f",
@@ -3819,6 +3899,14 @@
    "about": "Brad Feld, feld.com"
   },
   {
+   "id": "c_a3b13e14b08c",
+   "title": "Y Combinator, home page in October 2016",
+   "url": "https://web.archive.org/web/20161003095843/http://www.ycombinator.com/",
+   "medium": "official",
+   "date": "2016-10",
+   "about": "Y Combinator, kept by the Internet Archive, Y Combinator, web.archive.org"
+  },
+  {
    "id": "c_6389e694e987",
    "title": "How Fast Does a SaaS Startup Have to Grow to Survive?",
    "url": "https://tomtunguz.com/grow-fast-or-die-slow/",
@@ -3857,6 +3945,14 @@
    "medium": "blog",
    "date": "2015-10",
    "about": "Paul Graham, paulgraham.com"
+  },
+  {
+   "id": "c_9f731438cd0d",
+   "title": "YC stats",
+   "url": "https://www.ycombinator.com/blog/yc-stats",
+   "medium": "company",
+   "date": "2015-08-26",
+   "about": "Y Combinator, ycombinator.com"
   },
   {
    "id": "c_722e72080ecd",
@@ -3899,12 +3995,28 @@
    "about": "US Census Bureau, www2.census.gov"
   },
   {
+   "id": "c_c193db4d7660",
+   "title": "Y Combinator, archived page",
+   "url": "https://web.archive.org/web/20151004074014/http://www.ycombinator.com/",
+   "medium": "company",
+   "date": "2015",
+   "about": "Y Combinator, web.archive.org"
+  },
+  {
    "id": "c_28e7e8bf41a0",
    "title": "Focus on the Long-Term: It's Better for Users and Business",
    "url": "https://research.google/pubs/focus-on-the-long-term-its-better-for-users-and-business/",
    "medium": "paper",
    "date": "2015",
    "about": "Google Research, research.google"
+  },
+  {
+   "id": "c_f36babc1d78c",
+   "title": "Y Combinator, home page in October 2014",
+   "url": "https://web.archive.org/web/20141001003442/http://www.ycombinator.com/",
+   "medium": "official",
+   "date": "2014-10",
+   "about": "Y Combinator, kept by the Internet Archive, Y Combinator, web.archive.org"
   },
   {
    "id": "c_dbf30fe47551",
@@ -4579,14 +4691,6 @@
    "about": "U.S. Census Bureau, census.gov"
   },
   {
-   "id": "c_9eca34821a14",
-   "title": "Reddit",
-   "url": "https://www.ycombinator.com/companies/reddit",
-   "medium": "company",
-   "date": null,
-   "about": "Y Combinator, ycombinator.com"
-  },
-  {
    "id": "c_95a7a561e0c8",
    "title": "The Earnings of Self-Employed Workers",
    "url": "https://www.nber.org/be/20251/earnings-self-employed-workers",
@@ -4619,14 +4723,6 @@
    "about": "World Bank, worldbank.org"
   },
   {
-   "id": "c_822eadffe65c",
-   "title": "Dropbox",
-   "url": "https://www.ycombinator.com/companies/dropbox",
-   "medium": "company",
-   "date": null,
-   "about": "Y Combinator, ycombinator.com"
-  },
-  {
    "id": "c_7f82275051fa",
    "title": "Banner Blindness Revisited",
    "url": "https://www.nngroup.com/articles/banner-blindness-old-and-new-findings/",
@@ -4641,14 +4737,6 @@
    "medium": "podcast",
    "date": null,
    "about": "First Round Review, review.firstround.com"
-  },
-  {
-   "id": "c_7ab39bd73faa",
-   "title": "Heroku",
-   "url": "https://www.ycombinator.com/companies/heroku",
-   "medium": "company",
-   "date": null,
-   "about": "Y Combinator, ycombinator.com"
   },
   {
    "id": "c_72079fda7f34",
@@ -4825,14 +4913,6 @@
    "medium": "substack",
    "date": null,
    "about": "Mike Greenfield, mikegreenfield.substack.com"
-  },
-  {
-   "id": "c_292d34dc2778",
-   "title": "Frequently Asked Questions",
-   "url": "https://www.ycombinator.com/faq",
-   "medium": "company",
-   "date": null,
-   "about": "Y Combinator, ycombinator.com"
   },
   {
    "id": "c_23e6b148c45d",
