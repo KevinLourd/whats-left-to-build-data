@@ -1,0 +1,28 @@
+{
+ "id": "c_1eefd2933f36",
+ "title": "Global social media statistics",
+ "url": "https://datareportal.com/social-media-users",
+ "medium": "report",
+ "date": "2026-10",
+ "host": "datareportal.com",
+ "mediumName": "Report",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_datareportal",
+   "slug": "datareportal",
+   "name": "DataReportal"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-how-to-get-startup-ideas"
+ ]
+}

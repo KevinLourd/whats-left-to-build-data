@@ -1,0 +1,26 @@
+{
+ "id": "o_datareportal",
+ "slug": "datareportal",
+ "name": "DataReportal",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "report",
+   "mediumName": "Report",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_1eefd2933f36",
+     "title": "Global social media statistics",
+     "url": "https://datareportal.com/social-media-users",
+     "medium": "report",
+     "date": "2026-10"
+    }
+   ]
+  }
+ ]
+}

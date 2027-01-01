@@ -1,0 +1,26 @@
+{
+ "id": "o_the-gtm-newsletter",
+ "slug": "the-gtm-newsletter",
+ "name": "The GTM Newsletter",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_6804d49e53b1",
+     "title": "Deconstructing Cursor's Growth Playbook",
+     "url": "https://thegtmnewsletter.substack.com/p/deconstructing-cursor-growth-playbook-4m-to-2b-arr",
+     "medium": "substack",
+     "date": "2026-05-01"
+    }
+   ]
+  }
+ ]
+}

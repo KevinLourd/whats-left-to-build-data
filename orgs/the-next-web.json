@@ -11,8 +11,15 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 1,
+   "count": 2,
    "contents": [
+    {
+     "id": "c_26517607ed44",
+     "title": "Dropbox founder Drew Houston steps down as CEO after 19 years",
+     "url": "https://thenextweb.com/news/dropbox-ceo-drew-houston-steps-down-ashraf-alkarmi",
+     "medium": "press",
+     "date": "2026-05-26"
+    },
     {
      "id": "c_7a51172cef5f",
      "title": "3 reasons why almost every VC investor passed on Zoom",

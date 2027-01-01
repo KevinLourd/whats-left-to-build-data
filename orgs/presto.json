@@ -1,0 +1,26 @@
+{
+ "id": "o_presto",
+ "slug": "presto",
+ "name": "Presto",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_f60d0b79c97e",
+     "title": "Presto Automation Announces Sale of Assets to Consortium Led by Remus Capital",
+     "url": "https://presto.com/presto-automation-announces-sale/",
+     "medium": "company",
+     "date": "2025-01-07"
+    }
+   ]
+  }
+ ]
+}

@@ -11,8 +11,15 @@
   {
    "medium": "blog",
    "mediumName": "Blog",
-   "count": 3,
+   "count": 6,
    "contents": [
+    {
+     "id": "c_278ac10fa14b",
+     "title": "How to Earn a Billion Dollars",
+     "url": "http://www.paulgraham.com/earn.html",
+     "medium": "blog",
+     "date": "2026-06"
+    },
     {
      "id": "c_7c869604d1e8",
      "title": "What I Worked On",
@@ -21,11 +28,25 @@
      "date": "2021-02"
     },
     {
+     "id": "c_5fcc791faa4d",
+     "title": "How to Get Startup Ideas",
+     "url": "http://www.paulgraham.com/startupideas.html",
+     "medium": "blog",
+     "date": "2012-11"
+    },
+    {
      "id": "c_512c8af94954",
      "title": "How Y Combinator Started",
      "url": "http://www.paulgraham.com/ycstart.html",
      "medium": "blog",
      "date": "2012-03"
+    },
+    {
+     "id": "c_59f1823a0beb",
+     "title": "Organic Startup Ideas",
+     "url": "http://www.paulgraham.com/organic.html",
+     "medium": "blog",
+     "date": "2010-04"
     },
     {
      "id": "c_bfbe7c997097",

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 125,
+ "count": 132,
  "orgs": [
   {
    "id": "o_37signals",
@@ -245,6 +245,17 @@
    "maps": []
   },
   {
+   "id": "o_cnet",
+   "slug": "cnet",
+   "name": "CNET",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_companies-house",
    "slug": "companies-house",
    "name": "Companies House",
@@ -292,6 +303,17 @@
    "id": "o_data-center-dynamics",
    "slug": "data-center-dynamics",
    "name": "Data Center Dynamics",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_datareportal",
+   "slug": "datareportal",
+   "name": "DataReportal",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -696,6 +718,17 @@
    "maps": []
   },
   {
+   "id": "o_kauffman-foundation",
+   "slug": "kauffman-foundation",
+   "name": "Kauffman Foundation",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_klarna",
    "slug": "klarna",
    "name": "Klarna",
@@ -704,6 +737,17 @@
    "country": null,
    "people": 1,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_latent-space",
+   "slug": "latent-space",
+   "name": "Latent Space",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -945,7 +989,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 3,
+   "contents": 6,
    "maps": []
   },
   {
@@ -979,6 +1023,17 @@
    "country": null,
    "people": 1,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_presto",
+   "slug": "presto",
+   "name": "Presto",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -1081,6 +1136,17 @@
    "maps": []
   },
   {
+   "id": "o_shah-winston-smith-and-reedy-kauffman-foundation",
+   "slug": "shah-winston-smith-and-reedy-kauffman-foundation",
+   "name": "Shah, Winston Smith and Reedy, Kauffman Foundation",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_silicon-flatirons",
    "slug": "silicon-flatirons",
    "name": "Silicon Flatirons",
@@ -1132,7 +1198,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 2,
    "maps": []
   },
   {
@@ -1165,7 +1231,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 13,
+   "contents": 15,
    "maps": []
   },
   {
@@ -1213,6 +1279,17 @@
    "maps": []
   },
   {
+   "id": "o_the-gtm-newsletter",
+   "slug": "the-gtm-newsletter",
+   "name": "The GTM Newsletter",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_the-next-web",
    "slug": "the-next-web",
    "name": "The Next Web",
@@ -1220,7 +1297,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 2,
    "maps": []
   },
   {

@@ -1,0 +1,28 @@
+{
+ "id": "c_9f6da1808e9a",
+ "title": "SAY Media Acquires Dogster",
+ "url": "https://techcrunch.com/2011/04/19/say-media-acquires-dogster-and-has-more-acquisitions-in-the-works",
+ "medium": "press",
+ "date": "2011-04-19",
+ "host": "techcrunch.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_techcrunch",
+   "slug": "techcrunch",
+   "name": "TechCrunch"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-how-to-get-startup-ideas"
+ ]
+}

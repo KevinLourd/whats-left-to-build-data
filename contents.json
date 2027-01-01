@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 249,
+ "count": 263,
  "contents": [
   {
    "id": "c_eb3bbaf1174c",
@@ -49,6 +49,14 @@
    "medium": "company",
    "date": "2026-12-29",
    "about": "goLance, golance.com"
+  },
+  {
+   "id": "c_4d6465fcf69d",
+   "title": "How Y Combinator Reinvented Itself for AI",
+   "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+   "medium": "podcast",
+   "date": "2026-12-21",
+   "about": "Latent Space, latent.space"
   },
   {
    "id": "c_4bb5ff4347fc",
@@ -209,6 +217,14 @@
    "medium": "report",
    "date": "2026-10",
    "about": "Electronic Frontier Foundation, eff.org"
+  },
+  {
+   "id": "c_1eefd2933f36",
+   "title": "Global social media statistics",
+   "url": "https://datareportal.com/social-media-users",
+   "medium": "report",
+   "date": "2026-10",
+   "about": "DataReportal, datareportal.com"
   },
   {
    "id": "c_30b722c5b04f",
@@ -547,12 +563,28 @@
    "about": "Edoardo Marchesi, University of Chicago dissertation, knowledge.uchicago.edu"
   },
   {
+   "id": "c_278ac10fa14b",
+   "title": "How to Earn a Billion Dollars",
+   "url": "http://www.paulgraham.com/earn.html",
+   "medium": "blog",
+   "date": "2026-06",
+   "about": "Paul Graham, paulgraham.com"
+  },
+  {
    "id": "c_f422255fd0b9",
    "title": "Solo founding is at an all-time high: Top performers have these traits in common",
    "url": "https://stripe.com/blog/top-solo-founder-traits",
    "medium": "company",
    "date": "2026-05-28",
    "about": "Stripe, stripe.com"
+  },
+  {
+   "id": "c_26517607ed44",
+   "title": "Dropbox founder Drew Houston steps down as CEO after 19 years",
+   "url": "https://thenextweb.com/news/dropbox-ceo-drew-houston-steps-down-ashraf-alkarmi",
+   "medium": "press",
+   "date": "2026-05-26",
+   "about": "The Next Web, thenextweb.com"
   },
   {
    "id": "c_0d86e94dbd83",
@@ -609,6 +641,14 @@
    "medium": "blog",
    "date": "2026-05-06",
    "about": "Eze Vidra, vccafe.com"
+  },
+  {
+   "id": "c_6804d49e53b1",
+   "title": "Deconstructing Cursor's Growth Playbook",
+   "url": "https://thegtmnewsletter.substack.com/p/deconstructing-cursor-growth-playbook-4m-to-2b-arr",
+   "medium": "substack",
+   "date": "2026-05-01",
+   "about": "The GTM Newsletter, thegtmnewsletter.substack.com"
   },
   {
    "id": "c_ad9687240d18",
@@ -923,6 +963,14 @@
    "about": "Sridhar Vembu, businesstoday.in"
   },
   {
+   "id": "c_8b2a7923b088",
+   "title": "Stripe publishes 2025 annual letter",
+   "url": "https://stripe.com/en-us/newsroom/news/stripe-2025-update",
+   "medium": "company",
+   "date": "2026-02",
+   "about": "Stripe, stripe.com"
+  },
+  {
    "id": "c_d0748fe7e561",
    "title": "Code is cheap. Show me the talk.",
    "url": "https://nadh.in/blog/code-is-cheap/",
@@ -1219,6 +1267,14 @@
    "about": "Lenny's Newsletter, lennysnewsletter.com"
   },
   {
+   "id": "c_f60d0b79c97e",
+   "title": "Presto Automation Announces Sale of Assets to Consortium Led by Remus Capital",
+   "url": "https://presto.com/presto-automation-announces-sale/",
+   "medium": "company",
+   "date": "2025-01-07",
+   "about": "Presto, presto.com"
+  },
+  {
    "id": "c_70ae5216e5ed",
    "title": "Entrepreneurs of Scheller: Paige Todd",
    "url": "https://www.scheller.gatech.edu/news/2025/entrepreneurs-of-scheller-paige-todd.html",
@@ -1451,6 +1507,14 @@
    "about": "Techstars, web.archive.org"
   },
   {
+   "id": "c_c43c2831e180",
+   "title": "A new book aims to blow up assumptions about the best founding teams",
+   "url": "https://techcrunch.com/2021/05/18/super_founders/",
+   "medium": "press",
+   "date": "2021-05-18",
+   "about": "TechCrunch, techcrunch.com"
+  },
+  {
    "id": "c_7c869604d1e8",
    "title": "What I Worked On",
    "url": "http://www.paulgraham.com/worked.html",
@@ -1603,6 +1667,14 @@
    "about": "Y Combinator, ycombinator.com"
   },
   {
+   "id": "c_5fcc791faa4d",
+   "title": "How to Get Startup Ideas",
+   "url": "http://www.paulgraham.com/startupideas.html",
+   "medium": "blog",
+   "date": "2012-11",
+   "about": "Paul Graham, paulgraham.com"
+  },
+  {
    "id": "c_512c8af94954",
    "title": "How Y Combinator Started",
    "url": "http://www.paulgraham.com/ycstart.html",
@@ -1611,12 +1683,44 @@
    "about": "Paul Graham, paulgraham.com"
   },
   {
+   "id": "c_b912a312f931",
+   "title": "Who Are User Entrepreneurs?",
+   "url": "https://www.kauffman.org/reports/kauffman-firm-survey-series/the-kauffman-firm-survey-who-are-user-entrepreneurs-findings-on-innovation-founder-characteristics-and-firm-characteristics/",
+   "medium": "report",
+   "date": "2012-02-01",
+   "about": "Kauffman Foundation, kauffman.org"
+  },
+  {
+   "id": "c_20191289614a",
+   "title": "Who Are User Entrepreneurs?",
+   "url": "https://sonalishah.web.illinois.edu/Shah,%20Winston%20Smith,%20Reedy%20-%20Who%20are%20User%20Entrepreneurs.pdf",
+   "medium": "report",
+   "date": "2012-02",
+   "about": "Shah, Winston Smith and Reedy, Kauffman Foundation, sonalishah.web.illinois.edu"
+  },
+  {
    "id": "c_46d9b98b311e",
    "title": "TechStars raises $24M",
    "url": "https://techcrunch.com/2011/09/21/startup-incubator-techstars-raises-24m-increases-funding-for-each-company-by-100k/",
    "medium": "press",
    "date": "2011-09-21",
    "about": "TechCrunch, techcrunch.com"
+  },
+  {
+   "id": "c_9f6da1808e9a",
+   "title": "SAY Media Acquires Dogster",
+   "url": "https://techcrunch.com/2011/04/19/say-media-acquires-dogster-and-has-more-acquisitions-in-the-works",
+   "medium": "press",
+   "date": "2011-04-19",
+   "about": "TechCrunch, techcrunch.com"
+  },
+  {
+   "id": "c_59f1823a0beb",
+   "title": "Organic Startup Ideas",
+   "url": "http://www.paulgraham.com/organic.html",
+   "medium": "blog",
+   "date": "2010-04",
+   "about": "Paul Graham, paulgraham.com"
   },
   {
    "id": "c_a41e6b60ed2b",
@@ -1681,6 +1785,14 @@
    "medium": "press",
    "date": "2007-04-18",
    "about": "TechCrunch, techcrunch.com"
+  },
+  {
+   "id": "c_f5b38137bd40",
+   "title": "Yahoo buys Viaweb for $49 million",
+   "url": "https://www.cnet.com/tech/tech-industry/yahoo-buys-viaweb-for-49-million/",
+   "medium": "press",
+   "date": "1998-06-08",
+   "about": "CNET, cnet.com"
   },
   {
    "id": "c_69f4ea649211",

@@ -1,0 +1,28 @@
+{
+ "id": "c_f5b38137bd40",
+ "title": "Yahoo buys Viaweb for $49 million",
+ "url": "https://www.cnet.com/tech/tech-industry/yahoo-buys-viaweb-for-49-million/",
+ "medium": "press",
+ "date": "1998-06-08",
+ "host": "cnet.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_cnet",
+   "slug": "cnet",
+   "name": "CNET"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-how-to-get-startup-ideas"
+ ]
+}

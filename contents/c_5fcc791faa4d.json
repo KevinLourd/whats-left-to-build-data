@@ -1,0 +1,28 @@
+{
+ "id": "c_5fcc791faa4d",
+ "title": "How to Get Startup Ideas",
+ "url": "http://www.paulgraham.com/startupideas.html",
+ "medium": "blog",
+ "date": "2012-11",
+ "host": "paulgraham.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_paul-graham",
+   "slug": "paul-graham",
+   "name": "Paul Graham"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-how-to-get-startup-ideas"
+ ]
+}

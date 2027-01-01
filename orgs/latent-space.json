@@ -1,0 +1,26 @@
+{
+ "id": "o_latent-space",
+ "slug": "latent-space",
+ "name": "Latent Space",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "podcast",
+   "mediumName": "Podcast",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_4d6465fcf69d",
+     "title": "How Y Combinator Reinvented Itself for AI",
+     "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+     "medium": "podcast",
+     "date": "2026-12-21"
+    }
+   ]
+  }
+ ]
+}

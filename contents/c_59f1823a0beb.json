@@ -1,0 +1,28 @@
+{
+ "id": "c_59f1823a0beb",
+ "title": "Organic Startup Ideas",
+ "url": "http://www.paulgraham.com/organic.html",
+ "medium": "blog",
+ "date": "2010-04",
+ "host": "paulgraham.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_paul-graham",
+   "slug": "paul-graham",
+   "name": "Paul Graham"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-how-to-get-startup-ideas"
+ ]
+}

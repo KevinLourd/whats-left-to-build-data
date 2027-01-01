@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 2,
+ "count": 3,
  "articles": [
   {
    "slug": "why-start-a-company-now",
@@ -20,6 +20,16 @@
    "hero": {
     "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/the-only-thing-that-matters-d0dda56d18429cb8.jpg",
     "alt": "Bar chart: yearly sales of Zoom rose from $61 million in 2017 to $4,869 million in 2026, with a leap in 2021."
+   }
+  },
+  {
+   "slug": "pg-how-to-get-startup-ideas",
+   "title": "How to Get Startup Ideas: why Facebook began with a few thousand students",
+   "summary": "The social network most people say they use opened for one university. Paul Graham's essay of 2012 says why good ideas start so small, and why founders should notice them instead of inventing them. What a count of American firms says.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/pg-how-to-get-startup-ideas-caf38510761b06ca.jpg",
+    "alt": "Two bars: people who first made the product for themselves started 10.7% of all American firms alive after five years, and 46.6% of the innovative ones."
    }
   }
  ]

@@ -1,0 +1,28 @@
+{
+ "id": "c_c43c2831e180",
+ "title": "A new book aims to blow up assumptions about the best founding teams",
+ "url": "https://techcrunch.com/2021/05/18/super_founders/",
+ "medium": "press",
+ "date": "2021-05-18",
+ "host": "techcrunch.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_techcrunch",
+   "slug": "techcrunch",
+   "name": "TechCrunch"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-how-to-get-startup-ideas"
+ ]
+}

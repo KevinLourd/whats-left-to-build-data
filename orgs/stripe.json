@@ -11,7 +11,7 @@
   {
    "medium": "company",
    "mediumName": "Company page",
-   "count": 1,
+   "count": 2,
    "contents": [
     {
      "id": "c_f422255fd0b9",
@@ -19,6 +19,13 @@
      "url": "https://stripe.com/blog/top-solo-founder-traits",
      "medium": "company",
      "date": "2026-05-28"
+    },
+    {
+     "id": "c_8b2a7923b088",
+     "title": "Stripe publishes 2025 annual letter",
+     "url": "https://stripe.com/en-us/newsroom/news/stripe-2025-update",
+     "medium": "company",
+     "date": "2026-02"
     }
    ]
   }
