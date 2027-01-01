@@ -1,0 +1,281 @@
+{
+ "schema": 1,
+ "count": 25,
+ "articles": [
+  {
+   "slug": "y-combinator",
+   "title": "Y Combinator expected no money from its first eight startups",
+   "summary": "Y Combinator gives very young companies $500,000 and three months of coaching for a small share of each. Airbnb and Stripe started there. How a summer experiment began, what its startups became, how many closed, and what other investors hold against it.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/y-combinator-8db7a3832de2e944.jpg",
+    "alt": "Bar chart: the companies Y Combinator backed were worth at least $30 billion together in 2014 and over $1.6 trillion in 2026, by its own count."
+   },
+   "path": "/accelerators/y-combinator"
+  },
+  {
+   "slug": "why-start-a-company-now",
+   "title": "Requests to open a US business doubled. New employers did not move",
+   "summary": "AI makes a first product cheap, and that was never the largest part of the bill. What American counts, a worked budget and the first results of people who started alone say about who should start a company now, and who should test in the evenings first.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/why-start-a-company-now-f3b6878f78998cc1.jpg",
+    "alt": "Bar chart: out of 100 American requests to open a business, 11 became employers within a year in 2012, 8 in 2019 and 5 in 2023."
+   },
+   "path": "/blog/why-start-a-company-now"
+  },
+  {
+   "slug": "why-software-is-eating-the-world",
+   "title": "Why Software Is Eating the World: the forecast that took over the top ten",
+   "summary": "In 2011 investor Marc Andreessen wrote that software would take over one industry after another. Technology now fills the list of the ten most valuable companies, his firm is the largest of its kind, and five shopping dollars in six are still spent offline.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/why-software-is-eating-the-world-8ce2f31a40f54e53.jpg",
+    "alt": "Bar chart: the online share of American retail sales rose every few years, from 4.7% in 2011 to 16.4% in 2025."
+   },
+   "path": "/blog/why-software-is-eating-the-world"
+  },
+  {
+   "slug": "what-happens-to-saas",
+   "title": "Salesforce has never sold more, and its shares lost 41% in 2026",
+   "summary": "Companies are keeping the software they rent, and some need fewer users for it now that AI agents do part of the work. Salesforce shows both sides at once. What a client with half the staff would pay, what became of four who left, and which sellers are safer.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/what-happens-to-saas-992f4e4337fab418.jpg",
+    "alt": "Bar chart: the yearly sales of Salesforce rose every year, from $10.5 billion in the year to January 2018 to $41.5 billion in the year to January 2026."
+   },
+   "path": "/blog/what-happens-to-saas"
+  },
+  {
+   "slug": "the-struggle",
+   "title": "The Struggle: why the happiest people in technology burn out",
+   "summary": "Founders are the happiest people in technology, and 47% of them are burned out. In 2012 Ben Horowitz described the dark half of that life. How his own company sold nearly all of itself to survive, and why the people who did not get out matter.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/the-struggle-29db9d1ab6bc9200.jpg",
+    "alt": "Bar chart: yearly sales of Opsware rose from $18.1 million in 2004 to $101.7 million in 2007, after it sold its main business."
+   },
+   "path": "/blog/the-struggle"
+  },
+  {
+   "slug": "the-only-thing-that-matters",
+   "title": "The only thing that matters: the first cause behind the death of startups",
+   "summary": "In 2007 Marc Andreessen wrote that a startup lives or dies by its market. Of 385 that closed since 2023, 43% agree. Yet he called video meetings a hopeless market, where Zoom now sells for billions.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/the-only-thing-that-matters-d0dda56d18429cb8.jpg",
+    "alt": "Bar chart: yearly sales of Zoom rose from $61 million in 2017 to $4,869 million in 2026, with a leap in 2021."
+   },
+   "path": "/blog/the-only-thing-that-matters"
+  },
+  {
+   "slug": "techstars",
+   "title": "Techstars funded startups more often than anybody in 2023, then closed its first program",
+   "summary": "Techstars pays very young companies, coaches them for 13 weeks and keeps a small share. In 2023 no investor in the world backed more of them, and a year later its home program was closed. What its companies became, and what has reopened since.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/techstars-0f311feea185f9b2.jpg",
+    "alt": "Bar chart: money raised by Techstars companies, all years added, went from $9.3 billion in December 2020 to $30.4 billion in December 2025."
+   },
+   "path": "/accelerators/techstars"
+  },
+  {
+   "slug": "strategy-letter-v",
+   "title": "Strategy Letter V: the rule that explains free software, and the bet that failed",
+   "summary": "In 2002 Joel Spolsky explained why companies give software away, and asked who would want to sell video chips. One chip maker, Nvidia, later became the first company ever worth $5 trillion. The rule still holds, and Nvidia now follows it.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/strategy-letter-v-faa6781a4be11b2b.jpg",
+    "alt": "Bar chart: questions asked on Stack Overflow rose from 340,000 in 2009 to 2.2 million in 2015, then fell to 109,000 in 2025."
+   },
+   "path": "/blog/strategy-letter-v"
+  },
+  {
+   "slug": "status-as-a-service",
+   "title": "Why teenagers left Facebook: Status as a Service, by Eugene Wei",
+   "summary": "Of seven social networks followed for ten years, Facebook lost the most American teenagers: from 71% to 31%. Eugene Wei's essay says why people work so hard for likes, and why the young left. What he got right, where TikTok proved him wrong, and what AI changes.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/status-as-a-service-c1003e183f3a8608.jpg",
+    "alt": "Bar chart: the share of American teenagers who say they use Facebook went from 71% in 2014-15 to 32% in 2022 and 31% in 2025."
+   },
+   "path": "/blog/status-as-a-service"
+  },
+  {
+   "slug": "running-many-coding-agents-with-conductor",
+   "title": "GitHub accepted a record 1.3 billion code changes, and people must read them",
+   "summary": "One person can now run a dozen AI agents that write code, side by side in an app such as Conductor. The code arrives faster than anybody can check it. Why the queue forms at the reader, and how to cut the work so that it stays readable.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/running-many-coding-agents-with-conductor-87128557ce526262.jpg",
+    "alt": "Bar chart: code changes accepted on GitHub went from 402 million in 2024 to 538 million in 2025 and 1,300 million in 2026."
+   },
+   "path": "/blog/running-many-coding-agents-with-conductor"
+  },
+  {
+   "slug": "pg-startup-growth",
+   "title": "Startup = Growth: why a few points a week decide the size of a company",
+   "summary": "Anthropic's sales grew 86 times in two years, a record among the giants. Paul Graham's essay of 2012 holds the sum behind it: a few points a week. What the number hides, from Homejoy's discounts to a vaccine's fall.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/pg-startup-growth-96df5a0ef1f3a7f0.jpg",
+    "alt": "Five bars show how many times bigger a company is after a year: 1.7 at 1% a week, 2.8 at 2%, 12.6 at 5%, 33.7 at 7% and 142 at 10%."
+   },
+   "path": "/blog/pg-startup-growth"
+  },
+  {
+   "slug": "pg-how-to-get-startup-ideas",
+   "title": "How to Get Startup Ideas: why Facebook began with a few thousand students",
+   "summary": "The social network most people say they use opened for one university. Paul Graham's essay of 2012 says why good ideas start so small, and why founders should notice them instead of inventing them. What a count of American firms says.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/pg-how-to-get-startup-ideas-caf38510761b06ca.jpg",
+    "alt": "Two bars: people who first made the product for themselves started 10.7% of all American firms alive after five years, and 46.6% of the innovative ones."
+   },
+   "path": "/blog/pg-how-to-get-startup-ideas"
+  },
+  {
+   "slug": "pg-founder-mode",
+   "title": "Founder Mode: why Nvidia gained $952 billion the day its founder came back",
+   "summary": "Nvidia's return of a founder brought the largest one-day gain of any company. Paul Graham's essay of 2024 says why founders in charge matter, with Airbnb as proof. What the change cost there, and what studies found.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/pg-founder-mode-63cef0286d04ab55.jpg",
+    "alt": "Bars show Airbnb's free cash flow: $0.1 billion in 2019, a loss of 0.7 in 2020, then 2.2, 3.4, 3.8, 4.5 and 4.6 in 2025."
+   },
+   "path": "/blog/pg-founder-mode"
+  },
+  {
+   "slug": "pg-do-things-that-dont-scale",
+   "title": "Do Things that Don't Scale: the camera that got Airbnb going",
+   "summary": "Airbnb takes $44 of every $100 the world spends on short home rentals. It began with a rented camera and a few visits. Paul Graham's essay of 2013 tells founders to win their first customers by hand, and leaves out when to stop.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/pg-do-things-that-dont-scale-923289f5b76b4125.jpg",
+    "alt": "Three bars show Airbnb's fees in the first three weeks of February 2009: $460, then $897, then $1428."
+   },
+   "path": "/blog/pg-do-things-that-dont-scale"
+  },
+  {
+   "slug": "pg-default-alive-or-default-dead",
+   "title": "Default Alive or Default Dead: the sum behind the largest loss a startup ever planned",
+   "summary": "OpenAI told investors it would burn $143 billion before it earns anything, more than any startup in history. Paul Graham's essay of 2015 holds the sum that shows when such a bet kills, and why half of founders never do it.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/pg-default-alive-or-default-dead-8ad57c6c0e2b2da5.jpg",
+    "alt": "Four bars show what 385 failed startups blamed: no money left 70%, a product too few wanted 43%, bad timing 29%, sales that cost too much 19%."
+   },
+   "path": "/blog/pg-default-alive-or-default-dead"
+  },
+  {
+   "slug": "next-big-thing-looks-like-a-toy",
+   "title": "He said the next big thing looks like a toy, then ranked first of all investors",
+   "summary": "In 2010 Chris Dixon wrote that the next big thing starts out looking like a toy. In 2022 Forbes ranked him first of the world's startup investors. Where the idea holds, from the telephone to ChatGPT, and the study that speaks against it.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/next-big-thing-looks-like-a-toy-a4cce851f3500131.jpg",
+    "alt": "Four rising bars. Bell telephones leased or in service: 778 in July 1877, 5,491 in December 1877, over 12,000 in July 1878 and some 22,000 in March 1879."
+   },
+   "path": "/blog/next-big-thing-looks-like-a-toy"
+  },
+  {
+   "slug": "law-of-shitty-clickthroughs",
+   "title": "The first web ads were clicked by 44%. Now it is about 3 in 1,000",
+   "summary": "The first banner ads in history went online in October 1994, and nearly half of the people who saw one clicked. Andrew Chen's law of 2012 explains the fall, and why each new kind of ad starts well. Search ads went the other way.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/law-of-shitty-clickthroughs-57ca13a0a51d5478.jpg",
+    "alt": "Four falling bars. The share of viewers who clicked on a web banner was 2% in 1995, about 1% in 1997, 0.5% in 1998 and 0.2% in 2000."
+   },
+   "path": "/blog/law-of-shitty-clickthroughs"
+  },
+  {
+   "slug": "how-to-get-rich",
+   "title": "How to Get Rich, Naval Ravikant on owning instead of selling hours",
+   "summary": "The first person ever worth a trillion dollars draws no salary at Tesla: the fortune is in shares. Naval Ravikant's podcast says why pay for hours never makes anyone rich. What it explains, what luck does, and why most founders still leave with nothing.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/how-to-get-rich-18c16c401b33d19a.jpg",
+    "alt": "Bar chart: the money that customers hold through AngelList, co-founded by Naval Ravikant, went from about 3 billion dollars in 2020 to 10 in 2021 and 14.7 in 2022."
+   },
+   "path": "/blog/how-to-get-rich"
+  },
+  {
+   "slug": "how-to-be-successful",
+   "title": "How To Be Successful, Sam Altman on a belief close to delusion",
+   "summary": "SpaceX made more than half of the world's rocket launches in 2025. Sam Altman had seen why in its factory, and built a list of 13 habits around a belief close to delusion. A study of optimists disagrees, and Altman broke his own rule about owning shares.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/how-to-be-successful-66c214428e5cc534.jpg",
+    "alt": "Bar chart: SpaceX launched 21 Falcon rockets in 2018, 13 in 2019, and then more every year up to 165 in 2025."
+   },
+   "path": "/blog/how-to-be-successful"
+  },
+  {
+   "slug": "four-fits",
+   "title": "Zynga owned the five top games on Facebook, then lost half its sales",
+   "summary": "Zynga ruled games on Facebook until its players moved to phones. Brian Balfour's four fits explain why: a product must suit its market, its price and the road to its customers. What became of the companies he named, and the count against him.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/four-fits-f4c660a497bb53b8.jpg",
+    "alt": "Four puzzle pieces named market, product, channel and price. Three fit together. The yellow one, price, stands apart because its shape does not match."
+   },
+   "path": "/blog/four-fits"
+  },
+  {
+   "slug": "all-revenue-is-not-created-equal",
+   "title": "All Revenue is Not Created Equal, Bill Gurley on what a sale is worth",
+   "summary": "Amazon sells more than any other company in the world, yet Apple is worth far more. Bill Gurley, an early investor in Uber, explained in 2011 why a dollar of sales is a treasure in one company and worth little in another. Where he was right, and where not.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/all-revenue-is-not-created-equal-7d6a7850feab051c.jpg",
+    "alt": "Bar chart: the price of one Uber share went from 7 cents in 2011, when Bill Gurley's firm bought, to $48.77 in 2015 and $45 in 2019."
+   },
+   "path": "/blog/all-revenue-is-not-created-equal"
+  },
+  {
+   "slug": "aggregation-theory",
+   "title": "Aggregation Theory: why five companies take most of the world's advertising",
+   "summary": "Five companies sell 58% of the world's advertising, and for the first time no traditional media company is in the top ten. In 2015 Ben Thompson had explained why: online, the money goes to whoever holds the customers.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/aggregation-theory-f7c3916ab2b68301.jpg",
+    "alt": "Bar chart: advertising sold by Google rose from $95.6 billion in 2017 to $294.7 billion in 2025."
+   },
+   "path": "/blog/aggregation-theory"
+  },
+  {
+   "slug": "1000-true-fans",
+   "title": "A writer raised $41.7 million from readers. One essay had explained how",
+   "summary": "In 2022, 185,341 readers paid one novelist directly, the record of Kickstarter. Kevin Kelly had described the idea in 2008: a thousand fans who buy everything are enough for a living. Seven weeks later he published the case against it.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/1000-true-fans-24b4cad89f45d3ca.jpg",
+    "alt": "Three bars. An average successful Kickstarter project has 241 backers, the essay asks for 1,000 fans, and Kelly's own photo books had 2,348 buyers in 2021."
+   },
+   "path": "/blog/1000-true-fans"
+  },
+  {
+   "slug": "zapier",
+   "title": "Zapier's links between apps are free to rewrite. In two years little is left",
+   "summary": "Zapier makes one application act when something happens in another: a web form fills a spreadsheet by itself. AI now writes such links on request. Customers' habit holds the business today, fades within two years, and nothing protects it after that.",
+   "date": "2026-12-30",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/zapier-ef201b575dbb939f.jpg",
+    "alt": "Strength of what protects Zapier, today and at 2, 5 and 10 years: customers' habit is weak at 2 years and gone at 5, data and trust are gone at 2."
+   },
+   "path": "/startups/zapier"
+  },
+  {
+   "slug": "flock-safety",
+   "title": "Flock Safety when software is free: cameras stay, consent decides",
+   "summary": "Reading a license plate is already free: open code does it. Flock Safety sells the pole, the camera, the upkeep and a network shared by police departments. Free software leaves those standing. Public consent is the part that can fail, and hundreds of customers have already left.",
+   "date": "2026-12-29",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/flock-safety-7d5f5ca686468547.jpg",
+    "alt": "Chart of what protects Flock Safety today and in 2, 5 and 10 years if software becomes free to make"
+   },
+   "path": "/startups/flock-safety"
+  }
+ ]
+}
