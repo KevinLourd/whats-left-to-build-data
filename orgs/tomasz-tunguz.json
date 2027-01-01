@@ -11,7 +11,7 @@
   {
    "medium": "blog",
    "mediumName": "Blog",
-   "count": 2,
+   "count": 3,
    "contents": [
     {
      "id": "c_89d9210b5ee7",
@@ -19,6 +19,13 @@
      "url": "https://tomtunguz.com/anthropics-s1-grew-eleven-fold/",
      "medium": "blog",
      "date": "2026-10-26"
+    },
+    {
+     "id": "c_cc3d2f493681",
+     "title": "Is There a No Man's Land in SaaS ACVs?",
+     "url": "https://tomtunguz.com/no-mans-land-saas/",
+     "medium": "blog",
+     "date": "2017-04-21"
     },
     {
      "id": "c_6389e694e987",

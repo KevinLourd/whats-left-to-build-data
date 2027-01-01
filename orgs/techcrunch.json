@@ -11,7 +11,7 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 28,
+   "count": 32,
    "contents": [
     {
      "id": "c_28175a595e60",
@@ -26,6 +26,13 @@
      "url": "https://techcrunch.com/2026/09/24/twenty-minutes-with-the-ceo-of-elevenlabs-now-reportedly-valued-at-22-billion/",
      "medium": "press",
      "date": "2026-09-24"
+    },
+    {
+     "id": "c_256bf0a4b841",
+     "title": "Lovable says it has hit $500M in annualized revenue",
+     "url": "https://techcrunch.com/2026/06/09/lovable-says-it-has-hit-500m-in-annualized-revenue-with-1-million-new-projects-a-week/",
+     "medium": "press",
+     "date": "2026-06-09"
     },
     {
      "id": "c_891dfe02cead",
@@ -112,6 +119,13 @@
      "date": "2023-09"
     },
     {
+     "id": "c_2af477c034ca",
+     "title": "Take-Two completes $12.7B acquisition of mobile games giant Zynga",
+     "url": "https://techcrunch.com/2022/05/23/take-two-completes-acquisition-of-mobile-games-giant-zynga",
+     "medium": "press",
+     "date": "2022-05-23"
+    },
+    {
      "id": "c_dc97f3284307",
      "title": "YC advises founders to 'plan for the worst' amid market teardown",
      "url": "https://techcrunch.com/2022/05/19/yc-advises-founders-to-plan-for-the-worst/",
@@ -175,11 +189,25 @@
      "date": "2018-09-28"
     },
     {
+     "id": "c_1d98d231a134",
+     "title": "Wonderschool gets $2M to help solve America's childcare quandary",
+     "url": "https://techcrunch.com/2017/06/19/wonderschool-gets-2m-to-help-solve-americas-childcare-quandary/",
+     "medium": "press",
+     "date": "2017-06-19"
+    },
+    {
      "id": "c_7ff451fc4a2d",
      "title": "Sam Altman Taking Over As President Of Y Combinator",
      "url": "https://techcrunch.com/2014/02/21/sam-altman-taking-over-as-president-of-y-combinator-replacing-paul-graham-at-the-helm",
      "medium": "press",
      "date": "2014-02-21"
+    },
+    {
+     "id": "c_7446733663e2",
+     "title": "Facebook Snubs Zynga's CityVille As Most Popular Game",
+     "url": "https://techcrunch.com/?p=472804",
+     "medium": "press",
+     "date": "2011-12-21"
     },
     {
      "id": "c_46d9b98b311e",

@@ -1,0 +1,68 @@
+{
+ "id": "o_brian-balfour",
+ "slug": "brian-balfour",
+ "name": "Brian Balfour",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 7,
+   "contents": [
+    {
+     "id": "c_37685a524e44",
+     "title": "The Four Fits: A Growth Framework for the AI Era",
+     "url": "https://blog.brianbalfour.com/p/the-four-fits-a-growth-framework",
+     "medium": "blog",
+     "date": "2025-09-25"
+    },
+    {
+     "id": "c_0d2e1af92b0f",
+     "title": "Product Channel Fit Will Make or Break Your Growth Strategy",
+     "url": "https://brianbalfour.com/essays/product-channel-fit-for-growth",
+     "medium": "blog",
+     "date": "2017-07-12"
+    },
+    {
+     "id": "c_b0cf67ee145d",
+     "title": "Get Out of the ARPU-CAC Danger Zone with Channel Model Fit",
+     "url": "https://brianbalfour.com/essays/channel-model-fit-for-user-acquisition",
+     "medium": "blog",
+     "date": "2017-07"
+    },
+    {
+     "id": "c_85f928a6cec5",
+     "title": "The Model Market Fit Threshold",
+     "url": "https://brianbalfour.com/essays/model-market-fit-threshold-for-growth",
+     "medium": "blog",
+     "date": "2017-07"
+    },
+    {
+     "id": "c_6d5b5bb4c1dc",
+     "title": "Why Product Market Fit Isn't Enough",
+     "url": "https://brianbalfour.com/essays/product-market-fit-isnt-enough",
+     "medium": "blog",
+     "date": "2017-06-28"
+    },
+    {
+     "id": "c_40ab9207b14a",
+     "title": "Four Fits For $100M+ Growth",
+     "url": "https://brianbalfour.com/four-fits-growth-framework",
+     "medium": "blog",
+     "date": "2017-06-28"
+    },
+    {
+     "id": "c_b27d1c76f5f5",
+     "title": "Four Fits case study: HubSpot Sales",
+     "url": "https://brianbalfour.com/essays/hubspot-growth-framework-100m",
+     "medium": "blog",
+     "date": "2017"
+    }
+   ]
+  }
+ ]
+}

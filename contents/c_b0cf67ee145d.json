@@ -1,0 +1,28 @@
+{
+ "id": "c_b0cf67ee145d",
+ "title": "Get Out of the ARPU-CAC Danger Zone with Channel Model Fit",
+ "url": "https://brianbalfour.com/essays/channel-model-fit-for-user-acquisition",
+ "medium": "blog",
+ "date": "2017-07",
+ "host": "brianbalfour.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_brian-balfour",
+   "slug": "brian-balfour",
+   "name": "Brian Balfour"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "four-fits"
+ ]
+}

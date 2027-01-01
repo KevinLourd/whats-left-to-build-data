@@ -1,0 +1,40 @@
+{
+ "id": "o_u-s-securities-and-exchange-commission",
+ "slug": "u-s-securities-and-exchange-commission",
+ "name": "U.S. Securities and Exchange Commission",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 3,
+   "contents": [
+    {
+     "id": "c_2620373c6f78",
+     "title": "Zynga annual report for 2016 (Form 10-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1439404/000156459017001775/znga-10k_20161231.htm",
+     "medium": "official",
+     "date": "2017-02"
+    },
+    {
+     "id": "c_92d4c0d5e198",
+     "title": "Zynga annual report for 2013 (Form 10-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1439404/000119312514062902/d652612d10k.htm",
+     "medium": "official",
+     "date": "2014-02"
+    },
+    {
+     "id": "c_ff1fdd91c87d",
+     "title": "Zynga prospectus (Form S-1), March 2012",
+     "url": "https://www.sec.gov/Archives/edgar/data/1439404/000119312512113668/d312579ds1.htm",
+     "medium": "official",
+     "date": "2012-03"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "o_rodrigo-fernandes",
+ "slug": "rodrigo-fernandes",
+ "name": "Rodrigo Fernandes",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_9bd7ec4b3af3",
+     "title": "Comments on the 2025 essay",
+     "url": "https://blog.brianbalfour.com/p/the-four-fits-a-growth-framework/comments",
+     "medium": "blog",
+     "date": "2025-10-01"
+    }
+   ]
+  }
+ ]
+}

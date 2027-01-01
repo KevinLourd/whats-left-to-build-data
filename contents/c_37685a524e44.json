@@ -1,0 +1,28 @@
+{
+ "id": "c_37685a524e44",
+ "title": "The Four Fits: A Growth Framework for the AI Era",
+ "url": "https://blog.brianbalfour.com/p/the-four-fits-a-growth-framework",
+ "medium": "blog",
+ "date": "2025-09-25",
+ "host": "blog.brianbalfour.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_brian-balfour",
+   "slug": "brian-balfour",
+   "name": "Brian Balfour"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "four-fits"
+ ]
+}

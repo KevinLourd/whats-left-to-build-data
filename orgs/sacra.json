@@ -11,8 +11,15 @@
   {
    "medium": "report",
    "mediumName": "Report",
-   "count": 2,
+   "count": 3,
    "contents": [
+    {
+     "id": "c_b14075061fd9",
+     "title": "Lovable revenue, valuation and funding",
+     "url": "https://www.sacra.com/c/lovable",
+     "medium": "report",
+     "date": "2026"
+    },
     {
      "id": "c_90966ee605dd",
      "title": "Flock Safety",

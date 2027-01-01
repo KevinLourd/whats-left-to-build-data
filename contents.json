@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 578,
+ "count": 598,
  "contents": [
   {
    "id": "c_7fcc8526ef74",
@@ -1267,6 +1267,14 @@
    "about": "Lotti Siniscalco, emcap.substack.com"
   },
   {
+   "id": "c_256bf0a4b841",
+   "title": "Lovable says it has hit $500M in annualized revenue",
+   "url": "https://techcrunch.com/2026/06/09/lovable-says-it-has-hit-500m-in-annualized-revenue-with-1-million-new-projects-a-week/",
+   "medium": "press",
+   "date": "2026-06-09",
+   "about": "TechCrunch, techcrunch.com"
+  },
+  {
    "id": "c_40fc163684b1",
    "title": "How Agents Work With Parallel Agents",
    "url": "https://mergify.com/blog/how-agents-work-with-parallel-agents",
@@ -2163,6 +2171,14 @@
    "about": "Stratechery, stratechery.com"
   },
   {
+   "id": "c_b14075061fd9",
+   "title": "Lovable revenue, valuation and funding",
+   "url": "https://www.sacra.com/c/lovable",
+   "medium": "report",
+   "date": "2026",
+   "about": "Sacra, sacra.com"
+  },
+  {
    "id": "c_ae33c0ffb993",
    "title": "How tech workers are feeling in 2026",
    "url": "https://www.lennysnewsletter.com/p/how-tech-workers-are-feeling-in-2026",
@@ -2355,6 +2371,14 @@
    "about": "Nithin Kaimal, bvp.com"
   },
   {
+   "id": "c_6771150a1e3d",
+   "title": "Chegg cuts 45% of staff as AI reshapes online learning business",
+   "url": "https://www.foxbusiness.com/technology/chegg-lay-off-45-workforce-ai-google-traffic-shifts-batter-business",
+   "medium": "press",
+   "date": "2025-10-28",
+   "about": "Fox Business, foxbusiness.com"
+  },
+  {
    "id": "c_66ec5d980db7",
    "title": "Just Talk To It",
    "url": "https://steipete.me/posts/just-talk-to-it",
@@ -2377,6 +2401,22 @@
    "medium": "press",
    "date": "2025-10-03",
    "about": "TechCrunch, techcrunch.com"
+  },
+  {
+   "id": "c_9bd7ec4b3af3",
+   "title": "Comments on the 2025 essay",
+   "url": "https://blog.brianbalfour.com/p/the-four-fits-a-growth-framework/comments",
+   "medium": "blog",
+   "date": "2025-10-01",
+   "about": "Rodrigo Fernandes, blog.brianbalfour.com"
+  },
+  {
+   "id": "c_37685a524e44",
+   "title": "The Four Fits: A Growth Framework for the AI Era",
+   "url": "https://blog.brianbalfour.com/p/the-four-fits-a-growth-framework",
+   "medium": "blog",
+   "date": "2025-09-25",
+   "about": "Brian Balfour, blog.brianbalfour.com"
   },
   {
    "id": "c_f0400d6f3e41",
@@ -2963,6 +3003,14 @@
    "about": "Pew Research Center, pewresearch.org"
   },
   {
+   "id": "c_a6bbcb148c3a",
+   "title": "Blue Apron is sold for $103 million",
+   "url": "https://fortune.com/2023/09/29/blue-apron-is-sold-for-103-million-it-was-once-valued-at-1-9-billion/",
+   "medium": "press",
+   "date": "2023-09-29",
+   "about": "Fortune, fortune.com"
+  },
+  {
    "id": "c_287d473300c3",
    "title": "YC and rival accelerator Neo",
    "url": "https://techcrunch.com/?p=2603730",
@@ -3099,12 +3147,28 @@
    "about": "NBER, nber.org"
   },
   {
+   "id": "c_2af477c034ca",
+   "title": "Take-Two completes $12.7B acquisition of mobile games giant Zynga",
+   "url": "https://techcrunch.com/2022/05/23/take-two-completes-acquisition-of-mobile-games-giant-zynga",
+   "medium": "press",
+   "date": "2022-05-23",
+   "about": "TechCrunch, techcrunch.com"
+  },
+  {
    "id": "c_dc97f3284307",
    "title": "YC advises founders to 'plan for the worst' amid market teardown",
    "url": "https://techcrunch.com/2022/05/19/yc-advises-founders-to-plan-for-the-worst/",
    "medium": "press",
    "date": "2022-05-19",
    "about": "TechCrunch, techcrunch.com"
+  },
+  {
+   "id": "c_3408124869e0",
+   "title": "Analysing the reality of the $1 to $100m journey in SaaS",
+   "url": "https://Notion.vc/resources/analysing-the-reality-of-the-1-to-100m-journey-in-saas-with-stephen-millard",
+   "medium": "report",
+   "date": "2022-04-27",
+   "about": "Notion Capital, Notion.vc"
   },
   {
    "id": "c_8836fb176c1a",
@@ -3579,12 +3643,68 @@
    "about": "Gwern.net, gwern.net"
   },
   {
+   "id": "c_0d2e1af92b0f",
+   "title": "Product Channel Fit Will Make or Break Your Growth Strategy",
+   "url": "https://brianbalfour.com/essays/product-channel-fit-for-growth",
+   "medium": "blog",
+   "date": "2017-07-12",
+   "about": "Brian Balfour, brianbalfour.com"
+  },
+  {
+   "id": "c_b0cf67ee145d",
+   "title": "Get Out of the ARPU-CAC Danger Zone with Channel Model Fit",
+   "url": "https://brianbalfour.com/essays/channel-model-fit-for-user-acquisition",
+   "medium": "blog",
+   "date": "2017-07",
+   "about": "Brian Balfour, brianbalfour.com"
+  },
+  {
+   "id": "c_85f928a6cec5",
+   "title": "The Model Market Fit Threshold",
+   "url": "https://brianbalfour.com/essays/model-market-fit-threshold-for-growth",
+   "medium": "blog",
+   "date": "2017-07",
+   "about": "Brian Balfour, brianbalfour.com"
+  },
+  {
+   "id": "c_6d5b5bb4c1dc",
+   "title": "Why Product Market Fit Isn't Enough",
+   "url": "https://brianbalfour.com/essays/product-market-fit-isnt-enough",
+   "medium": "blog",
+   "date": "2017-06-28",
+   "about": "Brian Balfour, brianbalfour.com"
+  },
+  {
+   "id": "c_40ab9207b14a",
+   "title": "Four Fits For $100M+ Growth",
+   "url": "https://brianbalfour.com/four-fits-growth-framework",
+   "medium": "blog",
+   "date": "2017-06-28",
+   "about": "Brian Balfour, brianbalfour.com"
+  },
+  {
+   "id": "c_1d98d231a134",
+   "title": "Wonderschool gets $2M to help solve America's childcare quandary",
+   "url": "https://techcrunch.com/2017/06/19/wonderschool-gets-2m-to-help-solve-americas-childcare-quandary/",
+   "medium": "press",
+   "date": "2017-06-19",
+   "about": "TechCrunch, techcrunch.com"
+  },
+  {
    "id": "c_79539b71fe5d",
    "title": "Nvidia CEO: Software Is Eating the World, but AI Is Going to Eat Software",
    "url": "https://www.technologyreview.com/2017/05/12/151722/nvidia-ceo-software-is-eating-the-world-but-ai-is-going-to-eat-software/",
    "medium": "press",
    "date": "2017-05-12",
    "about": "MIT Technology Review, technologyreview.com"
+  },
+  {
+   "id": "c_cc3d2f493681",
+   "title": "Is There a No Man's Land in SaaS ACVs?",
+   "url": "https://tomtunguz.com/no-mans-land-saas/",
+   "medium": "blog",
+   "date": "2017-04-21",
+   "about": "Tomasz Tunguz, tomtunguz.com"
   },
   {
    "id": "c_de9b2300adc8",
@@ -3595,12 +3715,28 @@
    "about": "US Census Bureau, www2.census.gov"
   },
   {
+   "id": "c_2620373c6f78",
+   "title": "Zynga annual report for 2016 (Form 10-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1439404/000156459017001775/znga-10k_20161231.htm",
+   "medium": "official",
+   "date": "2017-02",
+   "about": "U.S. Securities and Exchange Commission, sec.gov"
+  },
+  {
    "id": "c_b82637630545",
    "title": "A better future for news",
    "url": "https://on.substack.com/p/a-better-future-for-news",
    "medium": "company",
    "date": "2017",
    "about": "Substack, on.substack.com"
+  },
+  {
+   "id": "c_b27d1c76f5f5",
+   "title": "Four Fits case study: HubSpot Sales",
+   "url": "https://brianbalfour.com/essays/hubspot-growth-framework-100m",
+   "medium": "blog",
+   "date": "2017",
+   "about": "Brian Balfour, brianbalfour.com"
   },
   {
    "id": "c_ab0df81cc90a",
@@ -3739,6 +3875,14 @@
    "about": "Y Combinator, ycombinator.com"
   },
   {
+   "id": "c_92d4c0d5e198",
+   "title": "Zynga annual report for 2013 (Form 10-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1439404/000119312514062902/d652612d10k.htm",
+   "medium": "official",
+   "date": "2014-02",
+   "about": "U.S. Securities and Exchange Commission, sec.gov"
+  },
+  {
    "id": "c_611bea2a59c4",
    "title": "Do Things that Don't Scale",
    "url": "http://www.paulgraham.com/ds.html",
@@ -3803,6 +3947,14 @@
    "about": "Oracle, filed with the SEC, sec.gov"
   },
   {
+   "id": "c_ff1fdd91c87d",
+   "title": "Zynga prospectus (Form S-1), March 2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/1439404/000119312512113668/d312579ds1.htm",
+   "medium": "official",
+   "date": "2012-03",
+   "about": "U.S. Securities and Exchange Commission, sec.gov"
+  },
+  {
    "id": "c_512c8af94954",
    "title": "How Y Combinator Started",
    "url": "http://www.paulgraham.com/ycstart.html",
@@ -3825,6 +3977,14 @@
    "medium": "report",
    "date": "2012-02",
    "about": "Shah, Winston Smith and Reedy, Kauffman Foundation, sonalishah.web.illinois.edu"
+  },
+  {
+   "id": "c_7446733663e2",
+   "title": "Facebook Snubs Zynga's CityVille As Most Popular Game",
+   "url": "https://techcrunch.com/?p=472804",
+   "medium": "press",
+   "date": "2011-12-21",
+   "about": "TechCrunch, techcrunch.com"
   },
   {
    "id": "c_46d9b98b311e",

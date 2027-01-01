@@ -11,7 +11,7 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 2,
+   "count": 3,
    "contents": [
     {
      "id": "c_bf453dc96436",
@@ -19,6 +19,13 @@
      "url": "https://www.foxbusiness.com/retail/barnes-noble-open-60-new-stores-2026",
      "medium": "press",
      "date": "2025-12-23"
+    },
+    {
+     "id": "c_6771150a1e3d",
+     "title": "Chegg cuts 45% of staff as AI reshapes online learning business",
+     "url": "https://www.foxbusiness.com/technology/chegg-lay-off-45-workforce-ai-google-traffic-shifts-batter-business",
+     "medium": "press",
+     "date": "2025-10-28"
     },
     {
      "id": "c_dbf30fe47551",

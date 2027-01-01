@@ -11,7 +11,7 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 9,
+   "count": 10,
    "contents": [
     {
      "id": "c_b7ce9b4d0e07",
@@ -54,6 +54,13 @@
      "url": "https://fortune.com/2024/09/08/founder-mode-vs-manager-mode-meaning-paul-graham-essay/",
      "medium": "press",
      "date": "2024-09-08"
+    },
+    {
+     "id": "c_a6bbcb148c3a",
+     "title": "Blue Apron is sold for $103 million",
+     "url": "https://fortune.com/2023/09/29/blue-apron-is-sold-for-103-million-it-was-once-valued-at-1-9-billion/",
+     "medium": "press",
+     "date": "2023-09-29"
     },
     {
      "id": "c_4c800cca5d39",

@@ -1,0 +1,28 @@
+{
+ "id": "c_a6bbcb148c3a",
+ "title": "Blue Apron is sold for $103 million",
+ "url": "https://fortune.com/2023/09/29/blue-apron-is-sold-for-103-million-it-was-once-valued-at-1-9-billion/",
+ "medium": "press",
+ "date": "2023-09-29",
+ "host": "fortune.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_fortune",
+   "slug": "fortune",
+   "name": "Fortune"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "four-fits"
+ ]
+}

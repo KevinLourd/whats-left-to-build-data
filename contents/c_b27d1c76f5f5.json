@@ -1,0 +1,28 @@
+{
+ "id": "c_b27d1c76f5f5",
+ "title": "Four Fits case study: HubSpot Sales",
+ "url": "https://brianbalfour.com/essays/hubspot-growth-framework-100m",
+ "medium": "blog",
+ "date": "2017",
+ "host": "brianbalfour.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_brian-balfour",
+   "slug": "brian-balfour",
+   "name": "Brian Balfour"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "four-fits"
+ ]
+}

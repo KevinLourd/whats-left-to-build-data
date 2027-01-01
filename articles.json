@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 17,
+ "count": 18,
  "articles": [
   {
    "slug": "why-start-a-company-now",
@@ -140,6 +140,16 @@
    "hero": {
     "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/how-to-be-successful-66c214428e5cc534.jpg",
     "alt": "Bar chart: SpaceX launched 21 Falcon rockets in 2018, 13 in 2019, and then more every year up to 165 in 2025."
+   }
+  },
+  {
+   "slug": "four-fits",
+   "title": "Zynga owned the five top games on Facebook, then lost half its sales",
+   "summary": "Zynga ruled games on Facebook until its players moved to phones. Brian Balfour's four fits explain why: a product must suit its market, its price and the road to its customers. What became of the companies he named, and the count against him.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/four-fits-f4c660a497bb53b8.jpg",
+    "alt": "Four puzzle pieces named market, product, channel and price. Three fit together. The yellow one, price, stands apart because its shape does not match."
    }
   },
   {

@@ -1,0 +1,28 @@
+{
+ "id": "c_92d4c0d5e198",
+ "title": "Zynga annual report for 2013 (Form 10-K)",
+ "url": "https://www.sec.gov/Archives/edgar/data/1439404/000119312514062902/d652612d10k.htm",
+ "medium": "official",
+ "date": "2014-02",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_u-s-securities-and-exchange-commission",
+   "slug": "u-s-securities-and-exchange-commission",
+   "name": "U.S. Securities and Exchange Commission"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "four-fits"
+ ]
+}
