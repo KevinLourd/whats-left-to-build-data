@@ -1,0 +1,26 @@
+{
+ "id": "o_nicola-giunchi",
+ "slug": "nicola-giunchi",
+ "name": "Nicola Giunchi",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_76c930330af9",
+     "title": "Is Anthropic the fastest-growing company in history?",
+     "url": "https://nicolagiunchi.it/en/blog/anthropic-record-crescita-ricavi/",
+     "medium": "blog",
+     "date": "2026-12"
+    }
+   ]
+  }
+ ]
+}

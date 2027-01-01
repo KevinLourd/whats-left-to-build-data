@@ -11,7 +11,7 @@
   {
    "medium": "blog",
    "mediumName": "Blog",
-   "count": 6,
+   "count": 7,
    "contents": [
     {
      "id": "c_278ac10fa14b",
@@ -33,6 +33,13 @@
      "url": "http://www.paulgraham.com/startupideas.html",
      "medium": "blog",
      "date": "2012-11"
+    },
+    {
+     "id": "c_205b6dbb9d28",
+     "title": "Startup = Growth",
+     "url": "http://www.paulgraham.com/growth.html",
+     "medium": "blog",
+     "date": "2012-09"
     },
     {
      "id": "c_512c8af94954",

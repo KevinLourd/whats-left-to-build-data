@@ -1,0 +1,26 @@
+{
+ "id": "o_buzzfeed-news",
+ "slug": "buzzfeed-news",
+ "name": "BuzzFeed News",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_01e1a5f05c89",
+     "title": "Facebook Bought Instagram To Neutralize A Competitor, Emails Show",
+     "url": "https://www.buzzfeednews.com/article/craigsilverman/tech-antitrust-hearing-facebook-congress-zuckerberg",
+     "medium": "press",
+     "date": "2020-07-29"
+    }
+   ]
+  }
+ ]
+}

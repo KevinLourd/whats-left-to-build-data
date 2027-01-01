@@ -1,0 +1,28 @@
+{
+ "id": "c_bf631e9902b5",
+ "title": "Growth",
+ "url": "https://avc.com/2012/09/growth/",
+ "medium": "blog",
+ "date": "2012-09-22",
+ "host": "avc.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_avc",
+   "slug": "avc",
+   "name": "AVC"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-startup-growth"
+ ]
+}

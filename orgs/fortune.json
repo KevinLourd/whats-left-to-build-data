@@ -11,7 +11,7 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 2,
+   "count": 4,
    "contents": [
     {
      "id": "c_c7000f1cf7e9",
@@ -26,6 +26,20 @@
      "url": "https://dc.fortune.com/2026/02/13/marc-andreessen-software-eating-the-world-saaspocalypse-morgan-stanley-gut-check-displaced-labor/",
      "medium": "press",
      "date": "2026-02-13"
+    },
+    {
+     "id": "c_4c800cca5d39",
+     "title": "PayPal's first day of trading after eBay spinoff",
+     "url": "https://fortune.com/2015/07/20/paypal-ebay-split-valuation/",
+     "medium": "press",
+     "date": "2015-07-20"
+    },
+    {
+     "id": "c_cbe9909964ec",
+     "title": "Homejoy is closing",
+     "url": "https://fortune.com/2015/07/17/homejoy-closing-cleaning-google/",
+     "medium": "press",
+     "date": "2015-07-17"
     }
    ]
   },

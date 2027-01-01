@@ -1,0 +1,28 @@
+{
+ "id": "c_4c800cca5d39",
+ "title": "PayPal's first day of trading after eBay spinoff",
+ "url": "https://fortune.com/2015/07/20/paypal-ebay-split-valuation/",
+ "medium": "press",
+ "date": "2015-07-20",
+ "host": "fortune.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_fortune",
+   "slug": "fortune",
+   "name": "Fortune"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-startup-growth"
+ ]
+}

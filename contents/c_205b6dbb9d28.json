@@ -1,0 +1,28 @@
+{
+ "id": "c_205b6dbb9d28",
+ "title": "Startup = Growth",
+ "url": "http://www.paulgraham.com/growth.html",
+ "medium": "blog",
+ "date": "2012-09",
+ "host": "paulgraham.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_paul-graham",
+   "slug": "paul-graham",
+   "name": "Paul Graham"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-startup-growth"
+ ]
+}

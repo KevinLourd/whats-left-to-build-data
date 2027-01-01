@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 8,
+ "count": 9,
  "articles": [
   {
    "slug": "why-start-a-company-now",
@@ -70,6 +70,16 @@
    "hero": {
     "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/status-as-a-service-c1003e183f3a8608.jpg",
     "alt": "Bar chart: the share of American teenagers who say they use Facebook went from 71% in 2014-15 to 32% in 2022 and 31% in 2025."
+   }
+  },
+  {
+   "slug": "pg-startup-growth",
+   "title": "Startup = Growth: why a few points a week decide the size of a company",
+   "summary": "Anthropic's sales grew 86 times in two years, a record among the giants. Paul Graham's essay of 2012 holds the sum behind it: a few points a week. What the number hides, from Homejoy's discounts to a vaccine's fall.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/pg-startup-growth-96df5a0ef1f3a7f0.jpg",
+    "alt": "Five bars show how many times bigger a company is after a year: 1.7 at 1% a week, 2.8 at 2%, 12.6 at 5%, 33.7 at 7% and 142 at 10%."
    }
   },
   {

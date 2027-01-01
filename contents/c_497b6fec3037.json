@@ -1,0 +1,28 @@
+{
+ "id": "c_497b6fec3037",
+ "title": "Reconsider",
+ "url": "https://m.signalvnoise.com/reconsider/",
+ "medium": "blog",
+ "date": "2015-11-04",
+ "host": "m.signalvnoise.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_signal-v-noise",
+   "slug": "signal-v-noise",
+   "name": "Signal v. Noise"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-startup-growth"
+ ]
+}

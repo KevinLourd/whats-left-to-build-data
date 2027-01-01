@@ -140,6 +140,20 @@
      "date": null
     }
    ]
+  },
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_aec14136956d",
+     "title": "Homejoy",
+     "url": "https://www.ycombinator.com/companies/homejoy",
+     "medium": "official",
+     "date": null
+    }
+   ]
   }
  ]
 }

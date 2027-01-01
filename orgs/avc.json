@@ -1,0 +1,26 @@
+{
+ "id": "o_avc",
+ "slug": "avc",
+ "name": "AVC",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_bf631e9902b5",
+     "title": "Growth",
+     "url": "https://avc.com/2012/09/growth/",
+     "medium": "blog",
+     "date": "2012-09-22"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "c_cbe9909964ec",
+ "title": "Homejoy is closing",
+ "url": "https://fortune.com/2015/07/17/homejoy-closing-cleaning-google/",
+ "medium": "press",
+ "date": "2015-07-17",
+ "host": "fortune.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_fortune",
+   "slug": "fortune",
+   "name": "Fortune"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-startup-growth"
+ ]
+}

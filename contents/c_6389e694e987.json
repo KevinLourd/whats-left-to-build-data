@@ -1,0 +1,28 @@
+{
+ "id": "c_6389e694e987",
+ "title": "How Fast Does a SaaS Startup Have to Grow to Survive?",
+ "url": "https://tomtunguz.com/grow-fast-or-die-slow/",
+ "medium": "blog",
+ "date": "2016-07-27",
+ "host": "tomtunguz.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_tomasz-tunguz",
+   "slug": "tomasz-tunguz",
+   "name": "Tomasz Tunguz"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-startup-growth"
+ ]
+}

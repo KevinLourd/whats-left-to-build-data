@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 193,
+ "count": 201,
  "orgs": [
   {
    "id": "o_36kr-from-the-information",
@@ -135,9 +135,31 @@
    "maps": []
   },
   {
+   "id": "o_associated-press-abc7",
+   "slug": "associated-press-abc7",
+   "name": "Associated Press, ABC7",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_atlassian",
    "slug": "atlassian",
    "name": "Atlassian",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_avc",
+   "slug": "avc",
+   "name": "AVC",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -253,6 +275,17 @@
    "country": null,
    "people": 0,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_buzzfeed-news",
+   "slug": "buzzfeed-news",
+   "name": "BuzzFeed News",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -659,7 +692,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 3,
+   "contents": 5,
    "maps": []
   },
   {
@@ -692,7 +725,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 2,
    "maps": []
   },
   {
@@ -850,6 +883,17 @@
    "maps": []
   },
   {
+   "id": "o_harvard-business-school-digital-initiative",
+   "slug": "harvard-business-school-digital-initiative",
+   "name": "Harvard Business School, Digital Initiative",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_harvard-law-school-forum",
    "slug": "harvard-law-school-forum",
    "name": "Harvard Law School Forum",
@@ -968,6 +1012,17 @@
    "country": null,
    "people": 0,
    "contents": 3,
+   "maps": []
+  },
+  {
+   "id": "o_journal-of-business-venturing",
+   "slug": "journal-of-business-venturing",
+   "name": "Journal of Business Venturing",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -1279,6 +1334,17 @@
    "maps": []
   },
   {
+   "id": "o_nicola-giunchi",
+   "slug": "nicola-giunchi",
+   "name": "Nicola Giunchi",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_nomads",
    "slug": "nomads",
    "name": "Nomads",
@@ -1407,7 +1473,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 6,
+   "contents": 7,
    "maps": []
   },
   {
@@ -1623,6 +1689,17 @@
    "id": "o_shah-winston-smith-and-reedy-kauffman-foundation",
    "slug": "shah-winston-smith-and-reedy-kauffman-foundation",
    "name": "Shah, Winston Smith and Reedy, Kauffman Foundation",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_signal-v-noise",
+   "slug": "signal-v-noise",
+   "name": "Signal v. Noise",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -1884,6 +1961,17 @@
    "maps": []
   },
   {
+   "id": "o_tomasz-tunguz",
+   "slug": "tomasz-tunguz",
+   "name": "Tomasz Tunguz",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_tradingkey",
    "slug": "tradingkey",
    "name": "TradingKey",
@@ -2056,7 +2144,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 18,
+   "contents": 19,
    "maps": []
   },
   {

@@ -1,0 +1,28 @@
+{
+ "id": "c_aec14136956d",
+ "title": "Homejoy",
+ "url": "https://www.ycombinator.com/companies/homejoy",
+ "medium": "official",
+ "date": null,
+ "host": "ycombinator.com",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_y-combinator",
+   "slug": "y-combinator",
+   "name": "Y Combinator"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-startup-growth"
+ ]
+}

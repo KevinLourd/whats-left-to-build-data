@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 383,
+ "count": 396,
  "contents": [
   {
    "id": "c_eb3bbaf1174c",
@@ -249,6 +249,14 @@
    "medium": "paper",
    "date": "2026-12",
    "about": "NBER, nber.org"
+  },
+  {
+   "id": "c_76c930330af9",
+   "title": "Is Anthropic the fastest-growing company in history?",
+   "url": "https://nicolagiunchi.it/en/blog/anthropic-record-crescita-ricavi/",
+   "medium": "blog",
+   "date": "2026-12",
+   "about": "Nicola Giunchi, nicolagiunchi.it"
   },
   {
    "id": "c_677148185d68",
@@ -1595,6 +1603,14 @@
    "about": "SiliconANGLE, siliconangle.com"
   },
   {
+   "id": "c_c0481e896d95",
+   "title": "Meta prevails in historic FTC antitrust case",
+   "url": "https://abc7.com/post/meta-prevails-historic-ftc-antitrust-case-have-break-off-whatsapp-instagram/18170444/",
+   "medium": "press",
+   "date": "2025-11-18",
+   "about": "Associated Press, ABC7, abc7.com"
+  },
+  {
    "id": "c_75110d9603f2",
    "title": "Federal Trade Commission v. Meta Platforms, Inc., course excerpt",
    "url": "https://picker.uchicago.edu/antitrust/Supplement5.pdf",
@@ -2267,6 +2283,14 @@
    "about": "Remains of the Day, eugenewei.com"
   },
   {
+   "id": "c_01e1a5f05c89",
+   "title": "Facebook Bought Instagram To Neutralize A Competitor, Emails Show",
+   "url": "https://www.buzzfeednews.com/article/craigsilverman/tech-antitrust-hearing-facebook-congress-zuckerberg",
+   "medium": "press",
+   "date": "2020-07-29",
+   "about": "BuzzFeed News, buzzfeednews.com"
+  },
+  {
    "id": "c_03321d3f76e0",
    "title": "Facebook is shutting down Lasso, its TikTok clone",
    "url": "https://techcrunch.com/2020/07/01/lasso-facebook-tiktok-shut-down/",
@@ -2427,6 +2451,38 @@
    "about": "Brad Feld, feld.com"
   },
   {
+   "id": "c_6389e694e987",
+   "title": "How Fast Does a SaaS Startup Have to Grow to Survive?",
+   "url": "https://tomtunguz.com/grow-fast-or-die-slow/",
+   "medium": "blog",
+   "date": "2016-07-27",
+   "about": "Tomasz Tunguz, tomtunguz.com"
+  },
+  {
+   "id": "c_497b6fec3037",
+   "title": "Reconsider",
+   "url": "https://m.signalvnoise.com/reconsider/",
+   "medium": "blog",
+   "date": "2015-11-04",
+   "about": "Signal v. Noise, m.signalvnoise.com"
+  },
+  {
+   "id": "c_4c800cca5d39",
+   "title": "PayPal's first day of trading after eBay spinoff",
+   "url": "https://fortune.com/2015/07/20/paypal-ebay-split-valuation/",
+   "medium": "press",
+   "date": "2015-07-20",
+   "about": "Fortune, fortune.com"
+  },
+  {
+   "id": "c_cbe9909964ec",
+   "title": "Homejoy is closing",
+   "url": "https://fortune.com/2015/07/17/homejoy-closing-cleaning-google/",
+   "medium": "press",
+   "date": "2015-07-17",
+   "about": "Fortune, fortune.com"
+  },
+  {
    "id": "c_c42b83e6f20d",
    "title": "Teens, Social Media & Technology Overview 2015",
    "url": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/04/PI_TeensandTech_Update2015_0409151.pdf",
@@ -2441,6 +2497,14 @@
    "medium": "official",
    "date": "2015-02",
    "about": "US Census Bureau, www2.census.gov"
+  },
+  {
+   "id": "c_dbf30fe47551",
+   "title": "EBay to Spin Off PayPal in 2015",
+   "url": "https://www.foxbusiness.com/features/ebay-to-spin-off-paypal-in-2015",
+   "medium": "press",
+   "date": "2014-09-30",
+   "about": "Fox Business, foxbusiness.com"
   },
   {
    "id": "c_837c95bae9ed",
@@ -2472,6 +2536,22 @@
    "url": "http://www.paulgraham.com/startupideas.html",
    "medium": "blog",
    "date": "2012-11",
+   "about": "Paul Graham, paulgraham.com"
+  },
+  {
+   "id": "c_bf631e9902b5",
+   "title": "Growth",
+   "url": "https://avc.com/2012/09/growth/",
+   "medium": "blog",
+   "date": "2012-09-22",
+   "about": "AVC, avc.com"
+  },
+  {
+   "id": "c_205b6dbb9d28",
+   "title": "Startup = Growth",
+   "url": "http://www.paulgraham.com/growth.html",
+   "medium": "blog",
+   "date": "2012-09",
    "about": "Paul Graham, paulgraham.com"
   },
   {
@@ -2593,6 +2673,14 @@
    "medium": "paper",
    "date": "2009-02",
    "about": "Journal of Finance, ideas.repec.org"
+  },
+  {
+   "id": "c_0aec327c635a",
+   "title": "Growing profitable or growing from profits",
+   "url": "https://econpapers.repec.org/RePEc:eee:jbvent:v:24:y:2009:i:4:p:388-406",
+   "medium": "paper",
+   "date": "2009",
+   "about": "Journal of Business Venturing, econpapers.repec.org"
   },
   {
    "id": "c_a3a9dd9ffab0",
@@ -2811,6 +2899,14 @@
    "about": "Make, make.com"
   },
   {
+   "id": "c_aec14136956d",
+   "title": "Homejoy",
+   "url": "https://www.ycombinator.com/companies/homejoy",
+   "medium": "official",
+   "date": null,
+   "about": "Y Combinator, ycombinator.com"
+  },
+  {
    "id": "c_a351b204d32e",
    "title": "Zapier",
    "url": "https://www.ycombinator.com/companies/zapier",
@@ -2889,6 +2985,14 @@
    "medium": "company",
    "date": null,
    "about": "Y Combinator, ycombinator.com"
+  },
+  {
+   "id": "c_72079fda7f34",
+   "title": "Homejoy: a Silicon Valley darling's path to the grave",
+   "url": "https://d3.harvard.edu/platform-digit/submission/homejoy-a-silicon-valley-darlings-path-to-the-grave/",
+   "medium": "blog",
+   "date": null,
+   "about": "Harvard Business School, Digital Initiative, d3.harvard.edu"
   },
   {
    "id": "c_67675a43d4cf",
