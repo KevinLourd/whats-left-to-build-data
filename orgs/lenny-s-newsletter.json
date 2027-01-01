@@ -1,0 +1,26 @@
+{
+ "id": "o_lenny-s-newsletter",
+ "slug": "lenny-s-newsletter",
+ "name": "Lenny's Newsletter",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "newsletter",
+   "mediumName": "Newsletter",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_3ea74be0cbcf",
+     "title": "Pulling back the curtain on the magic of Y Combinator",
+     "url": "https://www.lennysnewsletter.com/p/pulling-back-the-curtain-on-the-magic",
+     "medium": "newsletter",
+     "date": "2025-02-11"
+    }
+   ]
+  }
+ ]
+}

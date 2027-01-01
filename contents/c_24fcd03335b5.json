@@ -1,0 +1,26 @@
+{
+ "id": "c_24fcd03335b5",
+ "title": "What Happens at YC",
+ "url": "https://www.ycombinator.com/about",
+ "medium": "company",
+ "date": "2026-12-29",
+ "host": "ycombinator.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_y-combinator",
+   "slug": "y-combinator",
+   "name": "Y Combinator"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

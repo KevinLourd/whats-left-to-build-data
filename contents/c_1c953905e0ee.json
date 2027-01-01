@@ -1,0 +1,26 @@
+{
+ "id": "c_1c953905e0ee",
+ "title": "Welcome Home, Garry Tan",
+ "url": "https://www.ycombinator.com/blog/welcome-home-garry-tan",
+ "medium": "company",
+ "date": "2022-08-29",
+ "host": "ycombinator.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_y-combinator",
+   "slug": "y-combinator",
+   "name": "Y Combinator"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

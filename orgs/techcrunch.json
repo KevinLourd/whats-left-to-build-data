@@ -11,8 +11,22 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 7,
+   "count": 13,
    "contents": [
+    {
+     "id": "c_891dfe02cead",
+     "title": "Sam Altman makes 'mic drop' offer to every Y Combinator startup",
+     "url": "https://techcrunch.com/2026/05/20/sam-altman-makes-mic-drop-offer-to-every-y-combinator-startup",
+     "medium": "press",
+     "date": "2026-05-20"
+    },
+    {
+     "id": "c_69dd40d54a05",
+     "title": "Embattled startup Delve has 'parted ways' with Y Combinator",
+     "url": "https://techcrunch.com/2026/04/04/embattled-startup-delve-has-parted-ways-with-y-combinator/",
+     "medium": "press",
+     "date": "2026-04-04"
+    },
     {
      "id": "c_f3d2a509f4ab",
      "title": "Klarna CEO doubts that other companies will replace Salesforce with AI | TechCrunch",
@@ -35,11 +49,39 @@
      "date": "2024-04-29"
     },
     {
+     "id": "c_287d473300c3",
+     "title": "YC and rival accelerator Neo",
+     "url": "https://techcrunch.com/?p=2603730",
+     "medium": "press",
+     "date": "2023-09"
+    },
+    {
+     "id": "c_99307954675c",
+     "title": "Has Y Combinator's new deal changed the early-stage investing game?",
+     "url": "https://techcrunch.com/2022/01/13/has-y-combinators-new-deal-changed-the-early-stage-investing-game",
+     "medium": "press",
+     "date": "2022-01-13"
+    },
+    {
      "id": "c_4df24e3ce4c7",
      "title": "Techstars's new CEO on the state of the famed accelerator",
      "url": "https://techcrunch.com/2019/11/27/techstarss-new-ceo-on-the-state-of-the-famed-accelerator-and-whats-next-for-2020",
      "medium": "press",
      "date": "2019-11-27"
+    },
+    {
+     "id": "c_930b80ecb8d5",
+     "title": "Y Combinator president Sam Altman is stepping down",
+     "url": "https://techcrunch.com/2019/03/08/y-combinator-president-sam-altman-is-stepping-down-amid-a-series-of-changes-at-the-accelerator/",
+     "medium": "press",
+     "date": "2019-03-08"
+    },
+    {
+     "id": "c_5ec7709d914a",
+     "title": "Y Combinator is changing up the way it invests",
+     "url": "https://techcrunch.com/?p=1722710",
+     "medium": "press",
+     "date": "2018-09-28"
     },
     {
      "id": "c_46d9b98b311e",

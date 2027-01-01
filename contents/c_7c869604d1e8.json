@@ -1,0 +1,26 @@
+{
+ "id": "c_7c869604d1e8",
+ "title": "What I Worked On",
+ "url": "http://www.paulgraham.com/worked.html",
+ "medium": "blog",
+ "date": "2021-02",
+ "host": "paulgraham.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_paul-graham",
+   "slug": "paul-graham",
+   "name": "Paul Graham"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

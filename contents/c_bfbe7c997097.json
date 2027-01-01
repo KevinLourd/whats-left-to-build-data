@@ -1,0 +1,26 @@
+{
+ "id": "c_bfbe7c997097",
+ "title": "Bio",
+ "url": "http://www.paulgraham.com/bio.html",
+ "medium": "blog",
+ "date": null,
+ "host": "paulgraham.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_paul-graham",
+   "slug": "paul-graham",
+   "name": "Paul Graham"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

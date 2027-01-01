@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 203,
+ "count": 229,
  "contents": [
   {
    "id": "c_eb3bbaf1174c",
@@ -9,6 +9,14 @@
    "medium": "company",
    "date": "2026-12-29",
    "about": "Anthropic, claude.com"
+  },
+  {
+   "id": "c_95c59cd446a3",
+   "title": "The YC Startup Directory",
+   "url": "https://www.ycombinator.com/companies",
+   "medium": "company",
+   "date": "2026-12-29",
+   "about": "Y Combinator, ycombinator.com"
   },
   {
    "id": "c_7f6e0646f413",
@@ -25,6 +33,14 @@
    "medium": "report",
    "date": "2026-12-29",
    "about": "Ramp, ramp.com"
+  },
+  {
+   "id": "c_24fcd03335b5",
+   "title": "What Happens at YC",
+   "url": "https://www.ycombinator.com/about",
+   "medium": "company",
+   "date": "2026-12-29",
+   "about": "Y Combinator, ycombinator.com"
   },
   {
    "id": "c_2466503b575a",
@@ -563,6 +579,14 @@
    "about": "April Dunford, aprildunford.substack.com"
   },
   {
+   "id": "c_891dfe02cead",
+   "title": "Sam Altman makes 'mic drop' offer to every Y Combinator startup",
+   "url": "https://techcrunch.com/2026/05/20/sam-altman-makes-mic-drop-offer-to-every-y-combinator-startup",
+   "medium": "press",
+   "date": "2026-05-20",
+   "about": "TechCrunch, techcrunch.com"
+  },
+  {
    "id": "c_dbe6e9042829",
    "title": "What Investing in Software Looks Like in 2026",
    "url": "https://writing.pointnine.com/p/what-investing-in-software-looks",
@@ -657,6 +681,14 @@
    "medium": "press",
    "date": "2026-04-05",
    "about": "Lexi Novitske, fortune.com"
+  },
+  {
+   "id": "c_69dd40d54a05",
+   "title": "Embattled startup Delve has 'parted ways' with Y Combinator",
+   "url": "https://techcrunch.com/2026/04/04/embattled-startup-delve-has-parted-ways-with-y-combinator/",
+   "medium": "press",
+   "date": "2026-04-04",
+   "about": "TechCrunch, techcrunch.com"
   },
   {
    "id": "c_e427fa6f9cc9",
@@ -865,6 +897,14 @@
    "medium": "blog",
    "date": "2026-02-06",
    "about": "Steven Sinofsky, Andreessen Horowitz, a16z.com"
+  },
+  {
+   "id": "c_45e1f718969e",
+   "title": "Adding Canada Back to Our List of Accepted Countries of Incorporation",
+   "url": "https://www.ycombinator.com/blog/adding-canada-back",
+   "medium": "company",
+   "date": "2026-02-05",
+   "about": "Y Combinator, ycombinator.com"
   },
   {
    "id": "c_d1d12d708943",
@@ -1139,6 +1179,14 @@
    "about": "Justin Jackson, justinjackson.ca"
   },
   {
+   "id": "c_3ea74be0cbcf",
+   "title": "Pulling back the curtain on the magic of Y Combinator",
+   "url": "https://www.lennysnewsletter.com/p/pulling-back-the-curtain-on-the-magic",
+   "medium": "newsletter",
+   "date": "2025-02-11",
+   "about": "Lenny's Newsletter, lennysnewsletter.com"
+  },
+  {
    "id": "c_70ae5216e5ed",
    "title": "Entrepreneurs of Scheller: Paige Todd",
    "url": "https://www.scheller.gatech.edu/news/2025/entrepreneurs-of-scheller-paige-todd.html",
@@ -1251,6 +1299,14 @@
    "about": "Founders' Co-op, founderscoop.com"
   },
   {
+   "id": "c_287d473300c3",
+   "title": "YC and rival accelerator Neo",
+   "url": "https://techcrunch.com/?p=2603730",
+   "medium": "press",
+   "date": "2023-09",
+   "about": "TechCrunch, techcrunch.com"
+  },
+  {
    "id": "c_cea034ff97fc",
    "title": "AI startups: Sell work, not software",
    "url": "https://www.sarahtavel.com/p/ai-startups-sell-work-not-software",
@@ -1283,6 +1339,38 @@
    "about": "Okta, okta.com"
   },
   {
+   "id": "c_1c953905e0ee",
+   "title": "Welcome Home, Garry Tan",
+   "url": "https://www.ycombinator.com/blog/welcome-home-garry-tan",
+   "medium": "company",
+   "date": "2022-08-29",
+   "about": "Y Combinator, ycombinator.com"
+  },
+  {
+   "id": "c_99307954675c",
+   "title": "Has Y Combinator's new deal changed the early-stage investing game?",
+   "url": "https://techcrunch.com/2022/01/13/has-y-combinators-new-deal-changed-the-early-stage-investing-game",
+   "medium": "press",
+   "date": "2022-01-13",
+   "about": "TechCrunch, techcrunch.com"
+  },
+  {
+   "id": "c_f5f7cf461400",
+   "title": "YC's $500,000 Standard Deal",
+   "url": "https://www.ycombinator.com/blog/ycs-500-000-standard-deal",
+   "medium": "company",
+   "date": "2022-01-11",
+   "about": "Y Combinator, ycombinator.com"
+  },
+  {
+   "id": "c_7c869604d1e8",
+   "title": "What I Worked On",
+   "url": "http://www.paulgraham.com/worked.html",
+   "medium": "blog",
+   "date": "2021-02",
+   "about": "Paul Graham, paulgraham.com"
+  },
+  {
    "id": "c_44909c426d8a",
    "title": "Businesses at Work 2021",
    "url": "https://www.okta.com/sites/default/files/2021-02/Businesses-at-Work-2021.pdf",
@@ -1297,6 +1385,14 @@
    "medium": "blog",
    "date": "2020-09-19",
    "about": "David G. Cohen, davidgcohen.com"
+  },
+  {
+   "id": "c_4360478e95ca",
+   "title": "A New Standard Deal",
+   "url": "https://www.ycombinator.com/blog/a-new-standard-deal",
+   "medium": "company",
+   "date": "2020-06-26",
+   "about": "Y Combinator, ycombinator.com"
   },
   {
    "id": "c_fbc004e7527a",
@@ -1331,6 +1427,22 @@
    "about": "Bencsik and Chuluun, Small Business Economics, link.springer.com"
   },
   {
+   "id": "c_930b80ecb8d5",
+   "title": "Y Combinator president Sam Altman is stepping down",
+   "url": "https://techcrunch.com/2019/03/08/y-combinator-president-sam-altman-is-stepping-down-amid-a-series-of-changes-at-the-accelerator/",
+   "medium": "press",
+   "date": "2019-03-08",
+   "about": "TechCrunch, techcrunch.com"
+  },
+  {
+   "id": "c_5ec7709d914a",
+   "title": "Y Combinator is changing up the way it invests",
+   "url": "https://techcrunch.com/?p=1722710",
+   "medium": "press",
+   "date": "2018-09-28",
+   "about": "TechCrunch, techcrunch.com"
+  },
+  {
    "id": "c_ab0df81cc90a",
    "title": "National survey of license plate reader use",
    "url": "https://cebcp.org/wp-content/lpr/LPR-National-Survey-Report-2016.pdf",
@@ -1345,6 +1457,30 @@
    "medium": "blog",
    "date": "2016-11",
    "about": "Brad Feld, feld.com"
+  },
+  {
+   "id": "c_837c95bae9ed",
+   "title": "The New Deal",
+   "url": "https://www.ycombinator.com/blog/the-new-deal",
+   "medium": "company",
+   "date": "2014-04-22",
+   "about": "Y Combinator, ycombinator.com"
+  },
+  {
+   "id": "c_25ef5da3d014",
+   "title": "Sam Altman for President",
+   "url": "https://www.ycombinator.com/blog/sam-altman-for-president",
+   "medium": "company",
+   "date": "2014-02-21",
+   "about": "Y Combinator, ycombinator.com"
+  },
+  {
+   "id": "c_512c8af94954",
+   "title": "How Y Combinator Started",
+   "url": "http://www.paulgraham.com/ycstart.html",
+   "medium": "blog",
+   "date": "2012-03",
+   "about": "Paul Graham, paulgraham.com"
   },
   {
    "id": "c_46d9b98b311e",
@@ -1395,6 +1531,14 @@
    "about": "Techstars, techstars.com"
   },
   {
+   "id": "c_f6f5d77fd867",
+   "title": "People",
+   "url": "https://www.ycombinator.com/people",
+   "medium": "company",
+   "date": null,
+   "about": "Y Combinator, ycombinator.com"
+  },
+  {
    "id": "c_e97943c774f8",
    "title": "Flock Safety",
    "url": "https://www.ycombinator.com/companies/flock-safety",
@@ -1435,12 +1579,44 @@
    "about": "n8n, n8n.io"
   },
   {
+   "id": "c_d74bc0d8e22f",
+   "title": "Airbnb",
+   "url": "https://www.ycombinator.com/companies/airbnb",
+   "medium": "company",
+   "date": null,
+   "about": "Y Combinator, ycombinator.com"
+  },
+  {
    "id": "c_c5f2417b7372",
    "title": "Profile of Jared Polis",
    "url": "https://www.westword.com/?p=40668537",
    "medium": "press",
    "date": null,
    "about": "Westword, westword.com"
+  },
+  {
+   "id": "c_c45bff67ee92",
+   "title": "Stripe",
+   "url": "https://www.ycombinator.com/companies/stripe",
+   "medium": "company",
+   "date": null,
+   "about": "Y Combinator, ycombinator.com"
+  },
+  {
+   "id": "c_c455474a9cd4",
+   "title": "The Y Combinator Deal",
+   "url": "https://www.ycombinator.com/deal",
+   "medium": "company",
+   "date": null,
+   "about": "Y Combinator, ycombinator.com"
+  },
+  {
+   "id": "c_bfbe7c997097",
+   "title": "Bio",
+   "url": "http://www.paulgraham.com/bio.html",
+   "medium": "blog",
+   "date": null,
+   "about": "Paul Graham, paulgraham.com"
   },
   {
    "id": "c_bba31e1d96da",
@@ -1475,6 +1651,14 @@
    "about": "U.S. Census Bureau, census.gov"
   },
   {
+   "id": "c_9eca34821a14",
+   "title": "Reddit",
+   "url": "https://www.ycombinator.com/companies/reddit",
+   "medium": "company",
+   "date": null,
+   "about": "Y Combinator, ycombinator.com"
+  },
+  {
    "id": "c_95a7a561e0c8",
    "title": "The Earnings of Self-Employed Workers",
    "url": "https://www.nber.org/be/20251/earnings-self-employed-workers",
@@ -1499,12 +1683,28 @@
    "about": "Benchmarkit, benchmarkit.ai"
   },
   {
+   "id": "c_822eadffe65c",
+   "title": "Dropbox",
+   "url": "https://www.ycombinator.com/companies/dropbox",
+   "medium": "company",
+   "date": null,
+   "about": "Y Combinator, ycombinator.com"
+  },
+  {
    "id": "c_7dfd6b168b88",
    "title": "Building Zapier from first principles",
    "url": "https://review.firstround.com/podcast/building-zapier-from-first-principles-contrarian-takes-on-growth-hiring-fundraising-wade-foster-co-founder-ceo/",
    "medium": "podcast",
    "date": null,
    "about": "First Round Review, review.firstround.com"
+  },
+  {
+   "id": "c_7ab39bd73faa",
+   "title": "Heroku",
+   "url": "https://www.ycombinator.com/companies/heroku",
+   "medium": "company",
+   "date": null,
+   "about": "Y Combinator, ycombinator.com"
   },
   {
    "id": "c_64493cf1e893",
@@ -1569,6 +1769,14 @@
    "medium": "company",
    "date": null,
    "about": "Techstars, techstars.com"
+  },
+  {
+   "id": "c_292d34dc2778",
+   "title": "Frequently Asked Questions",
+   "url": "https://www.ycombinator.com/faq",
+   "medium": "company",
+   "date": null,
+   "about": "Y Combinator, ycombinator.com"
   },
   {
    "id": "c_23e6b148c45d",

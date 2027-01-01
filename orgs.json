@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 106,
+ "count": 108,
  "orgs": [
   {
    "id": "o_37signals",
@@ -619,6 +619,17 @@
    "maps": []
   },
   {
+   "id": "o_lenny-s-newsletter",
+   "slug": "lenny-s-newsletter",
+   "name": "Lenny's Newsletter",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_london-school-of-economics-school-of-public-policy",
    "slug": "london-school-of-economics-school-of-public-policy",
    "name": "London School of Economics, School of Public Policy",
@@ -817,6 +828,17 @@
    "maps": []
   },
   {
+   "id": "o_paul-graham",
+   "slug": "paul-graham",
+   "name": "Paul Graham",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 3,
+   "maps": []
+  },
+  {
    "id": "o_pew-research-center",
    "slug": "pew-research-center",
    "name": "Pew Research Center",
@@ -1000,7 +1022,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 8,
+   "contents": 14,
    "maps": []
   },
   {
@@ -1132,7 +1154,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 2,
+   "contents": 18,
    "maps": []
   },
   {

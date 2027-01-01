@@ -1,0 +1,26 @@
+{
+ "id": "c_c455474a9cd4",
+ "title": "The Y Combinator Deal",
+ "url": "https://www.ycombinator.com/deal",
+ "medium": "company",
+ "date": null,
+ "host": "ycombinator.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_y-combinator",
+   "slug": "y-combinator",
+   "name": "Y Combinator"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

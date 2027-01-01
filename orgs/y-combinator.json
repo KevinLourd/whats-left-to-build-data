@@ -11,8 +11,71 @@
   {
    "medium": "company",
    "mediumName": "Company page",
-   "count": 2,
+   "count": 18,
    "contents": [
+    {
+     "id": "c_95c59cd446a3",
+     "title": "The YC Startup Directory",
+     "url": "https://www.ycombinator.com/companies",
+     "medium": "company",
+     "date": "2026-12-29"
+    },
+    {
+     "id": "c_24fcd03335b5",
+     "title": "What Happens at YC",
+     "url": "https://www.ycombinator.com/about",
+     "medium": "company",
+     "date": "2026-12-29"
+    },
+    {
+     "id": "c_45e1f718969e",
+     "title": "Adding Canada Back to Our List of Accepted Countries of Incorporation",
+     "url": "https://www.ycombinator.com/blog/adding-canada-back",
+     "medium": "company",
+     "date": "2026-02-05"
+    },
+    {
+     "id": "c_1c953905e0ee",
+     "title": "Welcome Home, Garry Tan",
+     "url": "https://www.ycombinator.com/blog/welcome-home-garry-tan",
+     "medium": "company",
+     "date": "2022-08-29"
+    },
+    {
+     "id": "c_f5f7cf461400",
+     "title": "YC's $500,000 Standard Deal",
+     "url": "https://www.ycombinator.com/blog/ycs-500-000-standard-deal",
+     "medium": "company",
+     "date": "2022-01-11"
+    },
+    {
+     "id": "c_4360478e95ca",
+     "title": "A New Standard Deal",
+     "url": "https://www.ycombinator.com/blog/a-new-standard-deal",
+     "medium": "company",
+     "date": "2020-06-26"
+    },
+    {
+     "id": "c_837c95bae9ed",
+     "title": "The New Deal",
+     "url": "https://www.ycombinator.com/blog/the-new-deal",
+     "medium": "company",
+     "date": "2014-04-22"
+    },
+    {
+     "id": "c_25ef5da3d014",
+     "title": "Sam Altman for President",
+     "url": "https://www.ycombinator.com/blog/sam-altman-for-president",
+     "medium": "company",
+     "date": "2014-02-21"
+    },
+    {
+     "id": "c_f6f5d77fd867",
+     "title": "People",
+     "url": "https://www.ycombinator.com/people",
+     "medium": "company",
+     "date": null
+    },
     {
      "id": "c_e97943c774f8",
      "title": "Flock Safety",
@@ -21,9 +84,58 @@
      "date": null
     },
     {
+     "id": "c_d74bc0d8e22f",
+     "title": "Airbnb",
+     "url": "https://www.ycombinator.com/companies/airbnb",
+     "medium": "company",
+     "date": null
+    },
+    {
+     "id": "c_c45bff67ee92",
+     "title": "Stripe",
+     "url": "https://www.ycombinator.com/companies/stripe",
+     "medium": "company",
+     "date": null
+    },
+    {
+     "id": "c_c455474a9cd4",
+     "title": "The Y Combinator Deal",
+     "url": "https://www.ycombinator.com/deal",
+     "medium": "company",
+     "date": null
+    },
+    {
      "id": "c_a351b204d32e",
      "title": "Zapier",
      "url": "https://www.ycombinator.com/companies/zapier",
+     "medium": "company",
+     "date": null
+    },
+    {
+     "id": "c_9eca34821a14",
+     "title": "Reddit",
+     "url": "https://www.ycombinator.com/companies/reddit",
+     "medium": "company",
+     "date": null
+    },
+    {
+     "id": "c_822eadffe65c",
+     "title": "Dropbox",
+     "url": "https://www.ycombinator.com/companies/dropbox",
+     "medium": "company",
+     "date": null
+    },
+    {
+     "id": "c_7ab39bd73faa",
+     "title": "Heroku",
+     "url": "https://www.ycombinator.com/companies/heroku",
+     "medium": "company",
+     "date": null
+    },
+    {
+     "id": "c_292d34dc2778",
+     "title": "Frequently Asked Questions",
+     "url": "https://www.ycombinator.com/faq",
      "medium": "company",
      "date": null
     }
