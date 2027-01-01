@@ -1,0 +1,28 @@
+{
+ "id": "c_06f5c1c4b7bb",
+ "title": "The Brilliance of The Struggle",
+ "url": "https://feld.com/archives/2012/06/the-brilliance-of-the-struggle/",
+ "medium": "blog",
+ "date": "2012-06-18",
+ "host": "feld.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_brad-feld",
+   "slug": "brad-feld",
+   "name": "Brad Feld"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "the-struggle"
+ ]
+}

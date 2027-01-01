@@ -1,0 +1,26 @@
+{
+ "id": "o_economic-journal",
+ "slug": "economic-journal",
+ "name": "Economic Journal",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_4dec54d410a5",
+     "title": "The Return to Independent Invention",
+     "url": "https://ideas.repec.org/a/ecj/econjl/v113y2003i484p226-239.html",
+     "medium": "paper",
+     "date": "2003"
+    }
+   ]
+  }
+ ]
+}

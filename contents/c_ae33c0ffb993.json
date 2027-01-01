@@ -1,0 +1,28 @@
+{
+ "id": "c_ae33c0ffb993",
+ "title": "How tech workers are feeling in 2026",
+ "url": "https://www.lennysnewsletter.com/p/how-tech-workers-are-feeling-in-2026",
+ "medium": "newsletter",
+ "date": "2026",
+ "host": "lennysnewsletter.com",
+ "mediumName": "Newsletter",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_lenny-s-newsletter",
+   "slug": "lenny-s-newsletter",
+   "name": "Lenny's Newsletter"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "the-struggle"
+ ]
+}

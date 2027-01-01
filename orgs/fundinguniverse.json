@@ -1,0 +1,26 @@
+{
+ "id": "o_fundinguniverse",
+ "slug": "fundinguniverse",
+ "name": "FundingUniverse",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "report",
+   "mediumName": "Report",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_2059c8c922e9",
+     "title": "History of Opsware Inc.",
+     "url": "https://www.fundinguniverse.com/company-histories/opsware-inc-history/",
+     "medium": "report",
+     "date": "2003"
+    }
+   ]
+  }
+ ]
+}

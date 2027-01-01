@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 137,
+ "count": 141,
  "orgs": [
   {
    "id": "o_37signals",
@@ -109,7 +109,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 2,
    "maps": []
   },
   {
@@ -197,7 +197,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 2,
    "maps": []
   },
   {
@@ -355,6 +355,17 @@
    "maps": []
   },
   {
+   "id": "o_digg-extract-published-by-a16z",
+   "slug": "digg-extract-published-by-a16z",
+   "name": "Digg, extract published by a16z",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_earendil",
    "slug": "earendil",
    "name": "Earendil",
@@ -363,6 +374,17 @@
    "country": null,
    "people": 1,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_economic-journal",
+   "slug": "economic-journal",
+   "name": "Economic Journal",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -534,6 +556,17 @@
    "id": "o_fox6-news",
    "slug": "fox6-news",
    "name": "FOX6 News",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_fundinguniverse",
+   "slug": "fundinguniverse",
+   "name": "FundingUniverse",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -769,7 +802,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 2,
    "maps": []
   },
   {
@@ -825,6 +858,17 @@
    "country": null,
    "people": 1,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_mercury",
+   "slug": "mercury",
+   "name": "Mercury",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -1264,7 +1308,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 15,
+   "contents": 16,
    "maps": []
   },
   {
@@ -1429,7 +1473,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 4,
+   "contents": 6,
    "maps": []
   },
   {

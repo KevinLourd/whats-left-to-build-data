@@ -1,0 +1,28 @@
+{
+ "id": "c_0dfcf73d8ba0",
+ "title": "The hidden cost of being a founder",
+ "url": "https://techcrunch.com/2020/12/01/the-hidden-cost-of-being-a-founder/",
+ "medium": "press",
+ "date": "2020-12-01",
+ "host": "techcrunch.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_techcrunch",
+   "slug": "techcrunch",
+   "name": "TechCrunch"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "the-struggle"
+ ]
+}

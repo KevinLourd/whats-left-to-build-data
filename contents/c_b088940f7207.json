@@ -1,0 +1,28 @@
+{
+ "id": "c_b088940f7207",
+ "title": "Ben Horowitz compares AI neocloud risks with LoudCloud's bandwidth bet",
+ "url": "https://digg.com/tech/xbz9imce",
+ "medium": "podcast",
+ "date": "2026-10",
+ "host": "digg.com",
+ "mediumName": "Podcast",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_digg-extract-published-by-a16z",
+   "slug": "digg-extract-published-by-a16z",
+   "name": "Digg, extract published by a16z"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "the-struggle"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "c_50e3aaa5ec59",
+ "title": "Ben Horowitz's diving catch",
+ "url": "https://meridian.mercury.com/ben-horowitz",
+ "medium": "press",
+ "date": "2023-05-31",
+ "host": "meridian.mercury.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_mercury",
+   "slug": "mercury",
+   "name": "Mercury"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "the-struggle"
+ ]
+}

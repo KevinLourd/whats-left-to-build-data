@@ -1,0 +1,28 @@
+{
+ "id": "c_703a6baea7f5",
+ "title": "The Struggle",
+ "url": "https://a16z.com/the-struggle/",
+ "medium": "blog",
+ "date": "2012-06-15",
+ "host": "a16z.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_ben-horowitz",
+   "slug": "ben-horowitz",
+   "name": "Ben Horowitz"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "the-struggle"
+ ]
+}

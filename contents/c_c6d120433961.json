@@ -1,0 +1,28 @@
+{
+ "id": "c_c6d120433961",
+ "title": "Opsware annual report, year to January 2007",
+ "url": "https://www.sec.gov/Archives/edgar/data/1100813/000110465907028333/a07-5889_110k.htm",
+ "medium": "official",
+ "date": "2007",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_us-securities-and-exchange-commission",
+   "slug": "us-securities-and-exchange-commission",
+   "name": "US Securities and Exchange Commission"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "the-struggle"
+ ]
+}

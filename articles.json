@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 3,
+ "count": 4,
  "articles": [
   {
    "slug": "why-start-a-company-now",
@@ -10,6 +10,16 @@
    "hero": {
     "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/why-start-a-company-now-f3b6878f78998cc1.jpg",
     "alt": "Bar chart: out of 100 American requests to open a business, 11 became employers within a year in 2012, 8 in 2019 and 5 in 2023."
+   }
+  },
+  {
+   "slug": "the-struggle",
+   "title": "The Struggle: why the happiest people in technology burn out",
+   "summary": "Founders are the happiest people in technology, and 47% of them are burned out. In 2012 Ben Horowitz described the dark half of that life. How his own company sold nearly all of itself to survive, and why the people who did not get out matter.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/the-struggle-29db9d1ab6bc9200.jpg",
+    "alt": "Bar chart: yearly sales of Opsware rose from $18.1 million in 2004 to $101.7 million in 2007, after it sold its main business."
    }
   },
   {

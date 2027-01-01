@@ -11,8 +11,15 @@
   {
    "medium": "newsletter",
    "mediumName": "Newsletter",
-   "count": 1,
+   "count": 2,
    "contents": [
+    {
+     "id": "c_ae33c0ffb993",
+     "title": "How tech workers are feeling in 2026",
+     "url": "https://www.lennysnewsletter.com/p/how-tech-workers-are-feeling-in-2026",
+     "medium": "newsletter",
+     "date": "2026"
+    },
     {
      "id": "c_3ea74be0cbcf",
      "title": "Pulling back the curtain on the magic of Y Combinator",
