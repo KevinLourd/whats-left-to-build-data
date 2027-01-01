@@ -1,0 +1,28 @@
+{
+ "id": "c_09b657e22476",
+ "title": "Not even wrong",
+ "url": "https://www.ben-evans.com/benedictevans/2020/5/16/not-even-wrong",
+ "medium": "blog",
+ "date": "2020-05-16",
+ "host": "ben-evans.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_benedict-evans",
+   "slug": "benedict-evans",
+   "name": "Benedict Evans"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "next-big-thing-looks-like-a-toy"
+ ]
+}

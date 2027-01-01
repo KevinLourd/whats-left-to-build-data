@@ -1,0 +1,28 @@
+{
+ "id": "c_65a760f5ea23",
+ "title": "Forbes Midas List 2023, full list",
+ "url": "https://superscout.co/rankings/forbes-midas-list/2023",
+ "medium": "report",
+ "date": "2023",
+ "host": "superscout.co",
+ "mediumName": "Report",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_superscout",
+   "slug": "superscout",
+   "name": "Superscout"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "next-big-thing-looks-like-a-toy"
+ ]
+}

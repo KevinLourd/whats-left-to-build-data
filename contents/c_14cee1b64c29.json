@@ -1,0 +1,28 @@
+{
+ "id": "c_14cee1b64c29",
+ "title": "Here's who just got rich from the Coinbase debut",
+ "url": "https://www.cnbc.com/2021/04/14/coinbase-who-gets-rich.html",
+ "medium": "press",
+ "date": "2021-04-14",
+ "host": "cnbc.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_cnbc",
+   "slug": "cnbc",
+   "name": "CNBC"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "next-big-thing-looks-like-a-toy"
+ ]
+}

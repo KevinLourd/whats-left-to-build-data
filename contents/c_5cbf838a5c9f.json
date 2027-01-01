@@ -1,0 +1,28 @@
+{
+ "id": "c_5cbf838a5c9f",
+ "title": "Did Bell Steal the Telephone?",
+ "url": "https://www.americanheritage.com/did-bell-steal-telephone",
+ "medium": "press",
+ "date": null,
+ "host": "americanheritage.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_american-heritage",
+   "slug": "american-heritage",
+   "name": "American Heritage"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "next-big-thing-looks-like-a-toy"
+ ]
+}

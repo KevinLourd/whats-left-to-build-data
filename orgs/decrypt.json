@@ -1,0 +1,26 @@
+{
+ "id": "o_decrypt",
+ "slug": "decrypt",
+ "name": "Decrypt",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_5af5f7862680",
+     "title": "Andreessen Horowitz Remains Focused on Crypto Despite Heavy Losses",
+     "url": "https://decrypt.co/112903/andresseen-horowitz-remains-focused-crypto-despite-heavy-losses-chris-dixon?amp=1",
+     "medium": "press",
+     "date": "2022-10-26"
+    }
+   ]
+  }
+ ]
+}

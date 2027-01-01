@@ -1,0 +1,28 @@
+{
+ "id": "c_f7365ea2aa98",
+ "title": "Kids' Stuff",
+ "url": "https://reallifemag.com/kids-stuff",
+ "medium": "press",
+ "date": "2022-05-05",
+ "host": "reallifemag.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_real-life",
+   "slug": "real-life",
+   "name": "Real Life"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "next-big-thing-looks-like-a-toy"
+ ]
+}

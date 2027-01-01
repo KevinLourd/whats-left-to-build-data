@@ -1,0 +1,28 @@
+{
+ "id": "c_63f84c60c213",
+ "title": "Chris Dixon",
+ "url": "https://a16z.com/author/chris-dixon/",
+ "medium": "official",
+ "date": null,
+ "host": "a16z.com",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_andreessen-horowitz",
+   "slug": "andreessen-horowitz",
+   "name": "Andreessen Horowitz"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "next-big-thing-looks-like-a-toy"
+ ]
+}

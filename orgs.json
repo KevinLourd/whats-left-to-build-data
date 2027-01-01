@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 325,
+ "count": 336,
  "orgs": [
   {
    "id": "o_19fortyfive",
@@ -267,6 +267,17 @@
    "maps": []
   },
   {
+   "id": "o_american-heritage",
+   "slug": "american-heritage",
+   "name": "American Heritage",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_andreessen-horowitz",
    "slug": "andreessen-horowitz",
    "name": "Andreessen Horowitz",
@@ -274,7 +285,7 @@
    "domain": "a16z.com",
    "country": null,
    "people": 1,
-   "contents": 7,
+   "contents": 8,
    "maps": []
   },
   {
@@ -443,6 +454,17 @@
    "maps": []
   },
   {
+   "id": "o_benedict-evans",
+   "slug": "benedict-evans",
+   "name": "Benedict Evans",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_bessemer-venture-partners",
    "slug": "bessemer-venture-partners",
    "name": "Bessemer Venture Partners",
@@ -586,6 +608,17 @@
    "maps": []
   },
   {
+   "id": "o_chris-dixon",
+   "slug": "chris-dixon",
+   "name": "Chris Dixon",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_city-a-m",
    "slug": "city-a-m",
    "name": "City A.M.",
@@ -626,7 +659,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 3,
+   "contents": 4,
    "maps": []
   },
   {
@@ -847,6 +880,17 @@
    "country": null,
    "people": 0,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_decrypt",
+   "slug": "decrypt",
+   "name": "Decrypt",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -1194,6 +1238,17 @@
    "id": "o_first-round-review",
    "slug": "first-round-review",
    "name": "First Round Review",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_forbes",
+   "slug": "forbes",
+   "name": "Forbes",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -2023,7 +2078,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 3,
    "maps": []
   },
   {
@@ -2434,6 +2489,17 @@
    "maps": []
   },
   {
+   "id": "o_popular-science-monthly",
+   "slug": "popular-science-monthly",
+   "name": "Popular Science Monthly",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_poynter",
    "slug": "poynter",
    "name": "Poynter",
@@ -2507,7 +2573,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 2,
    "maps": []
   },
   {
@@ -2962,6 +3028,17 @@
    "maps": []
   },
   {
+   "id": "o_superscout",
+   "slug": "superscout",
+   "name": "Superscout",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 2,
+   "maps": []
+  },
+  {
    "id": "o_tally",
    "slug": "tally",
    "name": "Tally",
@@ -3002,7 +3079,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 33,
+   "contents": 35,
    "maps": []
   },
   {
@@ -3270,6 +3347,17 @@
    "maps": []
   },
   {
+   "id": "o_unchained",
+   "slug": "unchained",
+   "name": "Unchained",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_university-of-california-berkeley",
    "slug": "university-of-california-berkeley",
    "name": "University of California, Berkeley",
@@ -3278,6 +3366,17 @@
    "country": null,
    "people": 1,
    "contents": 4,
+   "maps": []
+  },
+  {
+   "id": "o_university-of-pennsylvania",
+   "slug": "university-of-pennsylvania",
+   "name": "University of Pennsylvania",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -3391,9 +3490,31 @@
    "maps": []
   },
   {
+   "id": "o_wikimedia-foundation",
+   "slug": "wikimedia-foundation",
+   "name": "Wikimedia Foundation",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_wikipedia",
    "slug": "wikipedia",
    "name": "Wikipedia",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_wondermark",
+   "slug": "wondermark",
+   "name": "Wondermark",
    "kinds": [],
    "domain": null,
    "country": null,

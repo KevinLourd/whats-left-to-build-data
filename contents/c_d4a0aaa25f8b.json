@@ -1,0 +1,28 @@
+{
+ "id": "c_d4a0aaa25f8b",
+ "title": "New User Trends on Wikipedia",
+ "url": "https://diff.wikimedia.org/2025/10/17/new-user-trends-on-wikipedia/",
+ "medium": "official",
+ "date": "2025-10-17",
+ "host": "diff.wikimedia.org",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_wikimedia-foundation",
+   "slug": "wikimedia-foundation",
+   "name": "Wikimedia Foundation"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "next-big-thing-looks-like-a-toy"
+ ]
+}

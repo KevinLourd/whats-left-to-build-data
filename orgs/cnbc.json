@@ -11,7 +11,7 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 3,
+   "count": 4,
    "contents": [
     {
      "id": "c_356f7bd0eefa",
@@ -26,6 +26,13 @@
      "url": "https://www.cnbc.com/2023/11/20/leadership-expert-on-sam-altman-and-delusionally-overconfident-ceos.html",
      "medium": "press",
      "date": "2023-11-20"
+    },
+    {
+     "id": "c_14cee1b64c29",
+     "title": "Here's who just got rich from the Coinbase debut",
+     "url": "https://www.cnbc.com/2021/04/14/coinbase-who-gets-rich.html",
+     "medium": "press",
+     "date": "2021-04-14"
     },
     {
      "id": "c_f9bef2fe3a05",

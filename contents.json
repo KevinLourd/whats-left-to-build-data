@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 643,
+ "count": 662,
  "contents": [
   {
    "id": "c_7fcc8526ef74",
@@ -633,6 +633,14 @@
    "medium": "paper",
    "date": "2026-10-23",
    "about": "Microsoft Research, arxiv.org"
+  },
+  {
+   "id": "c_6599947ba0bf",
+   "title": "Ali Yahya is leaving a16z as its crypto arm becomes a16z Frontier",
+   "url": "https://unchainedcrypto.com/ali-yahya-is-leaving-a16z-as-its-crypto-arm-becomes-a16z-frontier-and-opens-to-ai/",
+   "medium": "press",
+   "date": "2026-10-23",
+   "about": "Unchained, unchainedcrypto.com"
   },
   {
    "id": "c_78addcf2a722",
@@ -1835,6 +1843,14 @@
    "about": "Zoom, sec.gov"
   },
   {
+   "id": "c_96b3c27d2df7",
+   "title": "ChatGPT reaches 900M weekly active users",
+   "url": "https://techcrunch.com/2026/02/27/chatgpt-reaches-900m-weekly-active-users",
+   "medium": "press",
+   "date": "2026-02-27",
+   "about": "TechCrunch, techcrunch.com"
+  },
+  {
    "id": "c_610f78e2c710",
    "title": "AI Killed My SaaS",
    "url": "https://writing.pointnine.com/p/ai-killed-my-saas",
@@ -2267,6 +2283,14 @@
    "about": "CB Insights, cbinsights.com"
   },
   {
+   "id": "c_a4169b686ce9",
+   "title": "Forbes Midas List 2026, full list",
+   "url": "https://superscout.co/rankings/forbes-midas-list/2026",
+   "medium": "report",
+   "date": "2026",
+   "about": "Superscout, superscout.co"
+  },
+  {
    "id": "c_73da8d9c3341",
    "title": "2026 Google Ads Benchmarks",
    "url": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
@@ -2473,6 +2497,14 @@
    "medium": "press",
    "date": "2025-10-28",
    "about": "Fox Business, foxbusiness.com"
+  },
+  {
+   "id": "c_d4a0aaa25f8b",
+   "title": "New User Trends on Wikipedia",
+   "url": "https://diff.wikimedia.org/2025/10/17/new-user-trends-on-wikipedia/",
+   "medium": "official",
+   "date": "2025-10-17",
+   "about": "Wikimedia Foundation, diff.wikimedia.org"
   },
   {
    "id": "c_66ec5d980db7",
@@ -2761,6 +2793,14 @@
    "medium": "report",
    "date": "2025-03",
    "about": "Okta, okta.com"
+  },
+  {
+   "id": "c_e98646f87676",
+   "title": "Microsoft hangs up on Skype: Service to shut down May 5, 2025",
+   "url": "https://techcrunch.com/2025/02/28/microsoft-hangs-up-on-skype-service-to-shut-down-may-5-2025",
+   "medium": "press",
+   "date": "2025-02-28",
+   "about": "TechCrunch, techcrunch.com"
   },
   {
    "id": "c_33dddba0ad21",
@@ -3259,12 +3299,36 @@
    "about": "Institutional Investor, institutionalinvestor.com"
   },
   {
+   "id": "c_65a760f5ea23",
+   "title": "Forbes Midas List 2023, full list",
+   "url": "https://superscout.co/rankings/forbes-midas-list/2023",
+   "medium": "report",
+   "date": "2023",
+   "about": "Superscout, superscout.co"
+  },
+  {
    "id": "c_e47be5bfcdf2",
    "title": "Techstars portfolio, archived page",
    "url": "https://web.archive.org/web/20221201011316/https://www.techstars.com/portfolio",
    "medium": "company",
    "date": "2022-12",
    "about": "Techstars, web.archive.org"
+  },
+  {
+   "id": "c_0f177f7b5ad5",
+   "title": "Language Log, listing The Atlantic headline of 7 December 2022",
+   "url": "https://languagelog.ldc.upenn.edu/nll/?p=57275",
+   "medium": "blog",
+   "date": "2022-12",
+   "about": "University of Pennsylvania, languagelog.ldc.upenn.edu"
+  },
+  {
+   "id": "c_5af5f7862680",
+   "title": "Andreessen Horowitz Remains Focused on Crypto Despite Heavy Losses",
+   "url": "https://decrypt.co/112903/andresseen-horowitz-remains-focused-crypto-despite-heavy-losses-chris-dixon?amp=1",
+   "medium": "press",
+   "date": "2022-10-26",
+   "about": "Decrypt, decrypt.co"
   },
   {
    "id": "c_1c953905e0ee",
@@ -3307,6 +3371,14 @@
    "about": "TechCrunch, techcrunch.com"
   },
   {
+   "id": "c_f7365ea2aa98",
+   "title": "Kids' Stuff",
+   "url": "https://reallifemag.com/kids-stuff",
+   "medium": "press",
+   "date": "2022-05-05",
+   "about": "Real Life, reallifemag.com"
+  },
+  {
    "id": "c_3408124869e0",
    "title": "Analysing the reality of the $1 to $100m journey in SaaS",
    "url": "https://Notion.vc/resources/analysing-the-reality-of-the-1-to-100m-journey-in-saas-with-stephen-millard",
@@ -3321,6 +3393,14 @@
    "medium": "press",
    "date": "2022-04-22",
    "about": "Fortune, fortune.com"
+  },
+  {
+   "id": "c_90945fdc57c1",
+   "title": "La Lista Midas 2022",
+   "url": "https://forbes.es/listas/153400/la-lista-midas-los-mejores-inversores-de-capital-de-riesgo-del-mundo-en-2022/",
+   "medium": "press",
+   "date": "2022-04-12",
+   "about": "Forbes, forbes.es"
   },
   {
    "id": "c_8836fb176c1a",
@@ -3451,6 +3531,14 @@
    "about": "Kicktraq, web.archive.org"
   },
   {
+   "id": "c_14cee1b64c29",
+   "title": "Here's who just got rich from the Coinbase debut",
+   "url": "https://www.cnbc.com/2021/04/14/coinbase-who-gets-rich.html",
+   "medium": "press",
+   "date": "2021-04-14",
+   "about": "CNBC, cnbc.com"
+  },
+  {
    "id": "c_a60380e8a42e",
    "title": "Shareholder Letter, Q4 2020",
    "url": "https://s26.q4cdn.com/656283129/files/doc_financials/2020/q4/Airbnb_Q4-2020-Shareholder-Letter_Final.pdf",
@@ -3569,6 +3657,14 @@
    "medium": "company",
    "date": "2020-06-26",
    "about": "Y Combinator, ycombinator.com"
+  },
+  {
+   "id": "c_09b657e22476",
+   "title": "Not even wrong",
+   "url": "https://www.ben-evans.com/benedictevans/2020/5/16/not-even-wrong",
+   "medium": "blog",
+   "date": "2020-05-16",
+   "about": "Benedict Evans, ben-evans.com"
   },
   {
    "id": "c_7d1a087e310b",
@@ -4019,6 +4115,14 @@
    "about": "The Hollywood Reporter, hollywoodreporter.com"
   },
   {
+   "id": "c_fe6f0fbfd729",
+   "title": "Debating Disruptive Innovation",
+   "url": "https://sloanreview.mit.edu/article/debating-disruptive-innovation/",
+   "medium": "paper",
+   "date": "2016-03-15",
+   "about": "MIT Sloan Management Review, sloanreview.mit.edu"
+  },
+  {
    "id": "c_f72646da7201",
    "title": "Are Founder CEOs Good Managers?",
    "url": "https://www.nber.org/chapters/c13499",
@@ -4089,6 +4193,14 @@
    "medium": "official",
    "date": "2015-02",
    "about": "US Census Bureau, www2.census.gov"
+  },
+  {
+   "id": "c_e767c9f4434b",
+   "title": "How Useful Is the Theory of Disruptive Innovation?",
+   "url": "https://sloanreview.mit.edu/article/how-useful-is-the-theory-of-disruptive-innovation/",
+   "medium": "paper",
+   "date": "2015",
+   "about": "MIT Sloan Management Review, sloanreview.mit.edu"
   },
   {
    "id": "c_c193db4d7660",
@@ -4379,6 +4491,14 @@
    "about": "Om Malik, om.co"
   },
   {
+   "id": "c_3c9904e53f98",
+   "title": "The next big thing will start out looking like a toy",
+   "url": "https://cdixon.org/2010/01/03/the-next-big-thing-will-start-out-looking-like-a-toy/",
+   "medium": "blog",
+   "date": "2010-01-03",
+   "about": "Chris Dixon, cdixon.org"
+  },
+  {
    "id": "c_37bf07ced186",
    "title": "The Burden of the Nondiversifiable Risk of Entrepreneurship",
    "url": "https://econpapers.repec.org/RePEc:aea:aecrev:v:100:y:2010:i:3:p:1163-94",
@@ -4611,6 +4731,14 @@
    "about": "Nielsen Norman Group, nngroup.com"
   },
   {
+   "id": "c_c08761d98ece",
+   "title": "Notes on the Development of Telephone Service II",
+   "url": "https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_69/December_1906/Notes_on_the_Development_of_Telephone_Service_II",
+   "medium": "press",
+   "date": "1906-12",
+   "about": "Popular Science Monthly, en.wikisource.org"
+  },
+  {
    "id": "c_fb8dc53be935",
    "title": "Best practices for Claude Code",
    "url": "https://code.claude.com/docs/en/best-practices",
@@ -4713,6 +4841,14 @@
    "medium": "company",
    "date": null,
    "about": "Y Combinator, ycombinator.com"
+  },
+  {
+   "id": "c_d73dbec181ea",
+   "title": "True Stuff: Western Union",
+   "url": "https://wondermark.com/true-stuff-western-union/",
+   "medium": "blog",
+   "date": null,
+   "about": "Wondermark, wondermark.com"
   },
   {
    "id": "c_d0d59db75b53",
@@ -4883,6 +5019,14 @@
    "about": "U.S. Bureau of Labor Statistics, bls.gov"
   },
   {
+   "id": "c_63f84c60c213",
+   "title": "Chris Dixon",
+   "url": "https://a16z.com/author/chris-dixon/",
+   "medium": "official",
+   "date": null,
+   "about": "Andreessen Horowitz, a16z.com"
+  },
+  {
    "id": "c_6367f2f5f421",
    "title": "Tax data reveal rewards and risks of self-employment",
    "url": "https://www.minneapolisfed.org/article/2025/tax-data-reveal-rewards-and-risks-of-self-employment",
@@ -4905,6 +5049,14 @@
    "medium": "company",
    "date": null,
    "about": "Composio, composio.dev"
+  },
+  {
+   "id": "c_5cbf838a5c9f",
+   "title": "Did Bell Steal the Telephone?",
+   "url": "https://www.americanheritage.com/did-bell-steal-telephone",
+   "medium": "press",
+   "date": null,
+   "about": "American Heritage, americanheritage.com"
   },
   {
    "id": "c_5b5ff32a6f51",

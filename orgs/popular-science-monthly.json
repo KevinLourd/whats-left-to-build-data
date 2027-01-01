@@ -1,0 +1,26 @@
+{
+ "id": "o_popular-science-monthly",
+ "slug": "popular-science-monthly",
+ "name": "Popular Science Monthly",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_c08761d98ece",
+     "title": "Notes on the Development of Telephone Service II",
+     "url": "https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_69/December_1906/Notes_on_the_Development_of_Telephone_Service_II",
+     "medium": "press",
+     "date": "1906-12"
+    }
+   ]
+  }
+ ]
+}

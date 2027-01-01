@@ -1,0 +1,26 @@
+{
+ "id": "o_university-of-pennsylvania",
+ "slug": "university-of-pennsylvania",
+ "name": "University of Pennsylvania",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_0f177f7b5ad5",
+     "title": "Language Log, listing The Atlantic headline of 7 December 2022",
+     "url": "https://languagelog.ldc.upenn.edu/nll/?p=57275",
+     "medium": "blog",
+     "date": "2022-12"
+    }
+   ]
+  }
+ ]
+}

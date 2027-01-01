@@ -1,0 +1,28 @@
+{
+ "id": "c_3c9904e53f98",
+ "title": "The next big thing will start out looking like a toy",
+ "url": "https://cdixon.org/2010/01/03/the-next-big-thing-will-start-out-looking-like-a-toy/",
+ "medium": "blog",
+ "date": "2010-01-03",
+ "host": "cdixon.org",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_chris-dixon",
+   "slug": "chris-dixon",
+   "name": "Chris Dixon"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "next-big-thing-looks-like-a-toy"
+ ]
+}

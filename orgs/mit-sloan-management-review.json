@@ -9,6 +9,27 @@
  "maps": [],
  "contents": [
   {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_fe6f0fbfd729",
+     "title": "Debating Disruptive Innovation",
+     "url": "https://sloanreview.mit.edu/article/debating-disruptive-innovation/",
+     "medium": "paper",
+     "date": "2016-03-15"
+    },
+    {
+     "id": "c_e767c9f4434b",
+     "title": "How Useful Is the Theory of Disruptive Innovation?",
+     "url": "https://sloanreview.mit.edu/article/how-useful-is-the-theory-of-disruptive-innovation/",
+     "medium": "paper",
+     "date": "2015"
+    }
+   ]
+  },
+  {
    "medium": "press",
    "mediumName": "Press",
    "count": 1,

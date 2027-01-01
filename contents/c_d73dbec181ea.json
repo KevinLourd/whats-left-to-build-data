@@ -1,0 +1,28 @@
+{
+ "id": "c_d73dbec181ea",
+ "title": "True Stuff: Western Union",
+ "url": "https://wondermark.com/true-stuff-western-union/",
+ "medium": "blog",
+ "date": null,
+ "host": "wondermark.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_wondermark",
+   "slug": "wondermark",
+   "name": "Wondermark"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "next-big-thing-looks-like-a-toy"
+ ]
+}

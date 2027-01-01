@@ -11,8 +11,15 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 1,
+   "count": 2,
    "contents": [
+    {
+     "id": "c_f7365ea2aa98",
+     "title": "Kids' Stuff",
+     "url": "https://reallifemag.com/kids-stuff",
+     "medium": "press",
+     "date": "2022-05-05"
+    },
     {
      "id": "c_5f61732e1739",
      "title": "To Deny Oneself Is a Luxury",

@@ -1,0 +1,26 @@
+{
+ "id": "o_unchained",
+ "slug": "unchained",
+ "name": "Unchained",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_6599947ba0bf",
+     "title": "Ali Yahya is leaving a16z as its crypto arm becomes a16z Frontier",
+     "url": "https://unchainedcrypto.com/ali-yahya-is-leaving-a16z-as-its-crypto-arm-becomes-a16z-frontier-and-opens-to-ai/",
+     "medium": "press",
+     "date": "2026-10-23"
+    }
+   ]
+  }
+ ]
+}

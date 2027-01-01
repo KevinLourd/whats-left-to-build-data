@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 20,
+ "count": 21,
  "articles": [
   {
    "slug": "why-start-a-company-now",
@@ -130,6 +130,16 @@
    "hero": {
     "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/pg-default-alive-or-default-dead-8ad57c6c0e2b2da5.jpg",
     "alt": "Four bars show what 385 failed startups blamed: no money left 70%, a product too few wanted 43%, bad timing 29%, sales that cost too much 19%."
+   }
+  },
+  {
+   "slug": "next-big-thing-looks-like-a-toy",
+   "title": "He said the next big thing looks like a toy, then ranked first of all investors",
+   "summary": "In 2010 Chris Dixon wrote that the next big thing starts out looking like a toy. In 2022 Forbes ranked him first of the world's startup investors. Where the idea holds, from the telephone to ChatGPT, and the study that speaks against it.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/next-big-thing-looks-like-a-toy-a4cce851f3500131.jpg",
+    "alt": "Four rising bars. Bell telephones leased or in service: 778 in July 1877, 5,491 in December 1877, over 12,000 in July 1878 and some 22,000 in March 1879."
    }
   },
   {

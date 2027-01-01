@@ -1,0 +1,28 @@
+{
+ "id": "c_96b3c27d2df7",
+ "title": "ChatGPT reaches 900M weekly active users",
+ "url": "https://techcrunch.com/2026/02/27/chatgpt-reaches-900m-weekly-active-users",
+ "medium": "press",
+ "date": "2026-02-27",
+ "host": "techcrunch.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_techcrunch",
+   "slug": "techcrunch",
+   "name": "TechCrunch"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "next-big-thing-looks-like-a-toy"
+ ]
+}

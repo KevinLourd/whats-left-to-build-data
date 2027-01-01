@@ -72,6 +72,20 @@
    ]
   },
   {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_63f84c60c213",
+     "title": "Chris Dixon",
+     "url": "https://a16z.com/author/chris-dixon/",
+     "medium": "official",
+     "date": null
+    }
+   ]
+  },
+  {
    "medium": "podcast",
    "mediumName": "Podcast",
    "count": 1,

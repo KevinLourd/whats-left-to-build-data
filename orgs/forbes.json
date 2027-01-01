@@ -1,0 +1,26 @@
+{
+ "id": "o_forbes",
+ "slug": "forbes",
+ "name": "Forbes",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_90945fdc57c1",
+     "title": "La Lista Midas 2022",
+     "url": "https://forbes.es/listas/153400/la-lista-midas-los-mejores-inversores-de-capital-de-riesgo-del-mundo-en-2022/",
+     "medium": "press",
+     "date": "2022-04-12"
+    }
+   ]
+  }
+ ]
+}
