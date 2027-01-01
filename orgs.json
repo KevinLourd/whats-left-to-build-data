@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 282,
+ "count": 288,
  "orgs": [
   {
    "id": "o_36kr-from-the-information",
@@ -80,6 +80,17 @@
    "maps": []
   },
   {
+   "id": "o_adams-almeida-and-ferreira-lse",
+   "slug": "adams-almeida-and-ferreira-lse",
+   "name": "Adams, Almeida and Ferreira, LSE",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_addy-osmani",
    "slug": "addy-osmani",
    "name": "Addy Osmani",
@@ -142,7 +153,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 7,
    "maps": []
   },
   {
@@ -446,6 +457,17 @@
    "id": "o_chai-press-release-via-pr-newswire",
    "slug": "chai-press-release-via-pr-newswire",
    "name": "Chai press release via PR Newswire",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_charity-majors",
+   "slug": "charity-majors",
+   "name": "Charity Majors",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -993,6 +1015,17 @@
    "maps": []
   },
   {
+   "id": "o_finsee",
+   "slug": "finsee",
+   "name": "Finsee",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_first-round-review",
    "slug": "first-round-review",
    "name": "First Round Review",
@@ -1022,7 +1055,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 7,
+   "contents": 10,
    "maps": []
   },
   {
@@ -1774,6 +1807,17 @@
    "maps": []
   },
   {
+   "id": "o_mit-sloan-management-review",
+   "slug": "mit-sloan-management-review",
+   "name": "MIT Sloan Management Review",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_mit-sloan-school-of-management",
    "slug": "mit-sloan-school-of-management",
    "name": "MIT Sloan School of Management",
@@ -1858,7 +1902,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 2,
+   "contents": 3,
    "maps": []
   },
   {
@@ -1924,7 +1968,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 2,
    "maps": []
   },
   {
@@ -2005,6 +2049,17 @@
    "maps": []
   },
   {
+   "id": "o_opening-bell-daily",
+   "slug": "opening-bell-daily",
+   "name": "Opening Bell Daily",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_oracle-filed-with-the-sec",
    "slug": "oracle-filed-with-the-sec",
    "name": "Oracle, filed with the SEC",
@@ -2034,7 +2089,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 11,
+   "contents": 12,
    "maps": []
   },
   {
@@ -2588,6 +2643,17 @@
    "maps": []
   },
   {
+   "id": "o_tech-ish",
+   "slug": "tech-ish",
+   "name": "tech-ish",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_tech-eu",
    "slug": "tech-eu",
    "name": "Tech.eu",
@@ -2606,7 +2672,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 27,
+   "contents": 28,
    "maps": []
   },
   {

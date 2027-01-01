@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 546,
+ "count": 565,
  "contents": [
   {
    "id": "c_7fcc8526ef74",
@@ -403,6 +403,30 @@
    "about": "TechCrunch, techcrunch.com"
   },
   {
+   "id": "c_9d0673168b41",
+   "title": "Nvidia's $952 billion day more than doubles the old record",
+   "url": "https://www.openingbelldailynews.com/p/nvidia-record-one-day-market-value-gain-nov-24-2026",
+   "medium": "press",
+   "date": "2026-11-24",
+   "about": "Opening Bell Daily, openingbelldailynews.com"
+  },
+  {
+   "id": "c_be9c8fb91e88",
+   "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+   "medium": "official",
+   "date": "2026-11-23",
+   "about": "Nvidia, nvidianews.nvidia.com"
+  },
+  {
+   "id": "c_2a3b1cdd55fc",
+   "title": "How Nvidia's value rose by USD 1 trillion the morning Jensen Huang returned",
+   "url": "https://tech-ish.com/2026/11/23/jensen-huang-return-nvidia-trillion-day/",
+   "medium": "press",
+   "date": "2026-11-23",
+   "about": "tech-ish, tech-ish.com"
+  },
+  {
    "id": "c_eafc82240d9e",
    "title": "Perplexity crosses $1B run rate as Srinivas says revenue grew 4-5x while headcount rose 10-20% | Dealroom News",
    "url": "https://dealroom.co/news/173438-perplexity-crosses-1b-annual-run-rate/",
@@ -467,6 +491,14 @@
    "about": "Music Ally, musically.com"
   },
   {
+   "id": "c_b7ce9b4d0e07",
+   "title": "Brian Chesky says 'founder mode' cost him almost his entire executive team",
+   "url": "https://fortune.com/2026/11/04/airbnb-brian-chesky-founder-mode-executive-team/",
+   "medium": "press",
+   "date": "2026-11-04",
+   "about": "Fortune, fortune.com"
+  },
+  {
    "id": "c_a2f41e9e3c30",
    "title": "Uber Announces Results for Third Quarter 2026",
    "url": "https://www.sec.gov/Archives/edgar/data/0001543151/000154315126000039/uberq326earningspressrelea.htm",
@@ -481,6 +513,14 @@
    "medium": "company",
    "date": "2026-11-04",
    "about": "Conductor, conductor.build"
+  },
+  {
+   "id": "c_8f16bc0e3da9",
+   "title": "Airbnb (ABNB) Q3 2026 earnings review",
+   "url": "https://finsee.ai/earnings/abnb/2026/q3/en/",
+   "medium": "report",
+   "date": "2026-11",
+   "about": "Finsee, finsee.ai"
   },
   {
    "id": "c_3ae6eb0fa215",
@@ -873,6 +913,14 @@
    "medium": "official",
    "date": "2026-08-14",
    "about": "Atlassian, sec.gov"
+  },
+  {
+   "id": "c_bf56dd2efa03",
+   "title": "Brian Chesky, founder mode and AI writing 60% of code",
+   "url": "https://fortune.com/2026/08/14/airbnb-ceo-brian-chesky-founder-mode-ai-writes-60-percent-of-code/",
+   "medium": "press",
+   "date": "2026-08-14",
+   "about": "Fortune, fortune.com"
   },
   {
    "id": "c_227a06b5fa8b",
@@ -1915,6 +1963,14 @@
    "about": "Amazon, filed with the SEC, sec.gov"
   },
   {
+   "id": "c_09b1869b9dfd",
+   "title": "Shareholder Letter, Q4 2025",
+   "url": "https://s26.q4cdn.com/656283129/files/doc_financials/2025/q4/Airbnb_Q4-2025-Shareholder-Letter-Final.pdf",
+   "medium": "company",
+   "date": "2026-02",
+   "about": "Airbnb, s26.q4cdn.com"
+  },
+  {
    "id": "c_d0748fe7e561",
    "title": "Code is cheap. Show me the talk.",
    "url": "https://nadh.in/blog/code-is-cheap/",
@@ -2531,6 +2587,14 @@
    "about": "Lenny's Newsletter, lennysnewsletter.com"
   },
   {
+   "id": "c_d637a2f638ad",
+   "title": "Shareholder Letter, Q4 2024",
+   "url": "https://s26.q4cdn.com/656283129/files/doc_financials/2024/q4/Airbnb_Q4-2024-Shareholder-Letter_Final.pdf",
+   "medium": "company",
+   "date": "2025-02",
+   "about": "Airbnb, s26.q4cdn.com"
+  },
+  {
    "id": "c_899c823a5c70",
    "title": "Quarterly retail e-commerce sales, 4th quarter 2024",
    "url": "https://www2.census.gov/retail/releases/historical/ecomm/24q4.pdf",
@@ -2569,6 +2633,14 @@
    "medium": "paper",
    "date": "2025",
    "about": "arXiv, arxiv.org"
+  },
+  {
+   "id": "c_0c6be1c20614",
+   "title": "\"Founder Mode\" and the Art of Mythmaking",
+   "url": "https://charity.wtf/p/founder-mode-and-the-art-of-mythmaking",
+   "medium": "blog",
+   "date": "2024-12-17",
+   "about": "Charity Majors, charity.wtf"
   },
   {
    "id": "c_53d5db5b9dfc",
@@ -2625,6 +2697,22 @@
    "medium": "substack",
    "date": "2024-09-26",
    "about": "Sarah Tavel, sarahtavel.com"
+  },
+  {
+   "id": "c_3cc57eb4d2b3",
+   "title": "Is 'founder mode' or 'manager mode' better?",
+   "url": "https://fortune.com/2024/09/08/founder-mode-vs-manager-mode-meaning-paul-graham-essay/",
+   "medium": "press",
+   "date": "2024-09-08",
+   "about": "Fortune, fortune.com"
+  },
+  {
+   "id": "c_9dafad04fa97",
+   "title": "Founder Mode",
+   "url": "http://www.paulgraham.com/foundermode.html",
+   "medium": "blog",
+   "date": "2024-09",
+   "about": "Paul Graham, paulgraham.com"
   },
   {
    "id": "c_4544ef6ba239",
@@ -2737,6 +2825,14 @@
    "medium": "press",
    "date": "2024-02",
    "about": "City A.M., cityam.com"
+  },
+  {
+   "id": "c_e1ad9802ee6d",
+   "title": "Shareholder Letter, Q4 2023",
+   "url": "https://s26.q4cdn.com/656283129/files/doc_financials/2023/q4/Airbnb_Q4-2023-Shareholder-Letter_Final.pdf",
+   "medium": "company",
+   "date": "2024-02",
+   "about": "Airbnb, s26.q4cdn.com"
   },
   {
    "id": "c_9ce7f3fb8d7e",
@@ -2883,6 +2979,14 @@
    "about": "Okta, okta.com"
   },
   {
+   "id": "c_2e21ec72cd52",
+   "title": "Shareholder Letter, Q4 2022",
+   "url": "https://s26.q4cdn.com/656283129/files/doc_financials/2022/q4/Airbnb_Q4-2022-Shareholder-Letter_Final.pdf",
+   "medium": "company",
+   "date": "2023-02",
+   "about": "Airbnb, s26.q4cdn.com"
+  },
+  {
    "id": "c_99d4739b77cc",
    "title": "Y Combinator Dominates Startup Accelerator Programs",
    "url": "https://www.institutionalinvestor.com/article/2bstq9vxi7ne4vl8tx43k/portfolio/y-combinator-dominates-startup-accelerator-programs-for-investment-value",
@@ -2963,6 +3067,14 @@
    "about": "US Securities and Exchange Commission, sec.gov"
   },
   {
+   "id": "c_562b2da004f5",
+   "title": "Shareholder Letter, Q4 2021",
+   "url": "https://s26.q4cdn.com/656283129/files/doc_financials/2021/q4/Airbnb_Q4-2021-Shareholder-Letter_Final.pdf",
+   "medium": "company",
+   "date": "2022-02",
+   "about": "Airbnb, s26.q4cdn.com"
+  },
+  {
    "id": "c_80d01a3367e2",
    "title": "Leaf Group CEO Details Its Commerce-Focused Rebrand And Acquisition By Graham Holdings",
    "url": "https://www.adexchanger.com/the-sell-sider/leaf-group-ceo-details-its-commerce-focused-rebrand-and-acquisition-by-graham-holdings/",
@@ -3033,6 +3145,14 @@
    "medium": "report",
    "date": "2021-05-14",
    "about": "Kicktraq, web.archive.org"
+  },
+  {
+   "id": "c_a60380e8a42e",
+   "title": "Shareholder Letter, Q4 2020",
+   "url": "https://s26.q4cdn.com/656283129/files/doc_financials/2020/q4/Airbnb_Q4-2020-Shareholder-Letter_Final.pdf",
+   "medium": "company",
+   "date": "2021-02",
+   "about": "Airbnb, s26.q4cdn.com"
   },
   {
    "id": "c_7c869604d1e8",
@@ -3411,6 +3531,14 @@
    "about": "The Hollywood Reporter, hollywoodreporter.com"
   },
   {
+   "id": "c_f72646da7201",
+   "title": "Are Founder CEOs Good Managers?",
+   "url": "https://www.nber.org/chapters/c13499",
+   "medium": "paper",
+   "date": "2016",
+   "about": "NBER, nber.org"
+  },
+  {
    "id": "c_497b6fec3037",
    "title": "Reconsider",
    "url": "https://m.signalvnoise.com/reconsider/",
@@ -3489,6 +3617,14 @@
    "medium": "company",
    "date": "2014-04-22",
    "about": "Y Combinator, ycombinator.com"
+  },
+  {
+   "id": "c_7ff451fc4a2d",
+   "title": "Sam Altman Taking Over As President Of Y Combinator",
+   "url": "https://techcrunch.com/2014/02/21/sam-altman-taking-over-as-president-of-y-combinator-replacing-paul-graham-at-the-helm",
+   "medium": "press",
+   "date": "2014-02-21",
+   "about": "TechCrunch, techcrunch.com"
   },
   {
    "id": "c_25ef5da3d014",
@@ -3697,6 +3833,14 @@
    "medium": "paper",
    "date": "2009-02",
    "about": "Journal of Finance, ideas.repec.org"
+  },
+  {
+   "id": "c_32d4d0e13bd9",
+   "title": "Understanding the relationship between founder-CEOs and firm performance",
+   "url": "https://researchonline.lse.ac.uk/id/eprint/30263",
+   "medium": "paper",
+   "date": "2009",
+   "about": "Adams, Almeida and Ferreira, LSE, researchonline.lse.ac.uk"
   },
   {
    "id": "c_0aec327c635a",
@@ -4009,6 +4153,14 @@
    "medium": "company",
    "date": null,
    "about": "Conductor, conductor.build"
+  },
+  {
+   "id": "c_a8484eb1dbcc",
+   "title": "How to Amplify the Advantages of Working at a Founder-Led Company",
+   "url": "https://sloanreview.mit.edu/article/how-to-amplify-the-advantages-of-working-at-a-founder-led-company/",
+   "medium": "press",
+   "date": null,
+   "about": "MIT Sloan Management Review, sloanreview.mit.edu"
   },
   {
    "id": "c_a351b204d32e",

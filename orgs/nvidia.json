@@ -21,6 +21,20 @@
      "date": "2026-02-25"
     }
    ]
+  },
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_be9c8fb91e88",
+     "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+     "medium": "official",
+     "date": "2026-11-23"
+    }
+   ]
   }
  ]
 }

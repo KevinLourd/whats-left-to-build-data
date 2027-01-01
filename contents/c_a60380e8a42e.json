@@ -1,0 +1,28 @@
+{
+ "id": "c_a60380e8a42e",
+ "title": "Shareholder Letter, Q4 2020",
+ "url": "https://s26.q4cdn.com/656283129/files/doc_financials/2020/q4/Airbnb_Q4-2020-Shareholder-Letter_Final.pdf",
+ "medium": "company",
+ "date": "2021-02",
+ "host": "s26.q4cdn.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_airbnb",
+   "slug": "airbnb",
+   "name": "Airbnb"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-founder-mode"
+ ]
+}

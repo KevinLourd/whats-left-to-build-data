@@ -11,7 +11,7 @@
   {
    "medium": "paper",
    "mediumName": "Paper",
-   "count": 2,
+   "count": 3,
    "contents": [
     {
      "id": "c_83c7a040aa96",
@@ -26,6 +26,13 @@
      "url": "https://www.nber.org/papers/w30267",
      "medium": "paper",
      "date": "2022-07"
+    },
+    {
+     "id": "c_f72646da7201",
+     "title": "Are Founder CEOs Good Managers?",
+     "url": "https://www.nber.org/chapters/c13499",
+     "medium": "paper",
+     "date": "2016"
     }
    ]
   }

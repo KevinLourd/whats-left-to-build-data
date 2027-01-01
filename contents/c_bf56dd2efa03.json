@@ -1,0 +1,28 @@
+{
+ "id": "c_bf56dd2efa03",
+ "title": "Brian Chesky, founder mode and AI writing 60% of code",
+ "url": "https://fortune.com/2026/08/14/airbnb-ceo-brian-chesky-founder-mode-ai-writes-60-percent-of-code/",
+ "medium": "press",
+ "date": "2026-08-14",
+ "host": "fortune.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_fortune",
+   "slug": "fortune",
+   "name": "Fortune"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-founder-mode"
+ ]
+}

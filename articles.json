@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 15,
+ "count": 16,
  "articles": [
   {
    "slug": "why-start-a-company-now",
@@ -100,6 +100,16 @@
    "hero": {
     "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/pg-how-to-get-startup-ideas-caf38510761b06ca.jpg",
     "alt": "Two bars: people who first made the product for themselves started 10.7% of all American firms alive after five years, and 46.6% of the innovative ones."
+   }
+  },
+  {
+   "slug": "pg-founder-mode",
+   "title": "Founder Mode: why Nvidia gained $952 billion the day its founder came back",
+   "summary": "Nvidia's return of a founder brought the largest one-day gain of any company. Paul Graham's essay of 2024 says why founders in charge matter, with Airbnb as proof. What the change cost there, and what studies found.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/pg-founder-mode-63cef0286d04ab55.jpg",
+    "alt": "Bars show Airbnb's free cash flow: $0.1 billion in 2019, a loss of 0.7 in 2020, then 2.2, 3.4, 3.8, 4.5 and 4.6 in 2025."
    }
   },
   {

@@ -11,7 +11,7 @@
   {
    "medium": "blog",
    "mediumName": "Blog",
-   "count": 11,
+   "count": 12,
    "contents": [
     {
      "id": "c_278ac10fa14b",
@@ -19,6 +19,13 @@
      "url": "http://www.paulgraham.com/earn.html",
      "medium": "blog",
      "date": "2026-06"
+    },
+    {
+     "id": "c_9dafad04fa97",
+     "title": "Founder Mode",
+     "url": "http://www.paulgraham.com/foundermode.html",
+     "medium": "blog",
+     "date": "2024-09"
     },
     {
      "id": "c_7c869604d1e8",

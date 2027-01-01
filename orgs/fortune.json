@@ -11,8 +11,15 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 6,
+   "count": 9,
    "contents": [
+    {
+     "id": "c_b7ce9b4d0e07",
+     "title": "Brian Chesky says 'founder mode' cost him almost his entire executive team",
+     "url": "https://fortune.com/2026/11/04/airbnb-brian-chesky-founder-mode-executive-team/",
+     "medium": "press",
+     "date": "2026-11-04"
+    },
     {
      "id": "c_b79ca103ad4f",
      "title": "One of the fastest-growing jobs in Silicon Valley",
@@ -28,11 +35,25 @@
      "date": "2026-08-24"
     },
     {
+     "id": "c_bf56dd2efa03",
+     "title": "Brian Chesky, founder mode and AI writing 60% of code",
+     "url": "https://fortune.com/2026/08/14/airbnb-ceo-brian-chesky-founder-mode-ai-writes-60-percent-of-code/",
+     "medium": "press",
+     "date": "2026-08-14"
+    },
+    {
      "id": "c_fc9e0c4bea76",
      "title": "Marc Andreessen made a dire software prediction 15 years ago",
      "url": "https://dc.fortune.com/2026/02/13/marc-andreessen-software-eating-the-world-saaspocalypse-morgan-stanley-gut-check-displaced-labor/",
      "medium": "press",
      "date": "2026-02-13"
+    },
+    {
+     "id": "c_3cc57eb4d2b3",
+     "title": "Is 'founder mode' or 'manager mode' better?",
+     "url": "https://fortune.com/2024/09/08/founder-mode-vs-manager-mode-meaning-paul-graham-essay/",
+     "medium": "press",
+     "date": "2024-09-08"
     },
     {
      "id": "c_4c800cca5d39",

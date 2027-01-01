@@ -1,0 +1,26 @@
+{
+ "id": "o_adams-almeida-and-ferreira-lse",
+ "slug": "adams-almeida-and-ferreira-lse",
+ "name": "Adams, Almeida and Ferreira, LSE",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_32d4d0e13bd9",
+     "title": "Understanding the relationship between founder-CEOs and firm performance",
+     "url": "https://researchonline.lse.ac.uk/id/eprint/30263",
+     "medium": "paper",
+     "date": "2009"
+    }
+   ]
+  }
+ ]
+}

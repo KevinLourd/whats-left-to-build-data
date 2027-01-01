@@ -1,0 +1,28 @@
+{
+ "id": "c_3cc57eb4d2b3",
+ "title": "Is 'founder mode' or 'manager mode' better?",
+ "url": "https://fortune.com/2024/09/08/founder-mode-vs-manager-mode-meaning-paul-graham-essay/",
+ "medium": "press",
+ "date": "2024-09-08",
+ "host": "fortune.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_fortune",
+   "slug": "fortune",
+   "name": "Fortune"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-founder-mode"
+ ]
+}

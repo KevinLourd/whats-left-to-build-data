@@ -1,0 +1,28 @@
+{
+ "id": "c_9dafad04fa97",
+ "title": "Founder Mode",
+ "url": "http://www.paulgraham.com/foundermode.html",
+ "medium": "blog",
+ "date": "2024-09",
+ "host": "paulgraham.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_paul-graham",
+   "slug": "paul-graham",
+   "name": "Paul Graham"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-founder-mode"
+ ]
+}
