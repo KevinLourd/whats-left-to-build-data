@@ -1,0 +1,28 @@
+{
+ "id": "c_040fc7e85e40",
+ "title": "Newspapers Fact Sheet",
+ "url": "https://www.pewresearch.org/journalism/fact-sheet/newspapers/",
+ "medium": "company",
+ "date": "2023-11-10",
+ "host": "pewresearch.org",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_pew-research-center",
+   "slug": "pew-research-center",
+   "name": "Pew Research Center"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "aggregation-theory"
+ ]
+}

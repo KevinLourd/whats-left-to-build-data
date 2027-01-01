@@ -1,0 +1,26 @@
+{
+ "id": "o_us-district-court-for-the-district-of-columbia",
+ "slug": "us-district-court-for-the-district-of-columbia",
+ "name": "US District Court for the District of Columbia",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_8d05419e3dfa",
+     "title": "United States v. Google, memorandum opinion",
+     "url": "https://cdn.arstechnica.net/wp-content/uploads/2024/08/US-v-Google-Opinion-8-5-2024.pdf",
+     "medium": "official",
+     "date": "2024-08-05"
+    }
+   ]
+  }
+ ]
+}

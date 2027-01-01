@@ -1,0 +1,28 @@
+{
+ "id": "c_52ce922fa575",
+ "title": "Meta is about to overtake Google as the world's biggest advertising company",
+ "url": "https://thenextweb.com/news/meta-surpass-google-digital-ad-revenue-emarketer-2026",
+ "medium": "press",
+ "date": "2026-05-28",
+ "host": "thenextweb.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_the-next-web",
+   "slug": "the-next-web",
+   "name": "The Next Web"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "aggregation-theory"
+ ]
+}

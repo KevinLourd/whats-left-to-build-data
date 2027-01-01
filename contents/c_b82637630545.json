@@ -1,0 +1,28 @@
+{
+ "id": "c_b82637630545",
+ "title": "A better future for news",
+ "url": "https://on.substack.com/p/a-better-future-for-news",
+ "medium": "company",
+ "date": "2017",
+ "host": "on.substack.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_substack",
+   "slug": "substack",
+   "name": "Substack"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "aggregation-theory"
+ ]
+}

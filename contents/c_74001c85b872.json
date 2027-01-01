@@ -1,0 +1,28 @@
+{
+ "id": "c_74001c85b872",
+ "title": "The problem with Ben Thompson's 'aggregation theory'",
+ "url": "https://lt3000.blogspot.com/2019/05/the-problem-with-ben-thompsons.html",
+ "medium": "blog",
+ "date": "2019-05-20",
+ "host": "lt3000.blogspot.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_the-lt3000-blog",
+   "slug": "the-lt3000-blog",
+   "name": "The LT3000 Blog"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "aggregation-theory"
+ ]
+}

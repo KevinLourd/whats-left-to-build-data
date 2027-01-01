@@ -1,0 +1,26 @@
+{
+ "id": "o_substack",
+ "slug": "substack",
+ "name": "Substack",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_b82637630545",
+     "title": "A better future for news",
+     "url": "https://on.substack.com/p/a-better-future-for-news",
+     "medium": "company",
+     "date": "2017"
+    }
+   ]
+  }
+ ]
+}

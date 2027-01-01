@@ -1,0 +1,28 @@
+{
+ "id": "c_9497a19f5f14",
+ "title": "The Problem with Aggregation Theory, Demand at Scale, Supplier Power and Value",
+ "url": "https://stratechery.com/2019/the-problem-with-aggregation-theory-demand-at-scale-supplier-power-and-value/",
+ "medium": "newsletter",
+ "date": "2019-05-23",
+ "host": "stratechery.com",
+ "mediumName": "Newsletter",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_stratechery",
+   "slug": "stratechery",
+   "name": "Stratechery"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "aggregation-theory"
+ ]
+}

@@ -11,7 +11,7 @@
   {
    "medium": "company",
    "mediumName": "Company page",
-   "count": 4,
+   "count": 5,
    "contents": [
     {
      "id": "c_0e93b01fa425",
@@ -19,6 +19,13 @@
      "url": "https://www.pewresearch.org/internet/2025/12/09/teens-social-media-and-ai-chatbots-2025/",
      "medium": "company",
      "date": "2025-12-09"
+    },
+    {
+     "id": "c_040fc7e85e40",
+     "title": "Newspapers Fact Sheet",
+     "url": "https://www.pewresearch.org/journalism/fact-sheet/newspapers/",
+     "medium": "company",
+     "date": "2023-11-10"
     },
     {
      "id": "c_5653f0e30f94",

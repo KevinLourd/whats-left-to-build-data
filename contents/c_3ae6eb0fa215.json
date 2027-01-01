@@ -1,0 +1,28 @@
+{
+ "id": "c_3ae6eb0fa215",
+ "title": "Spotify Form 6-K, third quarter 2026",
+ "url": "https://www.sec.gov/Archives/edgar/data/0001639920/000162828026066889/spot-20260930x6xk.htm",
+ "medium": "official",
+ "date": "2026-11",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_spotify-filed-with-the-sec",
+   "slug": "spotify-filed-with-the-sec",
+   "name": "Spotify, filed with the SEC"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "aggregation-theory"
+ ]
+}

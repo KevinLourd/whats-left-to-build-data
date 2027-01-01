@@ -11,8 +11,15 @@
   {
    "medium": "official",
    "mediumName": "Official document",
-   "count": 1,
+   "count": 2,
    "contents": [
+    {
+     "id": "c_a2f41e9e3c30",
+     "title": "Uber Announces Results for Third Quarter 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001543151/000154315126000039/uberq326earningspressrelea.htm",
+     "medium": "official",
+     "date": "2026-11-04"
+    },
     {
      "id": "c_4f794a578047",
      "title": "Uber Technologies, Form S-1",

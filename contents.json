@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 507,
+ "count": 527,
  "contents": [
   {
    "id": "c_7fcc8526ef74",
@@ -387,6 +387,14 @@
    "about": "Takuya Matsuyama, devas.life"
   },
   {
+   "id": "c_28175a595e60",
+   "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
+   "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+   "medium": "press",
+   "date": "2026-11-25",
+   "about": "TechCrunch, techcrunch.com"
+  },
+  {
    "id": "c_eafc82240d9e",
    "title": "Perplexity crosses $1B run rate as Srinivas says revenue grew 4-5x while headcount rose 10-20% | Dealroom News",
    "url": "https://dealroom.co/news/173438-perplexity-crosses-1b-annual-run-rate/",
@@ -451,12 +459,28 @@
    "about": "Music Ally, musically.com"
   },
   {
+   "id": "c_a2f41e9e3c30",
+   "title": "Uber Announces Results for Third Quarter 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001543151/000154315126000039/uberq326earningspressrelea.htm",
+   "medium": "official",
+   "date": "2026-11-04",
+   "about": "Uber, filed with the SEC, sec.gov"
+  },
+  {
    "id": "c_0b316ad7e73f",
    "title": "Conductor is joining Meta",
    "url": "https://www.conductor.build/announcement",
    "medium": "company",
    "date": "2026-11-04",
    "about": "Conductor, conductor.build"
+  },
+  {
+   "id": "c_3ae6eb0fa215",
+   "title": "Spotify Form 6-K, third quarter 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001639920/000162828026066889/spot-20260930x6xk.htm",
+   "medium": "official",
+   "date": "2026-11",
+   "about": "Spotify, filed with the SEC, sec.gov"
   },
   {
    "id": "c_460c1ec62c14",
@@ -651,6 +675,14 @@
    "about": "Dealroom, dealroom.co"
   },
   {
+   "id": "c_27fba4013d80",
+   "title": "Apps, Agents, and Aggregation",
+   "url": "https://stratechery.com/2026/apps-agents-and-aggregation/",
+   "medium": "newsletter",
+   "date": "2026-09-28",
+   "about": "Stratechery, stratechery.com"
+  },
+  {
    "id": "c_128bc514045b",
    "title": "ElevenLabs' CEO on margins, IPO timing, and telling customers they're talking to a bot | TechCrunch",
    "url": "https://techcrunch.com/2026/09/24/twenty-minutes-with-the-ceo-of-elevenlabs-now-reportedly-valued-at-22-billion/",
@@ -761,6 +793,14 @@
    "medium": "blog",
    "date": "2026-09-03",
    "about": "Benedict Evans, ben-evans.com"
+  },
+  {
+   "id": "c_48c64011b3b9",
+   "title": "Amazon blocks Meta's Muse AI agent from shopping on its platform",
+   "url": "https://thepaypers.com/payments/news/amazon-blocks-metas-muse-ai-agent-from-shopping-on-its-platform",
+   "medium": "press",
+   "date": "2026-09",
+   "about": "The Paypers, thepaypers.com"
   },
   {
    "id": "c_942545e90059",
@@ -1171,6 +1211,14 @@
    "about": "Edoardo Marchesi, University of Chicago dissertation, knowledge.uchicago.edu"
   },
   {
+   "id": "c_4138561eeca6",
+   "title": "Five Giants Consume Nearly 60% of Global Ad Spend",
+   "url": "https://eu.36kr.com/en/p/3869669112403208",
+   "medium": "press",
+   "date": "2026-06",
+   "about": "36Kr, on the mid-2026 forecast of WPP Media, eu.36kr.com"
+  },
+  {
    "id": "c_278ac10fa14b",
    "title": "How to Earn a Billion Dollars",
    "url": "http://www.paulgraham.com/earn.html",
@@ -1193,6 +1241,14 @@
    "medium": "company",
    "date": "2026-05-28",
    "about": "Stripe, stripe.com"
+  },
+  {
+   "id": "c_52ce922fa575",
+   "title": "Meta is about to overtake Google as the world's biggest advertising company",
+   "url": "https://thenextweb.com/news/meta-surpass-google-digital-ad-revenue-emarketer-2026",
+   "medium": "press",
+   "date": "2026-05-28",
+   "about": "The Next Web, thenextweb.com"
   },
   {
    "id": "c_26517607ed44",
@@ -1963,6 +2019,14 @@
    "about": "Music Ally, musically.com"
   },
   {
+   "id": "c_f916390144c9",
+   "title": "Alphabet Form 10-K for 2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+   "medium": "official",
+   "date": "2026",
+   "about": "Alphabet, filed with the SEC, sec.gov"
+  },
+  {
    "id": "c_d70f70d507ad",
    "title": "Zapier Has More AI Agents Than Employees",
    "url": "https://www.madrona.com/zapier-has-more-ai-agents-than-employees-heres-how-that-happened/",
@@ -1993,6 +2057,14 @@
    "medium": "report",
    "date": "2026",
    "about": "CB Insights, cbinsights.com"
+  },
+  {
+   "id": "c_4e9ca2aa4b6f",
+   "title": "Mythos, Muse, and the Opportunity Cost of Compute",
+   "url": "https://stratechery.com/2026/mythos-muse-and-the-opportunity-cost-of-compute/",
+   "medium": "newsletter",
+   "date": "2026",
+   "about": "Stratechery, stratechery.com"
   },
   {
    "id": "c_466fe0824a69",
@@ -2435,6 +2507,14 @@
    "about": "Presto, presto.com"
   },
   {
+   "id": "c_e970ef7a1dc7",
+   "title": "Alphabet Form 10-K for 2024",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm",
+   "medium": "official",
+   "date": "2025",
+   "about": "Alphabet, filed with the SEC, sec.gov"
+  },
+  {
    "id": "c_70ae5216e5ed",
    "title": "Entrepreneurs of Scheller: Paige Todd",
    "url": "https://www.scheller.gatech.edu/news/2025/entrepreneurs-of-scheller-paige-todd.html",
@@ -2505,6 +2585,14 @@
    "medium": "paper",
    "date": "2024-09",
    "about": "Strategic Management Journal, econpapers.repec.org"
+  },
+  {
+   "id": "c_8d05419e3dfa",
+   "title": "United States v. Google, memorandum opinion",
+   "url": "https://cdn.arstechnica.net/wp-content/uploads/2024/08/US-v-Google-Opinion-8-5-2024.pdf",
+   "medium": "official",
+   "date": "2024-08-05",
+   "about": "US District Court for the District of Columbia, cdn.arstechnica.net"
   },
   {
    "id": "c_d0f9633d425a",
@@ -2633,6 +2721,14 @@
    "medium": "press",
    "date": "2023-11-23",
    "about": "Data Center Dynamics, datacenterdynamics.com"
+  },
+  {
+   "id": "c_040fc7e85e40",
+   "title": "Newspapers Fact Sheet",
+   "url": "https://www.pewresearch.org/journalism/fact-sheet/newspapers/",
+   "medium": "company",
+   "date": "2023-11-10",
+   "about": "Pew Research Center, pewresearch.org"
   },
   {
    "id": "c_287d473300c3",
@@ -2811,6 +2907,14 @@
    "about": "Y Combinator, ycombinator.com"
   },
   {
+   "id": "c_fc277166c071",
+   "title": "Alphabet Form 10-K for 2021",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000019/goog-20211231.htm",
+   "medium": "official",
+   "date": "2022",
+   "about": "Alphabet, filed with the SEC, sec.gov"
+  },
+  {
    "id": "c_7fb184b230cd",
    "title": "Techstars portfolio, archived page",
    "url": "https://web.archive.org/web/20211204083243/https://www.techstars.com/portfolio",
@@ -2987,6 +3091,22 @@
    "about": "CBC News, cbc.ca"
   },
   {
+   "id": "c_ae3c237a504f",
+   "title": "Is the Internet Different?",
+   "url": "https://stratechery.com/2020/is-the-internet-different/",
+   "medium": "newsletter",
+   "date": "2020",
+   "about": "Stratechery, stratechery.com"
+  },
+  {
+   "id": "c_a89e5fef607f",
+   "title": "Alphabet Form 10-K for 2019",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204420000008/goog10-k2019.htm",
+   "medium": "official",
+   "date": "2020",
+   "about": "Alphabet, filed with the SEC, sec.gov"
+  },
+  {
    "id": "c_4df24e3ce4c7",
    "title": "Techstars's new CEO on the state of the famed accelerator",
    "url": "https://techcrunch.com/2019/11/27/techstarss-new-ceo-on-the-state-of-the-famed-accelerator-and-whats-next-for-2020",
@@ -3025,6 +3145,22 @@
    "medium": "company",
    "date": "2019-07-01",
    "about": "Bencsik and Chuluun, Small Business Economics, link.springer.com"
+  },
+  {
+   "id": "c_9497a19f5f14",
+   "title": "The Problem with Aggregation Theory, Demand at Scale, Supplier Power and Value",
+   "url": "https://stratechery.com/2019/the-problem-with-aggregation-theory-demand-at-scale-supplier-power-and-value/",
+   "medium": "newsletter",
+   "date": "2019-05-23",
+   "about": "Stratechery, stratechery.com"
+  },
+  {
+   "id": "c_74001c85b872",
+   "title": "The problem with Ben Thompson's 'aggregation theory'",
+   "url": "https://lt3000.blogspot.com/2019/05/the-problem-with-ben-thompsons.html",
+   "medium": "blog",
+   "date": "2019-05-20",
+   "about": "The LT3000 Blog, lt3000.blogspot.com"
   },
   {
    "id": "c_98468e0fcaec",
@@ -3139,6 +3275,14 @@
    "about": "US Census Bureau, www2.census.gov"
   },
   {
+   "id": "c_b82637630545",
+   "title": "A better future for news",
+   "url": "https://on.substack.com/p/a-better-future-for-news",
+   "medium": "company",
+   "date": "2017",
+   "about": "Substack, on.substack.com"
+  },
+  {
    "id": "c_ab0df81cc90a",
    "title": "National survey of license plate reader use",
    "url": "https://cebcp.org/wp-content/lpr/LPR-National-Survey-Report-2016.pdf",
@@ -3185,6 +3329,14 @@
    "medium": "blog",
    "date": "2015-10",
    "about": "Paul Graham, paulgraham.com"
+  },
+  {
+   "id": "c_722e72080ecd",
+   "title": "Aggregation Theory",
+   "url": "https://stratechery.com/2015/aggregation-theory/",
+   "medium": "newsletter",
+   "date": "2015-07-21",
+   "about": "Stratechery, stratechery.com"
   },
   {
    "id": "c_4c800cca5d39",
@@ -3889,6 +4041,14 @@
    "medium": "company",
    "date": null,
    "about": "DORA, Google Cloud, dora.dev"
+  },
+  {
+   "id": "c_484c3f2a73c9",
+   "title": "About",
+   "url": "https://stratechery.com/about/",
+   "medium": "company",
+   "date": "",
+   "about": "Stratechery, stratechery.com"
   },
   {
    "id": "c_448057150a60",

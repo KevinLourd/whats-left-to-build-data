@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 13,
+ "count": 14,
  "articles": [
   {
    "slug": "why-start-a-company-now",
@@ -130,6 +130,16 @@
    "hero": {
     "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/all-revenue-is-not-created-equal-7d6a7850feab051c.jpg",
     "alt": "Bar chart: the price of one Uber share went from 7 cents in 2011, when Bill Gurley's firm bought, to $48.77 in 2015 and $45 in 2019."
+   }
+  },
+  {
+   "slug": "aggregation-theory",
+   "title": "Aggregation Theory: why five companies take most of the world's advertising",
+   "summary": "Five companies sell 58% of the world's advertising, and for the first time no traditional media company is in the top ten. In 2015 Ben Thompson had explained why: online, the money goes to whoever holds the customers.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/aggregation-theory-f7c3916ab2b68301.jpg",
+    "alt": "Bar chart: advertising sold by Google rose from $95.6 billion in 2017 to $294.7 billion in 2025."
    }
   }
  ]

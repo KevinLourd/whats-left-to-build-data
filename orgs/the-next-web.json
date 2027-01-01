@@ -11,7 +11,7 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 3,
+   "count": 4,
    "contents": [
     {
      "id": "c_8adff982e780",
@@ -19,6 +19,13 @@
      "url": "https://thenextweb.com/news/openai-cash-burn-45-billion-2026-the-information",
      "medium": "press",
      "date": "2026-12-02"
+    },
+    {
+     "id": "c_52ce922fa575",
+     "title": "Meta is about to overtake Google as the world's biggest advertising company",
+     "url": "https://thenextweb.com/news/meta-surpass-google-digital-ad-revenue-emarketer-2026",
+     "medium": "press",
+     "date": "2026-05-28"
     },
     {
      "id": "c_26517607ed44",

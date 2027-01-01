@@ -1,0 +1,28 @@
+{
+ "id": "c_27fba4013d80",
+ "title": "Apps, Agents, and Aggregation",
+ "url": "https://stratechery.com/2026/apps-agents-and-aggregation/",
+ "medium": "newsletter",
+ "date": "2026-09-28",
+ "host": "stratechery.com",
+ "mediumName": "Newsletter",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_stratechery",
+   "slug": "stratechery",
+   "name": "Stratechery"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "aggregation-theory"
+ ]
+}

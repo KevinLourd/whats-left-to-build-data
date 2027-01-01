@@ -11,14 +11,63 @@
   {
    "medium": "newsletter",
    "mediumName": "Newsletter",
-   "count": 1,
+   "count": 6,
    "contents": [
+    {
+     "id": "c_27fba4013d80",
+     "title": "Apps, Agents, and Aggregation",
+     "url": "https://stratechery.com/2026/apps-agents-and-aggregation/",
+     "medium": "newsletter",
+     "date": "2026-09-28"
+    },
     {
      "id": "c_c910c08e6576",
      "title": "Who's Afraid of Chinese Models?",
      "url": "https://stratechery.com/2026/whos-afraid-of-chinese-models/",
      "medium": "newsletter",
      "date": "2026"
+    },
+    {
+     "id": "c_4e9ca2aa4b6f",
+     "title": "Mythos, Muse, and the Opportunity Cost of Compute",
+     "url": "https://stratechery.com/2026/mythos-muse-and-the-opportunity-cost-of-compute/",
+     "medium": "newsletter",
+     "date": "2026"
+    },
+    {
+     "id": "c_ae3c237a504f",
+     "title": "Is the Internet Different?",
+     "url": "https://stratechery.com/2020/is-the-internet-different/",
+     "medium": "newsletter",
+     "date": "2020"
+    },
+    {
+     "id": "c_9497a19f5f14",
+     "title": "The Problem with Aggregation Theory, Demand at Scale, Supplier Power and Value",
+     "url": "https://stratechery.com/2019/the-problem-with-aggregation-theory-demand-at-scale-supplier-power-and-value/",
+     "medium": "newsletter",
+     "date": "2019-05-23"
+    },
+    {
+     "id": "c_722e72080ecd",
+     "title": "Aggregation Theory",
+     "url": "https://stratechery.com/2015/aggregation-theory/",
+     "medium": "newsletter",
+     "date": "2015-07-21"
+    }
+   ]
+  },
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_484c3f2a73c9",
+     "title": "About",
+     "url": "https://stratechery.com/about/",
+     "medium": "company",
+     "date": ""
     }
    ]
   }

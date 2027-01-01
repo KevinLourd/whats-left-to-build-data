@@ -1,0 +1,28 @@
+{
+ "id": "c_ae3c237a504f",
+ "title": "Is the Internet Different?",
+ "url": "https://stratechery.com/2020/is-the-internet-different/",
+ "medium": "newsletter",
+ "date": "2020",
+ "host": "stratechery.com",
+ "mediumName": "Newsletter",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_stratechery",
+   "slug": "stratechery",
+   "name": "Stratechery"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "aggregation-theory"
+ ]
+}

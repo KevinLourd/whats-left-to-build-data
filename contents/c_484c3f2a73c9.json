@@ -1,0 +1,28 @@
+{
+ "id": "c_484c3f2a73c9",
+ "title": "About",
+ "url": "https://stratechery.com/about/",
+ "medium": "company",
+ "date": "",
+ "host": "stratechery.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_stratechery",
+   "slug": "stratechery",
+   "name": "Stratechery"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "aggregation-theory"
+ ]
+}
