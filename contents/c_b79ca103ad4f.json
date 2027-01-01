@@ -1,0 +1,28 @@
+{
+ "id": "c_b79ca103ad4f",
+ "title": "One of the fastest-growing jobs in Silicon Valley",
+ "url": "https://fortune.com/2026/09/03/forward-deployed-engineers-fast-growing-six-figure-silicon-valley-job-integrate-ai-with-customers-tech-careers-palantir/",
+ "medium": "press",
+ "date": "2026-09-03",
+ "host": "fortune.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_fortune",
+   "slug": "fortune",
+   "name": "Fortune"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-do-things-that-dont-scale"
+ ]
+}

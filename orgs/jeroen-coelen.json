@@ -1,0 +1,26 @@
+{
+ "id": "o_jeroen-coelen",
+ "slug": "jeroen-coelen",
+ "name": "Jeroen Coelen",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_1f3e38be3b5e",
+     "title": "What can go wrong with 'Do things that don't scale'?",
+     "url": "https://iwantproductmarketfit.substack.com/p/what-can-go-wrong-with-do-things",
+     "medium": "substack",
+     "date": "2024-10-09"
+    }
+   ]
+  }
+ ]
+}

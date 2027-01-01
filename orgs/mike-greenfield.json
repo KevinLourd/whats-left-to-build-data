@@ -1,0 +1,26 @@
+{
+ "id": "o_mike-greenfield",
+ "slug": "mike-greenfield",
+ "name": "Mike Greenfield",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "substack",
+   "mediumName": "Substack",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_29df8e48da83",
+     "title": "Scale and Silicon Valley",
+     "url": "https://mikegreenfield.substack.com/p/scale-and-silicon-valley",
+     "medium": "substack",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

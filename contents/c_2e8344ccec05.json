@@ -1,0 +1,28 @@
+{
+ "id": "c_2e8344ccec05",
+ "title": "The Airbnbs",
+ "url": "http://www.paulgraham.com/airbnbs.html",
+ "medium": "blog",
+ "date": "2020-12",
+ "host": "paulgraham.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_paul-graham",
+   "slug": "paul-graham",
+   "name": "Paul Graham"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-do-things-that-dont-scale"
+ ]
+}

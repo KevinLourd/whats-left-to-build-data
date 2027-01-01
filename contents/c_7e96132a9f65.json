@@ -1,0 +1,28 @@
+{
+ "id": "c_7e96132a9f65",
+ "title": "How popular is ChatGPT? Part 2",
+ "url": "https://aiimpacts.org/how-popular-is-chatgpt-part-2-slower-growth-than-pokemon-go/",
+ "medium": "blog",
+ "date": "2023-03-03",
+ "host": "aiimpacts.org",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_ai-impacts",
+   "slug": "ai-impacts",
+   "name": "AI Impacts"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-do-things-that-dont-scale"
+ ]
+}

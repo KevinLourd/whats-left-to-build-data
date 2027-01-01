@@ -11,8 +11,15 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 5,
+   "count": 6,
    "contents": [
+    {
+     "id": "c_b79ca103ad4f",
+     "title": "One of the fastest-growing jobs in Silicon Valley",
+     "url": "https://fortune.com/2026/09/03/forward-deployed-engineers-fast-growing-six-figure-silicon-valley-job-integrate-ai-with-customers-tech-careers-palantir/",
+     "medium": "press",
+     "date": "2026-09-03"
+    },
     {
      "id": "c_c7000f1cf7e9",
      "title": "Flock, the $8 billion startup",

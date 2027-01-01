@@ -11,7 +11,7 @@
   {
    "medium": "blog",
    "mediumName": "Blog",
-   "count": 9,
+   "count": 11,
    "contents": [
     {
      "id": "c_278ac10fa14b",
@@ -28,11 +28,25 @@
      "date": "2021-02"
     },
     {
+     "id": "c_2e8344ccec05",
+     "title": "The Airbnbs",
+     "url": "http://www.paulgraham.com/airbnbs.html",
+     "medium": "blog",
+     "date": "2020-12"
+    },
+    {
      "id": "c_4f26a35c59f2",
      "title": "Default Alive or Default Dead?",
      "url": "http://www.paulgraham.com/aord.html",
      "medium": "blog",
      "date": "2015-10"
+    },
+    {
+     "id": "c_611bea2a59c4",
+     "title": "Do Things that Don't Scale",
+     "url": "http://www.paulgraham.com/ds.html",
+     "medium": "blog",
+     "date": "2013-07"
     },
     {
      "id": "c_5fcc791faa4d",

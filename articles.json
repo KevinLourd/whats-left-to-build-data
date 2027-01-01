@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 12,
+ "count": 13,
  "articles": [
   {
    "slug": "why-start-a-company-now",
@@ -100,6 +100,16 @@
    "hero": {
     "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/pg-how-to-get-startup-ideas-caf38510761b06ca.jpg",
     "alt": "Two bars: people who first made the product for themselves started 10.7% of all American firms alive after five years, and 46.6% of the innovative ones."
+   }
+  },
+  {
+   "slug": "pg-do-things-that-dont-scale",
+   "title": "Do Things that Don't Scale: the camera that got Airbnb going",
+   "summary": "Airbnb takes $44 of every $100 the world spends on short home rentals. It began with a rented camera and a few visits. Paul Graham's essay of 2013 tells founders to win their first customers by hand, and leaves out when to stop.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/pg-do-things-that-dont-scale-923289f5b76b4125.jpg",
+    "alt": "Three bars show Airbnb's fees in the first three weeks of February 2009: $460, then $897, then $1428."
    }
   },
   {

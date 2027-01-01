@@ -1,0 +1,26 @@
+{
+ "id": "o_skift",
+ "slug": "skift",
+ "name": "Skift",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_4b354befe086",
+     "title": "Short-Term Rentals: Airbnb's Dominance and Booking's Gains in 1 Chart",
+     "url": "https://skift.com/2025/03/14/short-term-rentals-airbnbs-dominance-and-bookings-gains-in-1-chart/",
+     "medium": "press",
+     "date": "2025-03-14"
+    }
+   ]
+  }
+ ]
+}

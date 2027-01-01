@@ -23,6 +23,7 @@
  "facts": [],
  "maps": [],
  "articles": [
+  "pg-do-things-that-dont-scale",
   "pg-how-to-get-startup-ideas"
  ]
 }

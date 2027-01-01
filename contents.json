@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 496,
+ "count": 507,
  "contents": [
   {
    "id": "c_7fcc8526ef74",
@@ -435,6 +435,14 @@
    "about": "Atlassian, sec.gov"
   },
   {
+   "id": "c_a7a0127a6ae6",
+   "title": "Airbnb Q3 2026 financial results",
+   "url": "https://news.airbnb.com/airbnb-q3-2026-financial-results",
+   "medium": "company",
+   "date": "2026-11-05",
+   "about": "Airbnb, news.airbnb.com"
+  },
+  {
    "id": "c_75edc5986cf1",
    "title": "Snapchat ended Q3 2026 with 495 million daily active users",
    "url": "https://musically.com/2026/11/05/snapchat-ended-q3-2026-with-495-million-daily-active-users/",
@@ -737,6 +745,14 @@
    "medium": "company",
    "date": "2026-09-03",
    "about": "Andreessen Horowitz, a16z.com"
+  },
+  {
+   "id": "c_b79ca103ad4f",
+   "title": "One of the fastest-growing jobs in Silicon Valley",
+   "url": "https://fortune.com/2026/09/03/forward-deployed-engineers-fast-growing-six-figure-silicon-valley-job-integrate-ai-with-customers-tech-careers-palantir/",
+   "medium": "press",
+   "date": "2026-09-03",
+   "about": "Fortune, fortune.com"
   },
   {
    "id": "c_4bff9357fa92",
@@ -1915,6 +1931,14 @@
    "about": "Des Traynor, shows.acast.com"
   },
   {
+   "id": "c_eef5c58fe503",
+   "title": "Pebble founder says his new company is 'not a startup'",
+   "url": "https://techcrunch.com/2026/01/12/pebble-founder-says-his-new-company-is-not-a-startup",
+   "medium": "press",
+   "date": "2026-01-12",
+   "about": "TechCrunch, techcrunch.com"
+  },
+  {
    "id": "c_6cf155c81972",
    "title": "‘Machine looms have arrived’: Zoho’s Sridhar Vembu on AI transforming software development",
    "url": "https://www.businesstoday.in/technology/news/story/machine-looms-have-arrived-zohos-sridhar-vembu-on-ai-transforming-software-development-510054-2026-01-08",
@@ -2347,6 +2371,14 @@
    "about": "Janelle Teng Wade, nextbigteng.substack.com"
   },
   {
+   "id": "c_4b354befe086",
+   "title": "Short-Term Rentals: Airbnb's Dominance and Booking's Gains in 1 Chart",
+   "url": "https://skift.com/2025/03/14/short-term-rentals-airbnbs-dominance-and-bookings-gains-in-1-chart/",
+   "medium": "press",
+   "date": "2025-03-14",
+   "about": "Skift, skift.com"
+  },
+  {
    "id": "c_b480474f9476",
    "title": "Those shutting down Salesforce and Workday rumors from Klarna...no, we didn't replace SaaS with an LLM, admits CEO Sebastian Siemiatkowski",
    "url": "https://www.diginomica.com/those-shutting-down-salesforce-and-workday-rumors-klarna-no-we-didnt-replace-saas-llm-admits-ceo",
@@ -2449,6 +2481,14 @@
    "medium": "press",
    "date": "2024-10-29",
    "about": "Techstars, techstars.com"
+  },
+  {
+   "id": "c_1f3e38be3b5e",
+   "title": "What can go wrong with 'Do things that don't scale'?",
+   "url": "https://iwantproductmarketfit.substack.com/p/what-can-go-wrong-with-do-things",
+   "medium": "substack",
+   "date": "2024-10-09",
+   "about": "Jeroen Coelen, iwantproductmarketfit.substack.com"
   },
   {
    "id": "c_71abebfdde58",
@@ -2563,6 +2603,14 @@
    "about": "Founders' Co-op, founderscoop.com"
   },
   {
+   "id": "c_2c0c01aa116b",
+   "title": "Verpakkingsvrije supermarkt Pieter Pot failliet verklaard",
+   "url": "https://nos.nl/l/2501547",
+   "medium": "press",
+   "date": "2023-12-14",
+   "about": "NOS, nos.nl"
+  },
+  {
    "id": "c_4626c9249bea",
    "title": "Teens, Social Media and Technology 2023",
    "url": "https://www.pewresearch.org/internet/2023/12/11/teens-social-media-and-technology-2023/",
@@ -2633,6 +2681,14 @@
    "medium": "substack",
    "date": "2023-03-04",
    "about": "Marc Andreessen, pmarca.substack.com"
+  },
+  {
+   "id": "c_7e96132a9f65",
+   "title": "How popular is ChatGPT? Part 2",
+   "url": "https://aiimpacts.org/how-popular-is-chatgpt-part-2-slower-growth-than-pokemon-go/",
+   "medium": "blog",
+   "date": "2023-03-03",
+   "about": "AI Impacts, aiimpacts.org"
   },
   {
    "id": "c_6bb97e7a8e1c",
@@ -2833,6 +2889,14 @@
    "medium": "company",
    "date": "2020-12",
    "about": "Techstars, web.archive.org"
+  },
+  {
+   "id": "c_2e8344ccec05",
+   "title": "The Airbnbs",
+   "url": "http://www.paulgraham.com/airbnbs.html",
+   "medium": "blog",
+   "date": "2020-12",
+   "about": "Paul Graham, paulgraham.com"
   },
   {
    "id": "c_02b5da5dedf3",
@@ -3187,6 +3251,14 @@
    "about": "Y Combinator, ycombinator.com"
   },
   {
+   "id": "c_611bea2a59c4",
+   "title": "Do Things that Don't Scale",
+   "url": "http://www.paulgraham.com/ds.html",
+   "medium": "blog",
+   "date": "2013-07",
+   "about": "Paul Graham, paulgraham.com"
+  },
+  {
    "id": "c_dd9a9a01f3e7",
    "title": "Quarterly Retail E-commerce Sales, 4th quarter 2012",
    "url": "https://www2.census.gov/retail/releases/historical/ecomm/12q4.pdf",
@@ -3305,6 +3377,14 @@
    "medium": "official",
    "date": "2011-05",
    "about": "Youku.com, filed with the SEC, sec.gov"
+  },
+  {
+   "id": "c_052285464814",
+   "title": "SurveyMonkey Acquires Wufoo",
+   "url": "https://www.wufoo.com/blog/wufoo-surveymonkey-acquisition/",
+   "medium": "company",
+   "date": "2011-04-25",
+   "about": "Wufoo, wufoo.com"
   },
   {
    "id": "c_9f6da1808e9a",
@@ -3865,6 +3945,14 @@
    "medium": "company",
    "date": null,
    "about": "Conductor, conductor.build"
+  },
+  {
+   "id": "c_29df8e48da83",
+   "title": "Scale and Silicon Valley",
+   "url": "https://mikegreenfield.substack.com/p/scale-and-silicon-valley",
+   "medium": "substack",
+   "date": null,
+   "about": "Mike Greenfield, mikegreenfield.substack.com"
   },
   {
    "id": "c_292d34dc2778",

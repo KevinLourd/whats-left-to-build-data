@@ -1,0 +1,26 @@
+{
+ "id": "o_wufoo",
+ "slug": "wufoo",
+ "name": "Wufoo",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_052285464814",
+     "title": "SurveyMonkey Acquires Wufoo",
+     "url": "https://www.wufoo.com/blog/wufoo-surveymonkey-acquisition/",
+     "medium": "company",
+     "date": "2011-04-25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "c_2c0c01aa116b",
+ "title": "Verpakkingsvrije supermarkt Pieter Pot failliet verklaard",
+ "url": "https://nos.nl/l/2501547",
+ "medium": "press",
+ "date": "2023-12-14",
+ "host": "nos.nl",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_nos",
+   "slug": "nos",
+   "name": "NOS"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-do-things-that-dont-scale"
+ ]
+}

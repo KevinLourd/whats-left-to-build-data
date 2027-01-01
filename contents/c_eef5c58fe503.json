@@ -1,0 +1,28 @@
+{
+ "id": "c_eef5c58fe503",
+ "title": "Pebble founder says his new company is 'not a startup'",
+ "url": "https://techcrunch.com/2026/01/12/pebble-founder-says-his-new-company-is-not-a-startup",
+ "medium": "press",
+ "date": "2026-01-12",
+ "host": "techcrunch.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_techcrunch",
+   "slug": "techcrunch",
+   "name": "TechCrunch"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-do-things-that-dont-scale"
+ ]
+}

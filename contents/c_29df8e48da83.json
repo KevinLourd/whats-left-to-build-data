@@ -1,0 +1,28 @@
+{
+ "id": "c_29df8e48da83",
+ "title": "Scale and Silicon Valley",
+ "url": "https://mikegreenfield.substack.com/p/scale-and-silicon-valley",
+ "medium": "substack",
+ "date": null,
+ "host": "mikegreenfield.substack.com",
+ "mediumName": "Substack",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_mike-greenfield",
+   "slug": "mike-greenfield",
+   "name": "Mike Greenfield"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-do-things-that-dont-scale"
+ ]
+}

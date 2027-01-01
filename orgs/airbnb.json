@@ -1,0 +1,26 @@
+{
+ "id": "o_airbnb",
+ "slug": "airbnb",
+ "name": "Airbnb",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_a7a0127a6ae6",
+     "title": "Airbnb Q3 2026 financial results",
+     "url": "https://news.airbnb.com/airbnb-q3-2026-financial-results",
+     "medium": "company",
+     "date": "2026-11-05"
+    }
+   ]
+  }
+ ]
+}

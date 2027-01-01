@@ -1,0 +1,28 @@
+{
+ "id": "c_052285464814",
+ "title": "SurveyMonkey Acquires Wufoo",
+ "url": "https://www.wufoo.com/blog/wufoo-surveymonkey-acquisition/",
+ "medium": "company",
+ "date": "2011-04-25",
+ "host": "wufoo.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_wufoo",
+   "slug": "wufoo",
+   "name": "Wufoo"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-do-things-that-dont-scale"
+ ]
+}
