@@ -1,0 +1,28 @@
+{
+ "id": "c_c9ecabaf31e0",
+ "title": "Is Software Losing Its Head?",
+ "url": "https://a16z.com/is-software-losing-its-head/",
+ "medium": "company",
+ "date": "2026-05-13",
+ "host": "a16z.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_andreessen-horowitz",
+   "slug": "andreessen-horowitz",
+   "name": "Andreessen Horowitz"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "what-happens-to-saas"
+ ]
+}

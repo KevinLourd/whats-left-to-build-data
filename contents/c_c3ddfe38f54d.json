@@ -1,0 +1,28 @@
+{
+ "id": "c_c3ddfe38f54d",
+ "title": "The Incumbents Are Coming",
+ "url": "https://a16z.com/the-incumbents-are-coming/",
+ "medium": "company",
+ "date": "2026-09-03",
+ "host": "a16z.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_andreessen-horowitz",
+   "slug": "andreessen-horowitz",
+   "name": "Andreessen Horowitz"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "what-happens-to-saas"
+ ]
+}

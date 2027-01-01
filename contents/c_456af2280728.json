@@ -1,0 +1,28 @@
+{
+ "id": "c_456af2280728",
+ "title": "ServiceNow Q3 2026 earnings summary",
+ "url": "https://www.tradingkey.com/news/transcripts/262249602-tradingkey",
+ "medium": "press",
+ "date": "2026-10",
+ "host": "tradingkey.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_tradingkey",
+   "slug": "tradingkey",
+   "name": "TradingKey"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "what-happens-to-saas"
+ ]
+}

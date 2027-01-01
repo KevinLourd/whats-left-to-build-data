@@ -1,0 +1,40 @@
+{
+ "id": "o_saastr",
+ "slug": "saastr",
+ "name": "SaaStr",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_f1425e433688",
+     "title": "Gartner Sees Software Growing 14.6% to $1.68 Trillion in 2027",
+     "url": "https://saastr.com/gartner-sees-software-growing-14-6-to-1-68-trillion-in-2027-models-at-117-ai-app-platforms-at-39-and-price-increases-doing-a-lot-of-the-work",
+     "medium": "blog",
+     "date": "2026-10"
+    }
+   ]
+  },
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_eaed4872e874",
+     "title": "What folks are really vibe coding today",
+     "url": "https://www.saastr.com/what-folks-are-really-vibe-coding-today-its-not-building-their-own-salesforce",
+     "medium": "company",
+     "date": "2026-02"
+    }
+   ]
+  }
+ ]
+}

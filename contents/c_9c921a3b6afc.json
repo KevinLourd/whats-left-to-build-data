@@ -1,0 +1,28 @@
+{
+ "id": "c_9c921a3b6afc",
+ "title": "How Agents Will Work with Salesforce, and What It Will Cost",
+ "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+ "medium": "company",
+ "date": "2026-12-02",
+ "host": "salesforce.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_salesforce",
+   "slug": "salesforce",
+   "name": "Salesforce"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "what-happens-to-saas"
+ ]
+}

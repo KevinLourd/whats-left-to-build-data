@@ -1,0 +1,26 @@
+{
+ "id": "o_microsoft",
+ "slug": "microsoft",
+ "name": "Microsoft",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_c59aec788266",
+     "title": "Fiscal 2026 third quarter call",
+     "url": "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q3",
+     "medium": "company",
+     "date": "2026-04-29"
+    }
+   ]
+  }
+ ]
+}

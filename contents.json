@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 282,
+ "count": 307,
  "contents": [
   {
    "id": "c_eb3bbaf1174c",
@@ -9,6 +9,22 @@
    "medium": "company",
    "date": "2026-12-29",
    "about": "Anthropic, claude.com"
+  },
+  {
+   "id": "c_994a52cfd22a",
+   "title": "Stock comparison, year to date",
+   "url": "https://stockanalysis.com/stocks/compare/crm-vs-now-vs-hubs-vs-adbe/",
+   "medium": "company",
+   "date": "2026-12-29",
+   "about": "Stock Analysis, stockanalysis.com"
+  },
+  {
+   "id": "c_9656794100b5",
+   "title": "Stock comparison, year to date",
+   "url": "https://stockanalysis.com/stocks/compare/wday-vs-veev-vs-snow-vs-igv/",
+   "medium": "company",
+   "date": "2026-12-29",
+   "about": "Stock Analysis, stockanalysis.com"
   },
   {
    "id": "c_95c59cd446a3",
@@ -51,6 +67,14 @@
    "about": "goLance, golance.com"
   },
   {
+   "id": "c_e500ffb04f2e",
+   "title": "AI agents killed the software seat’s dominance",
+   "url": "https://fortune.com/2026/12/27/ai-agents-software-seat-pricing-outcome-resolved-definition/",
+   "medium": "company",
+   "date": "2026-12-27",
+   "about": "Fortune, fortune.com"
+  },
+  {
    "id": "c_4d6465fcf69d",
    "title": "How Y Combinator Reinvented Itself for AI",
    "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
@@ -65,6 +89,14 @@
    "medium": "official",
    "date": "2026-12-18",
    "about": "INSEE, insee.fr"
+  },
+  {
+   "id": "c_e0e477e0c7ae",
+   "title": "Is AI coming for your software business?",
+   "url": "https://www.simon-kucher.com/en/insights/ai-coming-your-software-business",
+   "medium": "company",
+   "date": "2026-12-17",
+   "about": "Simon-Kucher, simon-kucher.com"
   },
   {
    "id": "c_e7ba39a08203",
@@ -107,6 +139,14 @@
    "about": "U.S. Census Bureau, census.gov"
   },
   {
+   "id": "c_7fa08b233bd9",
+   "title": "Health insurer Curative spends more on OpenAI and Anthropic than it saves",
+   "url": "https://venturebeat.com/ai/health-insurer-curative-spends-more-than-twice-as-much-on-anthropic-and-openai-as-it-expects-to-save-by-dropping-software-like-salesforce-and-says-its-growing-with-fewer-hires",
+   "medium": "company",
+   "date": "2026-12-11",
+   "about": "VentureBeat, venturebeat.com"
+  },
+  {
    "id": "c_ad6098727d09",
    "title": "Flock cuts staff, promises stronger safeguards",
    "url": "https://www.carscoops.com/2341582/flock-cut-staff-stronger-safeguards/",
@@ -129,6 +169,14 @@
    "medium": "podcast",
    "date": "2026-12-04",
    "about": "Jason Fried, every.to"
+  },
+  {
+   "id": "c_9c921a3b6afc",
+   "title": "How Agents Will Work with Salesforce, and What It Will Cost",
+   "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+   "medium": "company",
+   "date": "2026-12-02",
+   "about": "Salesforce, salesforce.com"
   },
   {
    "id": "c_153ada009ebf",
@@ -195,12 +243,36 @@
    "about": "Pew Research Center, pewresearch.org"
   },
   {
+   "id": "c_46ea8270d80b",
+   "title": "Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000054/team-20260930.htm",
+   "medium": "company",
+   "date": "2026-11-06",
+   "about": "Atlassian, sec.gov"
+  },
+  {
    "id": "c_460c1ec62c14",
    "title": "Incorporated companies in the UK: July to September 2026",
    "url": "https://www.gov.uk/government/statistics/incorporated-companies-in-the-uk-july-to-september-2026/incorporated-companies-in-the-uk-july-to-september-2026",
    "medium": "official",
    "date": "2026-10-29",
    "about": "Companies House, gov.uk"
+  },
+  {
+   "id": "c_c6547d6d9039",
+   "title": "Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000096/now-20260930.htm",
+   "medium": "company",
+   "date": "2026-10-28",
+   "about": "ServiceNow, sec.gov"
+  },
+  {
+   "id": "c_aa3395921e5f",
+   "title": "Third quarter 2026 results",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000092/erq3fy26.htm",
+   "medium": "company",
+   "date": "2026-10-28",
+   "about": "ServiceNow, sec.gov"
   },
   {
    "id": "c_b6897e945c44",
@@ -243,6 +315,14 @@
    "about": "Geoffrey Huntley, ghuntley.com"
   },
   {
+   "id": "c_f1425e433688",
+   "title": "Gartner Sees Software Growing 14.6% to $1.68 Trillion in 2027",
+   "url": "https://saastr.com/gartner-sees-software-growing-14-6-to-1-68-trillion-in-2027-models-at-117-ai-app-platforms-at-39-and-price-increases-doing-a-lot-of-the-work",
+   "medium": "blog",
+   "date": "2026-10",
+   "about": "SaaStr, saastr.com"
+  },
+  {
    "id": "c_b088940f7207",
    "title": "Ben Horowitz compares AI neocloud risks with LoudCloud's bandwidth bet",
    "url": "https://digg.com/tech/xbz9imce",
@@ -257,6 +337,14 @@
    "medium": "report",
    "date": "2026-10",
    "about": "Electronic Frontier Foundation, eff.org"
+  },
+  {
+   "id": "c_456af2280728",
+   "title": "ServiceNow Q3 2026 earnings summary",
+   "url": "https://www.tradingkey.com/news/transcripts/262249602-tradingkey",
+   "medium": "press",
+   "date": "2026-10",
+   "about": "TradingKey, tradingkey.com"
   },
   {
    "id": "c_1eefd2933f36",
@@ -313,6 +401,14 @@
    "medium": "blog",
    "date": "2026-09-08",
    "about": "Julien Danjou, julien.danjou.info"
+  },
+  {
+   "id": "c_c3ddfe38f54d",
+   "title": "The Incumbents Are Coming",
+   "url": "https://a16z.com/the-incumbents-are-coming/",
+   "medium": "company",
+   "date": "2026-09-03",
+   "about": "Andreessen Horowitz, a16z.com"
   },
   {
    "id": "c_4bff9357fa92",
@@ -427,12 +523,28 @@
    "about": "Julien Danjou, julien.danjou.info"
   },
   {
+   "id": "c_20308e7631ea",
+   "title": "What you can't vibe code",
+   "url": "https://www.ybrikman.com/blog/2026/08/01/what-you-cant-vibe-code/",
+   "medium": "company",
+   "date": "2026-08-01",
+   "about": "Yevgeniy Brikman, ybrikman.com"
+  },
+  {
    "id": "c_9737277308d9",
    "title": "Australia Can’t Compete With The US And China On AI",
    "url": "https://www.forbes.com.au/news/innovation/australia-wont-win-the-ai-arms-race-we-dont-need-to/",
    "medium": "press",
    "date": "2026-07-27",
    "about": "Daniel Petre, forbes.com.au"
+  },
+  {
+   "id": "c_e1e5d5f5688f",
+   "title": "U.S. small businesses trigger Salesforce unsubscription wave",
+   "url": "https://eu.36kr.com/en/p/3907431491736964",
+   "medium": "company",
+   "date": "2026-07-23",
+   "about": "36Kr, from The Information, eu.36kr.com"
   },
   {
    "id": "c_1e85cad98ac5",
@@ -449,6 +561,14 @@
    "medium": "blog",
    "date": "2026-07-22",
    "about": "Sean Blanchfield, seanblanchfield.com"
+  },
+  {
+   "id": "c_5ef898ddc362",
+   "title": "Curative CEO canceled a $600,000 Salesforce contract",
+   "url": "https://startupfortune.com/curative-ceo-canceled-a-600000-salesforce-contract-after-vibecoding-a-replacement-crm-in-two-months/",
+   "medium": "company",
+   "date": "2026-07-22",
+   "about": "Startup Fortune, startupfortune.com"
   },
   {
    "id": "c_1a64a6bc9a22",
@@ -571,6 +691,14 @@
    "about": "Lotti Siniscalco, emcap.substack.com"
   },
   {
+   "id": "c_a629c47cf22e",
+   "title": "Salesforce Ranked #1 CRM Provider for 13th Consecutive Year",
+   "url": "https://www.salesforce.com/news/stories/idc-crm-market-share-ranking-2026/",
+   "medium": "company",
+   "date": "2026-06-04",
+   "about": "Salesforce, salesforce.com"
+  },
+  {
    "id": "c_a53418edcd90",
    "title": "AI Doesn't Have ROI",
    "url": "https://www.wheresyoured.at/ai-doesnt-have-roi/",
@@ -667,6 +795,22 @@
    "about": "Christoph Janz, writing.pointnine.com"
   },
   {
+   "id": "c_c9ecabaf31e0",
+   "title": "Is Software Losing Its Head?",
+   "url": "https://a16z.com/is-software-losing-its-head/",
+   "medium": "company",
+   "date": "2026-05-13",
+   "about": "Andreessen Horowitz, a16z.com"
+  },
+  {
+   "id": "c_2b9b6ce60b77",
+   "title": "The state of B2B monetization in 2026",
+   "url": "https://www.growthunhinged.com/p/the-state-of-b2b-monetization-in-2026",
+   "medium": "company",
+   "date": "2026-05-13",
+   "about": "Growth Unhinged, growthunhinged.com"
+  },
+  {
    "id": "c_8fb4e2760857",
    "title": "29 Zapier + Make automations replaced in four weeks",
    "url": "https://dev.to/michelfaure/29-zapier-make-automations-replaced-in-four-weeks-2nj",
@@ -689,6 +833,14 @@
    "medium": "substack",
    "date": "2026-05-01",
    "about": "The GTM Newsletter, thegtmnewsletter.substack.com"
+  },
+  {
+   "id": "c_c59aec788266",
+   "title": "Fiscal 2026 third quarter call",
+   "url": "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q3",
+   "medium": "company",
+   "date": "2026-04-29",
+   "about": "Microsoft, microsoft.com"
   },
   {
    "id": "c_ad9687240d18",
@@ -883,6 +1035,14 @@
    "about": "Melissa Kwan, melissakwan.com"
   },
   {
+   "id": "c_807c00528eca",
+   "title": "Salesforce income statement, same annual report",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/R5.htm",
+   "medium": "official",
+   "date": "2026-03-02",
+   "about": "Salesforce, sec.gov"
+  },
+  {
    "id": "c_6feea1cf4d68",
    "title": "Taking stock of the SaaSpocalypse",
    "url": "https://foundationcapital.com/taking-stock-of-the-saaspocalypse/",
@@ -1009,6 +1169,14 @@
    "medium": "press",
    "date": "2026-02-04",
    "about": "Sridhar Vembu, businesstoday.in"
+  },
+  {
+   "id": "c_eaed4872e874",
+   "title": "What folks are really vibe coding today",
+   "url": "https://www.saastr.com/what-folks-are-really-vibe-coding-today-its-not-building-their-own-salesforce",
+   "medium": "company",
+   "date": "2026-02",
+   "about": "SaaStr, saastr.com"
   },
   {
    "id": "c_8b2a7923b088",
@@ -1259,6 +1427,14 @@
    "about": "Forrester, forrester.com"
   },
   {
+   "id": "c_80ea31440b48",
+   "title": "Apps apocalypse",
+   "url": "https://cloudwars.com/ai/apps-apocalypse-bill-mcdermott-joins-satya-nadella-in-saying-ai-agents-will-crush-applications/",
+   "medium": "company",
+   "date": "2025-05-12",
+   "about": "Cloud Wars, cloudwars.com"
+  },
+  {
    "id": "c_3bb5f3bd4e10",
    "title": "Humans as 'luxury goods' in the age of AI",
    "url": "https://platforms.substack.com/p/humans-as-luxury-goods-in-the-age",
@@ -1353,6 +1529,14 @@
    "medium": "official",
    "date": "2025",
    "about": "Georgia Tech Scheller College, scheller.gatech.edu"
+  },
+  {
+   "id": "c_c0a5cf0c6c47",
+   "title": "Klarna Didn't Replace Salesforce & Workday with AI",
+   "url": "https://cxtoday.com/klarna-didnt-replace-salesforce-it-replaced-them-with-alternative-saas-apps",
+   "medium": "company",
+   "date": "2024-12-11",
+   "about": "CX Today, cxtoday.com"
   },
   {
    "id": "c_557701b8073b",
@@ -1523,6 +1707,14 @@
    "about": "Kailash Nadh, nadh.in"
   },
   {
+   "id": "c_6bb97e7a8e1c",
+   "title": "Form 10-K, consolidated statements of operations, fiscal 2023",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852423000011/R5.htm",
+   "medium": "official",
+   "date": "2023-03",
+   "about": "Salesforce, sec.gov"
+  },
+  {
    "id": "c_44fe3a58766e",
    "title": "Businesses at Work 2023",
    "url": "https://www.okta.com/sites/default/files/2023-02/Businesses-at-Work-Report.pdf",
@@ -1665,6 +1857,14 @@
    "medium": "company",
    "date": "2020-03-04",
    "about": "Zoom, on Génération-NT, generation-nt.com"
+  },
+  {
+   "id": "c_152e45f11712",
+   "title": "Form 10-K, consolidated statements of operations, fiscal 2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852420000014/R4.htm",
+   "medium": "official",
+   "date": "2020-03",
+   "about": "Salesforce, sec.gov"
   },
   {
    "id": "c_4df24e3ce4c7",

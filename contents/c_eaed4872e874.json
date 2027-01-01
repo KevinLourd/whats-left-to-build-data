@@ -1,0 +1,28 @@
+{
+ "id": "c_eaed4872e874",
+ "title": "What folks are really vibe coding today",
+ "url": "https://www.saastr.com/what-folks-are-really-vibe-coding-today-its-not-building-their-own-salesforce",
+ "medium": "company",
+ "date": "2026-02",
+ "host": "saastr.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_saastr",
+   "slug": "saastr",
+   "name": "SaaStr"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "what-happens-to-saas"
+ ]
+}

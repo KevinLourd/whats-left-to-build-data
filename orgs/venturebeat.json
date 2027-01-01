@@ -1,0 +1,26 @@
+{
+ "id": "o_venturebeat",
+ "slug": "venturebeat",
+ "name": "VentureBeat",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_7fa08b233bd9",
+     "title": "Health insurer Curative spends more on OpenAI and Anthropic than it saves",
+     "url": "https://venturebeat.com/ai/health-insurer-curative-spends-more-than-twice-as-much-on-anthropic-and-openai-as-it-expects-to-save-by-dropping-software-like-salesforce-and-says-its-growing-with-fewer-hires",
+     "medium": "company",
+     "date": "2026-12-11"
+    }
+   ]
+  }
+ ]
+}

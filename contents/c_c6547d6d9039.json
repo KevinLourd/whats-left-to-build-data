@@ -1,0 +1,28 @@
+{
+ "id": "c_c6547d6d9039",
+ "title": "Form 10-Q",
+ "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000096/now-20260930.htm",
+ "medium": "company",
+ "date": "2026-10-28",
+ "host": "sec.gov",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_servicenow",
+   "slug": "servicenow",
+   "name": "ServiceNow"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "what-happens-to-saas"
+ ]
+}

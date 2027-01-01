@@ -1,0 +1,28 @@
+{
+ "id": "c_aa3395921e5f",
+ "title": "Third quarter 2026 results",
+ "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000092/erq3fy26.htm",
+ "medium": "company",
+ "date": "2026-10-28",
+ "host": "sec.gov",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_servicenow",
+   "slug": "servicenow",
+   "name": "ServiceNow"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "what-happens-to-saas"
+ ]
+}

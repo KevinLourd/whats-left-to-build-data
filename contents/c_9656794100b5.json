@@ -1,0 +1,28 @@
+{
+ "id": "c_9656794100b5",
+ "title": "Stock comparison, year to date",
+ "url": "https://stockanalysis.com/stocks/compare/wday-vs-veev-vs-snow-vs-igv/",
+ "medium": "company",
+ "date": "2026-12-29",
+ "host": "stockanalysis.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_stock-analysis",
+   "slug": "stock-analysis",
+   "name": "Stock Analysis"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "what-happens-to-saas"
+ ]
+}

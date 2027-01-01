@@ -1,0 +1,28 @@
+{
+ "id": "c_c0a5cf0c6c47",
+ "title": "Klarna Didn't Replace Salesforce & Workday with AI",
+ "url": "https://cxtoday.com/klarna-didnt-replace-salesforce-it-replaced-them-with-alternative-saas-apps",
+ "medium": "company",
+ "date": "2024-12-11",
+ "host": "cxtoday.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_cx-today",
+   "slug": "cx-today",
+   "name": "CX Today"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "what-happens-to-saas"
+ ]
+}

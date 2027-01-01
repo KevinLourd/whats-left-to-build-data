@@ -1,0 +1,28 @@
+{
+ "id": "c_c59aec788266",
+ "title": "Fiscal 2026 third quarter call",
+ "url": "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q3",
+ "medium": "company",
+ "date": "2026-04-29",
+ "host": "microsoft.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_microsoft",
+   "slug": "microsoft",
+   "name": "Microsoft"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "what-happens-to-saas"
+ ]
+}

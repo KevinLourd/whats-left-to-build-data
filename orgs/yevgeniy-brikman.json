@@ -1,0 +1,26 @@
+{
+ "id": "o_yevgeniy-brikman",
+ "slug": "yevgeniy-brikman",
+ "name": "Yevgeniy Brikman",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_20308e7631ea",
+     "title": "What you can't vibe code",
+     "url": "https://www.ybrikman.com/blog/2026/08/01/what-you-cant-vibe-code/",
+     "medium": "company",
+     "date": "2026-08-01"
+    }
+   ]
+  }
+ ]
+}

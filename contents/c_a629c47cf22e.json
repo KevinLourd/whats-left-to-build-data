@@ -1,0 +1,28 @@
+{
+ "id": "c_a629c47cf22e",
+ "title": "Salesforce Ranked #1 CRM Provider for 13th Consecutive Year",
+ "url": "https://www.salesforce.com/news/stories/idc-crm-market-share-ranking-2026/",
+ "medium": "company",
+ "date": "2026-06-04",
+ "host": "salesforce.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_salesforce",
+   "slug": "salesforce",
+   "name": "Salesforce"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "what-happens-to-saas"
+ ]
+}

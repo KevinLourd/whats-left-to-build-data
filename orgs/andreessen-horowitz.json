@@ -37,6 +37,27 @@
    ]
   },
   {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_c3ddfe38f54d",
+     "title": "The Incumbents Are Coming",
+     "url": "https://a16z.com/the-incumbents-are-coming/",
+     "medium": "company",
+     "date": "2026-09-03"
+    },
+    {
+     "id": "c_c9ecabaf31e0",
+     "title": "Is Software Losing Its Head?",
+     "url": "https://a16z.com/is-software-losing-its-head/",
+     "medium": "company",
+     "date": "2026-05-13"
+    }
+   ]
+  },
+  {
    "medium": "podcast",
    "mediumName": "Podcast",
    "count": 1,

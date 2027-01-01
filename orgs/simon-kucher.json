@@ -1,0 +1,26 @@
+{
+ "id": "o_simon-kucher",
+ "slug": "simon-kucher",
+ "name": "Simon-Kucher",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_e0e477e0c7ae",
+     "title": "Is AI coming for your software business?",
+     "url": "https://www.simon-kucher.com/en/insights/ai-coming-your-software-business",
+     "medium": "company",
+     "date": "2026-12-17"
+    }
+   ]
+  }
+ ]
+}

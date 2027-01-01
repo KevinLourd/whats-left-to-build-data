@@ -9,6 +9,20 @@
  "maps": [],
  "contents": [
   {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_e500ffb04f2e",
+     "title": "AI agents killed the software seat’s dominance",
+     "url": "https://fortune.com/2026/12/27/ai-agents-software-seat-pricing-outcome-resolved-definition/",
+     "medium": "company",
+     "date": "2026-12-27"
+    }
+   ]
+  },
+  {
    "medium": "press",
    "mediumName": "Press",
    "count": 1,

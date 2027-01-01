@@ -1,0 +1,26 @@
+{
+ "id": "o_growth-unhinged",
+ "slug": "growth-unhinged",
+ "name": "Growth Unhinged",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_2b9b6ce60b77",
+     "title": "The state of B2B monetization in 2026",
+     "url": "https://www.growthunhinged.com/p/the-state-of-b2b-monetization-in-2026",
+     "medium": "company",
+     "date": "2026-05-13"
+    }
+   ]
+  }
+ ]
+}

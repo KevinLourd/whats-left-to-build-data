@@ -1,0 +1,28 @@
+{
+ "id": "c_6bb97e7a8e1c",
+ "title": "Form 10-K, consolidated statements of operations, fiscal 2023",
+ "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852423000011/R5.htm",
+ "medium": "official",
+ "date": "2023-03",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_salesforce",
+   "slug": "salesforce",
+   "name": "Salesforce"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "what-happens-to-saas"
+ ]
+}

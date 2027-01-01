@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 4,
+ "count": 5,
  "articles": [
   {
    "slug": "why-start-a-company-now",
@@ -10,6 +10,16 @@
    "hero": {
     "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/why-start-a-company-now-f3b6878f78998cc1.jpg",
     "alt": "Bar chart: out of 100 American requests to open a business, 11 became employers within a year in 2012, 8 in 2019 and 5 in 2023."
+   }
+  },
+  {
+   "slug": "what-happens-to-saas",
+   "title": "Salesforce has never sold more, and its shares lost 41% in 2026",
+   "summary": "Companies are keeping the software they rent, and some need fewer users for it now that AI agents do part of the work. Salesforce shows both sides at once. What a client with half the staff would pay, what became of four who left, and which sellers are safer.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/what-happens-to-saas-992f4e4337fab418.jpg",
+    "alt": "Bar chart: the yearly sales of Salesforce rose every year, from $10.5 billion in the year to January 2018 to $41.5 billion in the year to January 2026."
    }
   },
   {

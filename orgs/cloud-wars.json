@@ -1,0 +1,26 @@
+{
+ "id": "o_cloud-wars",
+ "slug": "cloud-wars",
+ "name": "Cloud Wars",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_80ea31440b48",
+     "title": "Apps apocalypse",
+     "url": "https://cloudwars.com/ai/apps-apocalypse-bill-mcdermott-joins-satya-nadella-in-saying-ai-agents-will-crush-applications/",
+     "medium": "company",
+     "date": "2025-05-12"
+    }
+   ]
+  }
+ ]
+}

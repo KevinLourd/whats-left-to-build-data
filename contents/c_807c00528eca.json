@@ -1,0 +1,28 @@
+{
+ "id": "c_807c00528eca",
+ "title": "Salesforce income statement, same annual report",
+ "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/R5.htm",
+ "medium": "official",
+ "date": "2026-03-02",
+ "host": "sec.gov",
+ "mediumName": "Official document",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_salesforce",
+   "slug": "salesforce",
+   "name": "Salesforce"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "what-happens-to-saas"
+ ]
+}
