@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 441,
+ "count": 466,
  "contents": [
   {
    "id": "c_eb3bbaf1174c",
@@ -91,6 +91,14 @@
    "about": "Coinpaper, coinpaper.com"
   },
   {
+   "id": "c_8326544cd274",
+   "title": "0.107.0: Introducing Conductors",
+   "url": "https://www.conductor.build/changelog/0.107.0-introducing-conductors",
+   "medium": "company",
+   "date": "2026-12-18",
+   "about": "Conductor, conductor.build"
+  },
+  {
    "id": "c_4bb5ff4347fc",
    "title": "Créations d'entreprises, novembre 2026, Informations rapides 311",
    "url": "https://www.insee.fr/fr/statistiques/9193578",
@@ -105,6 +113,14 @@
    "medium": "company",
    "date": "2026-12-17",
    "about": "Simon-Kucher, simon-kucher.com"
+  },
+  {
+   "id": "c_caaa259ca0fd",
+   "title": "Conductor isn't shutting down after all",
+   "url": "https://enjoy.dev/blog/conductor-joining-meta/",
+   "medium": "company",
+   "date": "2026-12-17",
+   "about": "Enjoy (sells a rival app), enjoy.dev"
   },
   {
    "id": "c_23c0d2b60a68",
@@ -201,6 +217,14 @@
    "medium": "company",
    "date": "2026-12-02",
    "about": "Salesforce, salesforce.com"
+  },
+  {
+   "id": "c_46ba5341204f",
+   "title": "28 Claude Code Sessions on One Mac: What Stalled",
+   "url": "https://blakecrosley.com/blog/parallel-coding-agents-one-mac-what-stalled",
+   "medium": "company",
+   "date": "2026-12-02",
+   "about": "Blake Crosley, blakecrosley.com"
   },
   {
    "id": "c_153ada009ebf",
@@ -387,6 +411,14 @@
    "about": "Music Ally, musically.com"
   },
   {
+   "id": "c_0b316ad7e73f",
+   "title": "Conductor is joining Meta",
+   "url": "https://www.conductor.build/announcement",
+   "medium": "company",
+   "date": "2026-11-04",
+   "about": "Conductor, conductor.build"
+  },
+  {
    "id": "c_460c1ec62c14",
    "title": "Incorporated companies in the UK: July to September 2026",
    "url": "https://www.gov.uk/government/statistics/incorporated-companies-in-the-uk-july-to-september-2026/incorporated-companies-in-the-uk-july-to-september-2026",
@@ -409,6 +441,14 @@
    "medium": "company",
    "date": "2026-10-28",
    "about": "ServiceNow, sec.gov"
+  },
+  {
+   "id": "c_85daa6a85474",
+   "title": "Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents",
+   "url": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
+   "medium": "company",
+   "date": "2026-10-28",
+   "about": "GitHub, github.blog"
   },
   {
    "id": "c_c6c28b77df01",
@@ -585,6 +625,14 @@
    "medium": "blog",
    "date": "2026-09-22",
    "about": "Marie Martens, blog.tally.so"
+  },
+  {
+   "id": "c_78cbcd9fc753",
+   "title": "The Speed Trap: 8 takeaways",
+   "url": "https://www.faros.ai/blog/ai-speed-trap-takeaways",
+   "medium": "company",
+   "date": "2026-09-18",
+   "about": "Faros, faros.ai"
   },
   {
    "id": "c_bb3038419740",
@@ -923,6 +971,14 @@
    "about": "Mariassunta Giannetti, conference.nber.org"
   },
   {
+   "id": "c_a8f1b806ef3a",
+   "title": "AI Agent Pull Requests on GitHub",
+   "url": "https://arxiv.org/abs/2607.04697",
+   "medium": "company",
+   "date": "2026-07-07",
+   "about": "Xu, Subramanian, Karthik (preprint), arxiv.org"
+  },
+  {
    "id": "c_55d5a9010130",
    "title": "Is Software Losing Its Head?",
    "url": "https://pod.wave.co/podcast/a16z-podcast/is-software-losing-its-head",
@@ -1009,6 +1065,14 @@
    "medium": "newsletter",
    "date": "2026-06-10",
    "about": "Lotti Siniscalco, emcap.substack.com"
+  },
+  {
+   "id": "c_40fc163684b1",
+   "title": "How Agents Work With Parallel Agents",
+   "url": "https://mergify.com/blog/how-agents-work-with-parallel-agents",
+   "medium": "company",
+   "date": "2026-06-08",
+   "about": "Mergify, Rémy Duthu, mergify.com"
   },
   {
    "id": "c_a629c47cf22e",
@@ -1241,6 +1305,14 @@
    "medium": "official",
    "date": "2026-04-07",
    "about": "Hyunjin Kim, aiinstitute.hbs.edu"
+  },
+  {
+   "id": "c_6a03d991dbd7",
+   "title": "Your parallel Agent limit",
+   "url": "https://addyosmani.com/blog/cognitive-parallel-agents/",
+   "medium": "company",
+   "date": "2026-04-07",
+   "about": "Addy Osmani, addyosmani.com"
   },
   {
    "id": "c_f5fa6120b432",
@@ -1507,6 +1579,14 @@
    "about": "Nvidia, nvidianews.nvidia.com"
   },
   {
+   "id": "c_413187da65dc",
+   "title": "We are Changing our Developer Productivity Experiment Design",
+   "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+   "medium": "company",
+   "date": "2026-02-24",
+   "about": "METR, metr.org"
+  },
+  {
    "id": "c_dcea0cc3fdc6",
    "title": "Dropbox income statement, same annual report",
    "url": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000008/R5.htm",
@@ -1561,6 +1641,14 @@
    "medium": "substack",
    "date": "2026-02-17",
    "about": "Melissa Kwan, melissakwan.com"
+  },
+  {
+   "id": "c_6d2028d177a4",
+   "title": "Exploratory transcript analysis",
+   "url": "https://metr.org/notes/2026-02-17-exploratory-transcript-analysis-for-estimating-time-savings-from-coding-agents/",
+   "medium": "company",
+   "date": "2026-02-17",
+   "about": "METR, metr.org"
   },
   {
    "id": "c_fc9e0c4bea76",
@@ -1969,6 +2057,22 @@
    "medium": "report",
    "date": "2025-10-28",
    "about": "Nithin Kaimal, bvp.com"
+  },
+  {
+   "id": "c_66ec5d980db7",
+   "title": "Just Talk To It",
+   "url": "https://steipete.me/posts/just-talk-to-it",
+   "medium": "company",
+   "date": "2025-10-14",
+   "about": "Peter Steinberger, steipete.me"
+  },
+  {
+   "id": "c_3dfce0ec4061",
+   "title": "Embracing the parallel coding agent lifestyle",
+   "url": "https://simonwillison.net/2025/Oct/5/parallel-coding-agents/",
+   "medium": "company",
+   "date": "2025-10-05",
+   "about": "Simon Willison, simonwillison.net"
   },
   {
    "id": "c_64ec0df3eb4b",
@@ -3147,6 +3251,14 @@
    "about": "US Securities and Exchange Commission, sec.gov"
   },
   {
+   "id": "c_fb8dc53be935",
+   "title": "Best practices for Claude Code",
+   "url": "https://code.claude.com/docs/en/best-practices",
+   "medium": "company",
+   "date": null,
+   "about": "Anthropic, code.claude.com"
+  },
+  {
    "id": "c_f9167979a696",
    "title": "Techstars portfolio",
    "url": "https://www.techstars.com/portfolio",
@@ -3161,6 +3273,22 @@
    "medium": "company",
    "date": null,
    "about": "Y Combinator, ycombinator.com"
+  },
+  {
+   "id": "c_ee67d5597109",
+   "title": "The Code Agent Orchestra",
+   "url": "https://addyosmani.com/blog/code-agent-orchestra/",
+   "medium": "company",
+   "date": null,
+   "about": "Addy Osmani, addyosmani.com"
+  },
+  {
+   "id": "c_ec02ee1dfbe3",
+   "title": "Parallel agents",
+   "url": "https://www.conductor.build/docs/concepts/parallel-agents",
+   "medium": "company",
+   "date": null,
+   "about": "Conductor, conductor.build"
   },
   {
    "id": "c_e97943c774f8",
@@ -3203,6 +3331,14 @@
    "about": "n8n, n8n.io"
   },
   {
+   "id": "c_d8d39dc8bbec",
+   "title": "git-worktree",
+   "url": "https://git-scm.com/docs/git-worktree",
+   "medium": "company",
+   "date": null,
+   "about": "Git, git-scm.com"
+  },
+  {
    "id": "c_d74bc0d8e22f",
    "title": "Airbnb",
    "url": "https://www.ycombinator.com/companies/airbnb",
@@ -3235,6 +3371,14 @@
    "about": "Y Combinator, ycombinator.com"
   },
   {
+   "id": "c_c29a0e45182d",
+   "title": "Manage costs effectively",
+   "url": "https://code.claude.com/docs/en/costs",
+   "medium": "company",
+   "date": null,
+   "about": "Anthropic, code.claude.com"
+  },
+  {
    "id": "c_bfbe7c997097",
    "title": "Bio",
    "url": "http://www.paulgraham.com/bio.html",
@@ -3257,6 +3401,14 @@
    "medium": "official",
    "date": null,
    "about": "Y Combinator, ycombinator.com"
+  },
+  {
+   "id": "c_a90567cee54a",
+   "title": "Install",
+   "url": "https://www.conductor.build/docs/installation",
+   "medium": "company",
+   "date": null,
+   "about": "Conductor, conductor.build"
   },
   {
    "id": "c_a351b204d32e",
@@ -3371,6 +3523,14 @@
    "about": "Federal Reserve Bank of Minneapolis, minneapolisfed.org"
   },
   {
+   "id": "c_63077c709f67",
+   "title": "Scripts",
+   "url": "https://www.conductor.build/docs/reference/scripts",
+   "medium": "company",
+   "date": null,
+   "about": "Conductor, conductor.build"
+  },
+  {
    "id": "c_5db0ecbf0111",
    "title": "Composio",
    "url": "https://composio.dev",
@@ -3403,12 +3563,36 @@
    "about": "Karthik Srinivasan, Chicago Booth, karthikecon.github.io"
   },
   {
+   "id": "c_525e7e73e9df",
+   "title": "Working in small batches",
+   "url": "https://dora.dev/capabilities/working-in-small-batches/",
+   "medium": "company",
+   "date": null,
+   "about": "DORA, Google Cloud, dora.dev"
+  },
+  {
    "id": "c_448057150a60",
    "title": "Business Formation Statistics: definitions",
    "url": "https://www.census.gov/econ/bfs/definitions.html",
    "medium": "company",
    "date": null,
    "about": "U.S. Census Bureau, census.gov"
+  },
+  {
+   "id": "c_3f29f7656134",
+   "title": "Run parallel sessions with worktrees",
+   "url": "https://code.claude.com/docs/en/worktrees",
+   "medium": "company",
+   "date": null,
+   "about": "Anthropic, code.claude.com"
+  },
+  {
+   "id": "c_3b1a0432c340",
+   "title": "FAQ",
+   "url": "https://www.conductor.build/docs/faq",
+   "medium": "company",
+   "date": null,
+   "about": "Conductor, conductor.build"
   },
   {
    "id": "c_3a3d7f5a9c96",
@@ -3433,6 +3617,14 @@
    "medium": "company",
    "date": null,
    "about": "Techstars, techstars.com"
+  },
+  {
+   "id": "c_2dc79f5dbe0d",
+   "title": "Introduction",
+   "url": "https://www.conductor.build/docs",
+   "medium": "company",
+   "date": null,
+   "about": "Conductor, conductor.build"
   },
   {
    "id": "c_292d34dc2778",
@@ -3529,6 +3721,14 @@
    "medium": "company",
    "date": null,
    "about": "Zapier, zapier.com"
+  },
+  {
+   "id": "c_025f7fa14331",
+   "title": "T3 Code",
+   "url": "https://github.com/pingdotgg/t3code",
+   "medium": "company",
+   "date": null,
+   "about": "Ping Labs, github.com"
   }
  ]
 }

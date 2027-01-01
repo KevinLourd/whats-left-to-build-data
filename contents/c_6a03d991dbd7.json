@@ -1,0 +1,28 @@
+{
+ "id": "c_6a03d991dbd7",
+ "title": "Your parallel Agent limit",
+ "url": "https://addyosmani.com/blog/cognitive-parallel-agents/",
+ "medium": "company",
+ "date": "2026-04-07",
+ "host": "addyosmani.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_addy-osmani",
+   "slug": "addy-osmani",
+   "name": "Addy Osmani"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "running-many-coding-agents-with-conductor"
+ ]
+}

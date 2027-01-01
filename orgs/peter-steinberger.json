@@ -1,0 +1,26 @@
+{
+ "id": "o_peter-steinberger",
+ "slug": "peter-steinberger",
+ "name": "Peter Steinberger",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_66ec5d980db7",
+     "title": "Just Talk To It",
+     "url": "https://steipete.me/posts/just-talk-to-it",
+     "medium": "company",
+     "date": "2025-10-14"
+    }
+   ]
+  }
+ ]
+}

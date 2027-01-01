@@ -1,0 +1,28 @@
+{
+ "id": "c_fb8dc53be935",
+ "title": "Best practices for Claude Code",
+ "url": "https://code.claude.com/docs/en/best-practices",
+ "medium": "company",
+ "date": null,
+ "host": "code.claude.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_anthropic",
+   "slug": "anthropic",
+   "name": "Anthropic"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "running-many-coding-agents-with-conductor"
+ ]
+}

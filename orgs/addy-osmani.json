@@ -1,0 +1,33 @@
+{
+ "id": "o_addy-osmani",
+ "slug": "addy-osmani",
+ "name": "Addy Osmani",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_6a03d991dbd7",
+     "title": "Your parallel Agent limit",
+     "url": "https://addyosmani.com/blog/cognitive-parallel-agents/",
+     "medium": "company",
+     "date": "2026-04-07"
+    },
+    {
+     "id": "c_ee67d5597109",
+     "title": "The Code Agent Orchestra",
+     "url": "https://addyosmani.com/blog/code-agent-orchestra/",
+     "medium": "company",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

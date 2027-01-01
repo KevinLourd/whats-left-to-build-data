@@ -1,0 +1,33 @@
+{
+ "id": "o_metr",
+ "slug": "metr",
+ "name": "METR",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_413187da65dc",
+     "title": "We are Changing our Developer Productivity Experiment Design",
+     "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+     "medium": "company",
+     "date": "2026-02-24"
+    },
+    {
+     "id": "c_6d2028d177a4",
+     "title": "Exploratory transcript analysis",
+     "url": "https://metr.org/notes/2026-02-17-exploratory-transcript-analysis-for-estimating-time-savings-from-coding-agents/",
+     "medium": "company",
+     "date": "2026-02-17"
+    }
+   ]
+  }
+ ]
+}

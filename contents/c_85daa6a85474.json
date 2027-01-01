@@ -1,0 +1,28 @@
+{
+ "id": "c_85daa6a85474",
+ "title": "Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents",
+ "url": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
+ "medium": "company",
+ "date": "2026-10-28",
+ "host": "github.blog",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_github",
+   "slug": "github",
+   "name": "GitHub"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "running-many-coding-agents-with-conductor"
+ ]
+}

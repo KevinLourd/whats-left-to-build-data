@@ -1,0 +1,28 @@
+{
+ "id": "c_46ba5341204f",
+ "title": "28 Claude Code Sessions on One Mac: What Stalled",
+ "url": "https://blakecrosley.com/blog/parallel-coding-agents-one-mac-what-stalled",
+ "medium": "company",
+ "date": "2026-12-02",
+ "host": "blakecrosley.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_blake-crosley",
+   "slug": "blake-crosley",
+   "name": "Blake Crosley"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "running-many-coding-agents-with-conductor"
+ ]
+}

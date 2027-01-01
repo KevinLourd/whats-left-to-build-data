@@ -1,0 +1,26 @@
+{
+ "id": "o_mergify-remy-duthu",
+ "slug": "mergify-remy-duthu",
+ "name": "Mergify, Rémy Duthu",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_40fc163684b1",
+     "title": "How Agents Work With Parallel Agents",
+     "url": "https://mergify.com/blog/how-agents-work-with-parallel-agents",
+     "medium": "company",
+     "date": "2026-06-08"
+    }
+   ]
+  }
+ ]
+}

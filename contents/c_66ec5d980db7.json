@@ -1,0 +1,28 @@
+{
+ "id": "c_66ec5d980db7",
+ "title": "Just Talk To It",
+ "url": "https://steipete.me/posts/just-talk-to-it",
+ "medium": "company",
+ "date": "2025-10-14",
+ "host": "steipete.me",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_peter-steinberger",
+   "slug": "peter-steinberger",
+   "name": "Peter Steinberger"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "running-many-coding-agents-with-conductor"
+ ]
+}

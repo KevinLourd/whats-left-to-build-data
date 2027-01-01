@@ -1,0 +1,28 @@
+{
+ "id": "c_a8f1b806ef3a",
+ "title": "AI Agent Pull Requests on GitHub",
+ "url": "https://arxiv.org/abs/2607.04697",
+ "medium": "company",
+ "date": "2026-07-07",
+ "host": "arxiv.org",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_xu-subramanian-karthik-preprint",
+   "slug": "xu-subramanian-karthik-preprint",
+   "name": "Xu, Subramanian, Karthik (preprint)"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "running-many-coding-agents-with-conductor"
+ ]
+}

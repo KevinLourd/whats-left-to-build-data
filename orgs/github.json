@@ -9,6 +9,20 @@
  "maps": [],
  "contents": [
   {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_85daa6a85474",
+     "title": "Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents",
+     "url": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
+     "medium": "company",
+     "date": "2026-10-28"
+    }
+   ]
+  },
+  {
    "medium": "official",
    "mediumName": "Official document",
    "count": 1,

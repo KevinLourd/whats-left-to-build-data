@@ -1,0 +1,28 @@
+{
+ "id": "c_6d2028d177a4",
+ "title": "Exploratory transcript analysis",
+ "url": "https://metr.org/notes/2026-02-17-exploratory-transcript-analysis-for-estimating-time-savings-from-coding-agents/",
+ "medium": "company",
+ "date": "2026-02-17",
+ "host": "metr.org",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_metr",
+   "slug": "metr",
+   "name": "METR"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "running-many-coding-agents-with-conductor"
+ ]
+}

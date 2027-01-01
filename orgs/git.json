@@ -1,0 +1,26 @@
+{
+ "id": "o_git",
+ "slug": "git",
+ "name": "Git",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_d8d39dc8bbec",
+     "title": "git-worktree",
+     "url": "https://git-scm.com/docs/git-worktree",
+     "medium": "company",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

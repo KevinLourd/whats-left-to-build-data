@@ -1,0 +1,28 @@
+{
+ "id": "c_d8d39dc8bbec",
+ "title": "git-worktree",
+ "url": "https://git-scm.com/docs/git-worktree",
+ "medium": "company",
+ "date": null,
+ "host": "git-scm.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_git",
+   "slug": "git",
+   "name": "Git"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "running-many-coding-agents-with-conductor"
+ ]
+}

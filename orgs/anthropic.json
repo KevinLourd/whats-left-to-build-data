@@ -9,6 +9,48 @@
  "maps": [],
  "contents": [
   {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 5,
+   "contents": [
+    {
+     "id": "c_eb3bbaf1174c",
+     "title": "Plans and pricing",
+     "url": "https://claude.com/pricing",
+     "medium": "company",
+     "date": "2026-12-29"
+    },
+    {
+     "id": "c_7f6e0646f413",
+     "title": "Connectors",
+     "url": "https://claude.com/connectors",
+     "medium": "company",
+     "date": "2026-12-29"
+    },
+    {
+     "id": "c_fb8dc53be935",
+     "title": "Best practices for Claude Code",
+     "url": "https://code.claude.com/docs/en/best-practices",
+     "medium": "company",
+     "date": null
+    },
+    {
+     "id": "c_c29a0e45182d",
+     "title": "Manage costs effectively",
+     "url": "https://code.claude.com/docs/en/costs",
+     "medium": "company",
+     "date": null
+    },
+    {
+     "id": "c_3f29f7656134",
+     "title": "Run parallel sessions with worktrees",
+     "url": "https://code.claude.com/docs/en/worktrees",
+     "medium": "company",
+     "date": null
+    }
+   ]
+  },
+  {
    "medium": "report",
    "mediumName": "Report",
    "count": 4,
@@ -40,27 +82,6 @@
      "url": "https://www.anthropic.com/research/labor-market-impacts",
      "medium": "report",
      "date": "2026-03-05"
-    }
-   ]
-  },
-  {
-   "medium": "company",
-   "mediumName": "Company page",
-   "count": 2,
-   "contents": [
-    {
-     "id": "c_eb3bbaf1174c",
-     "title": "Plans and pricing",
-     "url": "https://claude.com/pricing",
-     "medium": "company",
-     "date": "2026-12-29"
-    },
-    {
-     "id": "c_7f6e0646f413",
-     "title": "Connectors",
-     "url": "https://claude.com/connectors",
-     "medium": "company",
-     "date": "2026-12-29"
     }
    ]
   }

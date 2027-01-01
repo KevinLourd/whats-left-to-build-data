@@ -1,0 +1,26 @@
+{
+ "id": "o_dora-google-cloud",
+ "slug": "dora-google-cloud",
+ "name": "DORA, Google Cloud",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_525e7e73e9df",
+     "title": "Working in small batches",
+     "url": "https://dora.dev/capabilities/working-in-small-batches/",
+     "medium": "company",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

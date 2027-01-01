@@ -1,0 +1,26 @@
+{
+ "id": "o_blake-crosley",
+ "slug": "blake-crosley",
+ "name": "Blake Crosley",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_46ba5341204f",
+     "title": "28 Claude Code Sessions on One Mac: What Stalled",
+     "url": "https://blakecrosley.com/blog/parallel-coding-agents-one-mac-what-stalled",
+     "medium": "company",
+     "date": "2026-12-02"
+    }
+   ]
+  }
+ ]
+}

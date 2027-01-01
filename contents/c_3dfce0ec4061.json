@@ -1,0 +1,28 @@
+{
+ "id": "c_3dfce0ec4061",
+ "title": "Embracing the parallel coding agent lifestyle",
+ "url": "https://simonwillison.net/2025/Oct/5/parallel-coding-agents/",
+ "medium": "company",
+ "date": "2025-10-05",
+ "host": "simonwillison.net",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_simon-willison",
+   "slug": "simon-willison",
+   "name": "Simon Willison"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "running-many-coding-agents-with-conductor"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "c_caaa259ca0fd",
+ "title": "Conductor isn't shutting down after all",
+ "url": "https://enjoy.dev/blog/conductor-joining-meta/",
+ "medium": "company",
+ "date": "2026-12-17",
+ "host": "enjoy.dev",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_enjoy-sells-a-rival-app",
+   "slug": "enjoy-sells-a-rival-app",
+   "name": "Enjoy (sells a rival app)"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "running-many-coding-agents-with-conductor"
+ ]
+}

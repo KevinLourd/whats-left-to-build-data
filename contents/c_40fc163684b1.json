@@ -1,0 +1,28 @@
+{
+ "id": "c_40fc163684b1",
+ "title": "How Agents Work With Parallel Agents",
+ "url": "https://mergify.com/blog/how-agents-work-with-parallel-agents",
+ "medium": "company",
+ "date": "2026-06-08",
+ "host": "mergify.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_mergify-remy-duthu",
+   "slug": "mergify-remy-duthu",
+   "name": "Mergify, Rémy Duthu"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "running-many-coding-agents-with-conductor"
+ ]
+}

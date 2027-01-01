@@ -1,0 +1,28 @@
+{
+ "id": "c_413187da65dc",
+ "title": "We are Changing our Developer Productivity Experiment Design",
+ "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+ "medium": "company",
+ "date": "2026-02-24",
+ "host": "metr.org",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_metr",
+   "slug": "metr",
+   "name": "METR"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "running-many-coding-agents-with-conductor"
+ ]
+}

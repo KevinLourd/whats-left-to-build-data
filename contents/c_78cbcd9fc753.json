@@ -1,0 +1,28 @@
+{
+ "id": "c_78cbcd9fc753",
+ "title": "The Speed Trap: 8 takeaways",
+ "url": "https://www.faros.ai/blog/ai-speed-trap-takeaways",
+ "medium": "company",
+ "date": "2026-09-18",
+ "host": "faros.ai",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_faros",
+   "slug": "faros",
+   "name": "Faros"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "running-many-coding-agents-with-conductor"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "c_525e7e73e9df",
+ "title": "Working in small batches",
+ "url": "https://dora.dev/capabilities/working-in-small-batches/",
+ "medium": "company",
+ "date": null,
+ "host": "dora.dev",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_dora-google-cloud",
+   "slug": "dora-google-cloud",
+   "name": "DORA, Google Cloud"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "running-many-coding-agents-with-conductor"
+ ]
+}

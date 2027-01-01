@@ -1,0 +1,28 @@
+{
+ "id": "c_3b1a0432c340",
+ "title": "FAQ",
+ "url": "https://www.conductor.build/docs/faq",
+ "medium": "company",
+ "date": null,
+ "host": "conductor.build",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_conductor",
+   "slug": "conductor",
+   "name": "Conductor"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "running-many-coding-agents-with-conductor"
+ ]
+}

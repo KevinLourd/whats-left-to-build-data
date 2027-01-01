@@ -1,0 +1,28 @@
+{
+ "id": "c_c29a0e45182d",
+ "title": "Manage costs effectively",
+ "url": "https://code.claude.com/docs/en/costs",
+ "medium": "company",
+ "date": null,
+ "host": "code.claude.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_anthropic",
+   "slug": "anthropic",
+   "name": "Anthropic"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "running-many-coding-agents-with-conductor"
+ ]
+}

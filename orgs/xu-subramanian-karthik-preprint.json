@@ -1,0 +1,26 @@
+{
+ "id": "o_xu-subramanian-karthik-preprint",
+ "slug": "xu-subramanian-karthik-preprint",
+ "name": "Xu, Subramanian, Karthik (preprint)",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_a8f1b806ef3a",
+     "title": "AI Agent Pull Requests on GitHub",
+     "url": "https://arxiv.org/abs/2607.04697",
+     "medium": "company",
+     "date": "2026-07-07"
+    }
+   ]
+  }
+ ]
+}

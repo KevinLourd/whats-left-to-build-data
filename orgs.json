@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 222,
+ "count": 235,
  "orgs": [
   {
    "id": "o_36kr-from-the-information",
@@ -55,6 +55,17 @@
    "country": null,
    "people": 0,
    "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_addy-osmani",
+   "slug": "addy-osmani",
+   "name": "Addy Osmani",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 2,
    "maps": []
   },
   {
@@ -131,7 +142,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 6,
+   "contents": 9,
    "maps": []
   },
   {
@@ -275,6 +286,17 @@
    "country": null,
    "people": 2,
    "contents": 5,
+   "maps": []
+  },
+  {
+   "id": "o_blake-crosley",
+   "slug": "blake-crosley",
+   "name": "Blake Crosley",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -454,6 +476,17 @@
    "maps": []
   },
   {
+   "id": "o_conductor",
+   "slug": "conductor",
+   "name": "Conductor",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 7,
+   "maps": []
+  },
+  {
    "id": "o_crunchbase-news",
    "slug": "crunchbase-news",
    "name": "Crunchbase News",
@@ -597,6 +630,17 @@
    "maps": []
   },
   {
+   "id": "o_dora-google-cloud",
+   "slug": "dora-google-cloud",
+   "name": "DORA, Google Cloud",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_dropbox",
    "slug": "dropbox",
    "name": "Dropbox",
@@ -696,6 +740,17 @@
    "maps": []
   },
   {
+   "id": "o_enjoy-sells-a-rival-app",
+   "slug": "enjoy-sells-a-rival-app",
+   "name": "Enjoy (sells a rival app)",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_entrepreneur",
    "slug": "entrepreneur",
    "name": "Entrepreneur",
@@ -748,6 +803,17 @@
    "country": null,
    "people": 1,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_faros",
+   "slug": "faros",
+   "name": "Faros",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -916,6 +982,17 @@
    "maps": []
   },
   {
+   "id": "o_git",
+   "slug": "git",
+   "name": "Git",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_github",
    "slug": "github",
    "name": "GitHub",
@@ -923,7 +1000,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 2,
    "maps": []
   },
   {
@@ -1378,6 +1455,28 @@
    "maps": []
   },
   {
+   "id": "o_mergify-remy-duthu",
+   "slug": "mergify-remy-duthu",
+   "name": "Mergify, Rémy Duthu",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_metr",
+   "slug": "metr",
+   "name": "METR",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 2,
+   "maps": []
+  },
+  {
    "id": "o_microconf",
    "slug": "microconf",
    "name": "MicroConf",
@@ -1664,6 +1763,17 @@
    "maps": []
   },
   {
+   "id": "o_peter-steinberger",
+   "slug": "peter-steinberger",
+   "name": "Peter Steinberger",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_pew-research-center",
    "slug": "pew-research-center",
    "name": "Pew Research Center",
@@ -1672,6 +1782,17 @@
    "country": null,
    "people": 0,
    "contents": 7,
+   "maps": []
+  },
+  {
+   "id": "o_ping-labs",
+   "slug": "ping-labs",
+   "name": "Ping Labs",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -1909,6 +2030,17 @@
    "id": "o_siliconangle",
    "slug": "siliconangle",
    "name": "SiliconANGLE",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_simon-willison",
+   "slug": "simon-willison",
+   "name": "Simon Willison",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -2360,6 +2492,17 @@
    "id": "o_world-bank-world-development-indicators",
    "slug": "world-bank-world-development-indicators",
    "name": "World Bank, World Development Indicators",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_xu-subramanian-karthik-preprint",
+   "slug": "xu-subramanian-karthik-preprint",
+   "name": "Xu, Subramanian, Karthik (preprint)",
    "kinds": [],
    "domain": null,
    "country": null,

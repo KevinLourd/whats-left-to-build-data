@@ -1,0 +1,26 @@
+{
+ "id": "o_enjoy-sells-a-rival-app",
+ "slug": "enjoy-sells-a-rival-app",
+ "name": "Enjoy (sells a rival app)",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_caaa259ca0fd",
+     "title": "Conductor isn't shutting down after all",
+     "url": "https://enjoy.dev/blog/conductor-joining-meta/",
+     "medium": "company",
+     "date": "2026-12-17"
+    }
+   ]
+  }
+ ]
+}

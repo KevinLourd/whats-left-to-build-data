@@ -1,0 +1,26 @@
+{
+ "id": "o_faros",
+ "slug": "faros",
+ "name": "Faros",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_78cbcd9fc753",
+     "title": "The Speed Trap: 8 takeaways",
+     "url": "https://www.faros.ai/blog/ai-speed-trap-takeaways",
+     "medium": "company",
+     "date": "2026-09-18"
+    }
+   ]
+  }
+ ]
+}
