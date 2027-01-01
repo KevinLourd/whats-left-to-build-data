@@ -1,0 +1,28 @@
+{
+ "id": "c_258598b2af2a",
+ "title": "Booking up: Airbnb just wrapped up its best year ever",
+ "url": "https://sherwood.news/business/airbnb-just-had-its-first-profitable-year/",
+ "medium": "press",
+ "date": "2023-02-14",
+ "host": "sherwood.news",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_sherwood-news",
+   "slug": "sherwood-news",
+   "name": "Sherwood News"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-default-alive-or-default-dead"
+ ]
+}

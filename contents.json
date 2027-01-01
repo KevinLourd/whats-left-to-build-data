@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 466,
+ "count": 480,
  "contents": [
   {
    "id": "c_eb3bbaf1174c",
@@ -217,6 +217,14 @@
    "medium": "company",
    "date": "2026-12-02",
    "about": "Salesforce, salesforce.com"
+  },
+  {
+   "id": "c_8adff982e780",
+   "title": "OpenAI expects to burn $45bn in cash this year, The Information reports",
+   "url": "https://thenextweb.com/news/openai-cash-burn-45-billion-2026-the-information",
+   "medium": "press",
+   "date": "2026-12-02",
+   "about": "TNW, The Next Web, TNW, The Next Web, thenextweb.com"
   },
   {
    "id": "c_46ba5341204f",
@@ -1915,6 +1923,14 @@
    "about": "Lenny's Newsletter, lennysnewsletter.com"
   },
   {
+   "id": "c_ac0f747507f5",
+   "title": "Why startups fail",
+   "url": "https://www.cbinsights.com/research/startup-failure-reasons-top/",
+   "medium": "report",
+   "date": "2026",
+   "about": "CB Insights, cbinsights.com"
+  },
+  {
    "id": "c_466fe0824a69",
    "title": "Largest Venture Capital Firms",
    "url": "https://investingintheweb.com/blog/largest-venture-capital-firms/",
@@ -1987,12 +2003,28 @@
    "about": "Glean, glean.com"
   },
   {
+   "id": "c_62a50001dea6",
+   "title": "This crazy chart shows just how much cash OpenAI is burning as it chases AI profits",
+   "url": "https://www.itiger.com/news/2589817659",
+   "medium": "press",
+   "date": "2025-12-06",
+   "about": "MarketWatch, on Tiger Brokers, itiger.com"
+  },
+  {
    "id": "c_49f2277eee09",
    "title": "Techstars portfolio, archived page",
    "url": "https://web.archive.org/web/20251201061935/https://www.techstars.com/portfolio",
    "medium": "company",
    "date": "2025-12",
    "about": "Techstars, web.archive.org"
+  },
+  {
+   "id": "c_40b4ac00e6ff",
+   "title": "OpenAI's expected losses before profit, Deutsche Bank",
+   "url": "https://longbridge.com/en/news/268682291",
+   "medium": "press",
+   "date": "2025-12",
+   "about": "Longbridge, from Wallstreetcn, longbridge.com"
   },
   {
    "id": "c_3c7cb70810e5",
@@ -2387,6 +2419,14 @@
    "about": "Sarah Tavel, sarahtavel.com"
   },
   {
+   "id": "c_4544ef6ba239",
+   "title": "When do startups scale? Large-scale evidence from job postings",
+   "url": "https://econpapers.repec.org/RePEc:bla:stratm:v:45:y:2024:i:9:p:1633-1669",
+   "medium": "paper",
+   "date": "2024-09",
+   "about": "Strategic Management Journal, econpapers.repec.org"
+  },
+  {
    "id": "c_d0f9633d425a",
    "title": "Generative AI is not going to build your engineering team for you",
    "url": "https://charity.wtf/p/generative-ai-is-not-going-to-build-your-engineering-team-for-you",
@@ -2435,6 +2475,14 @@
    "about": "Okta, okta.com"
   },
   {
+   "id": "c_25aee1206911",
+   "title": "News release on 'When do startups scale?'",
+   "url": "https://www.eurekalert.org/news-releases/1041332",
+   "medium": "report",
+   "date": "2024-04",
+   "about": "Strategic Management Society, eurekalert.org"
+  },
+  {
    "id": "c_023fbcdb14fa",
    "title": "Zoom, results of fiscal year 2024",
    "url": "https://www.sec.gov/Archives/edgar/data/1585521/000158552124000025/zm-20240226ex991.htm",
@@ -2449,6 +2497,14 @@
    "medium": "blog",
    "date": "2024-02-02",
    "about": "Takuya Matsuyama, devas.life"
+  },
+  {
+   "id": "c_ec1a43ec97fb",
+   "title": "Uber reports first ever full-year operating profit",
+   "url": "https://www.cityam.com/uber-reports-first-ever-full-year-operating-profit-as-chief-hails-an-inflection-point/",
+   "medium": "press",
+   "date": "2024-02",
+   "about": "City A.M., cityam.com"
   },
   {
    "id": "c_9ce7f3fb8d7e",
@@ -2547,6 +2603,14 @@
    "about": "Salesforce, sec.gov"
   },
   {
+   "id": "c_258598b2af2a",
+   "title": "Booking up: Airbnb just wrapped up its best year ever",
+   "url": "https://sherwood.news/business/airbnb-just-had-its-first-profitable-year/",
+   "medium": "press",
+   "date": "2023-02-14",
+   "about": "Sherwood News, sherwood.news"
+  },
+  {
    "id": "c_a0b1a5fd0609",
    "title": "Quarterly retail e-commerce sales, 4th quarter 2022",
    "url": "https://www2.census.gov/retail/releases/historical/ecomm/22q4.pdf",
@@ -2601,6 +2665,14 @@
    "medium": "paper",
    "date": "2022-07",
    "about": "NBER, nber.org"
+  },
+  {
+   "id": "c_dc97f3284307",
+   "title": "YC advises founders to 'plan for the worst' amid market teardown",
+   "url": "https://techcrunch.com/2022/05/19/yc-advises-founders-to-plan-for-the-worst/",
+   "medium": "press",
+   "date": "2022-05-19",
+   "about": "TechCrunch, techcrunch.com"
   },
   {
    "id": "c_7fb151513cfb",
@@ -2859,12 +2931,36 @@
    "about": "US Census Bureau, www2.census.gov"
   },
   {
+   "id": "c_0913cee9ba23",
+   "title": "The Blitzscaling Basics",
+   "url": "https://www.strategy-business.com/article/The-Blitzscaling-Basics?gko=d2402",
+   "medium": "press",
+   "date": "2018-10-01",
+   "about": "strategy+business, strategy-business.com"
+  },
+  {
    "id": "c_5ec7709d914a",
    "title": "Y Combinator is changing up the way it invests",
    "url": "https://techcrunch.com/?p=1722710",
    "medium": "press",
    "date": "2018-09-28",
    "about": "TechCrunch, techcrunch.com"
+  },
+  {
+   "id": "c_d98a35315e1a",
+   "title": "Report: Rocket Internet-founded Wimdu shuts down",
+   "url": "https://tech.eu/2018/09/27/report-rocket-internet-founded-wimdu-shuts-down-prepares-to-lay-off-more-than-100-staff/",
+   "medium": "press",
+   "date": "2018-09-27",
+   "about": "Tech.eu, tech.eu"
+  },
+  {
+   "id": "c_51bc31295807",
+   "title": "Blitzscaling (free extract)",
+   "url": "https://litres.com/book/chris-yeh/blitzscaling-63004635/read/",
+   "medium": "official",
+   "date": "2018",
+   "about": "Reid Hoffman and Chris Yeh, litres.com"
   },
   {
    "id": "c_1b45b99effc5",
@@ -2921,6 +3017,14 @@
    "medium": "blog",
    "date": "2015-11-04",
    "about": "Signal v. Noise, m.signalvnoise.com"
+  },
+  {
+   "id": "c_4f26a35c59f2",
+   "title": "Default Alive or Default Dead?",
+   "url": "http://www.paulgraham.com/aord.html",
+   "medium": "blog",
+   "date": "2015-10",
+   "about": "Paul Graham, paulgraham.com"
   },
   {
    "id": "c_4c800cca5d39",
@@ -3121,6 +3225,14 @@
    "medium": "blog",
    "date": "2010-03-14",
    "about": "Om Malik, om.co"
+  },
+  {
+   "id": "c_5d2c5cf67cf8",
+   "title": "Ramen Profitable",
+   "url": "http://www.paulgraham.com/ramenprofitable.html",
+   "medium": "blog",
+   "date": "2009-07",
+   "about": "Paul Graham, paulgraham.com"
   },
   {
    "id": "c_e8ef6534c210",

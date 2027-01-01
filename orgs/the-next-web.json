@@ -11,8 +11,15 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 2,
+   "count": 3,
    "contents": [
+    {
+     "id": "c_8adff982e780",
+     "title": "OpenAI expects to burn $45bn in cash this year, The Information reports",
+     "url": "https://thenextweb.com/news/openai-cash-burn-45-billion-2026-the-information",
+     "medium": "press",
+     "date": "2026-12-02"
+    },
     {
      "id": "c_26517607ed44",
      "title": "Dropbox founder Drew Houston steps down as CEO after 19 years",

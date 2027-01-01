@@ -11,7 +11,7 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 24,
+   "count": 25,
    "contents": [
     {
      "id": "c_128bc514045b",
@@ -96,6 +96,13 @@
      "url": "https://techcrunch.com/?p=2603730",
      "medium": "press",
      "date": "2023-09"
+    },
+    {
+     "id": "c_dc97f3284307",
+     "title": "YC advises founders to 'plan for the worst' amid market teardown",
+     "url": "https://techcrunch.com/2022/05/19/yc-advises-founders-to-plan-for-the-worst/",
+     "medium": "press",
+     "date": "2022-05-19"
     },
     {
      "id": "c_99307954675c",

@@ -1,0 +1,26 @@
+{
+ "id": "o_marketwatch-on-tiger-brokers",
+ "slug": "marketwatch-on-tiger-brokers",
+ "name": "MarketWatch, on Tiger Brokers",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_62a50001dea6",
+     "title": "This crazy chart shows just how much cash OpenAI is burning as it chases AI profits",
+     "url": "https://www.itiger.com/news/2589817659",
+     "medium": "press",
+     "date": "2025-12-06"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "c_ac0f747507f5",
+ "title": "Why startups fail",
+ "url": "https://www.cbinsights.com/research/startup-failure-reasons-top/",
+ "medium": "report",
+ "date": "2026",
+ "host": "cbinsights.com",
+ "mediumName": "Report",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_cb-insights",
+   "slug": "cb-insights",
+   "name": "CB Insights"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-default-alive-or-default-dead"
+ ]
+}

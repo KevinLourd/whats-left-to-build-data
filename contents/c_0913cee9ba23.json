@@ -1,0 +1,28 @@
+{
+ "id": "c_0913cee9ba23",
+ "title": "The Blitzscaling Basics",
+ "url": "https://www.strategy-business.com/article/The-Blitzscaling-Basics?gko=d2402",
+ "medium": "press",
+ "date": "2018-10-01",
+ "host": "strategy-business.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_strategy-business",
+   "slug": "strategy-business",
+   "name": "strategy+business"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-default-alive-or-default-dead"
+ ]
+}

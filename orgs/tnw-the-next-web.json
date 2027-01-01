@@ -1,0 +1,26 @@
+{
+ "id": "o_tnw-the-next-web",
+ "slug": "tnw-the-next-web",
+ "name": "TNW, The Next Web",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_8adff982e780",
+     "title": "OpenAI expects to burn $45bn in cash this year, The Information reports",
+     "url": "https://thenextweb.com/news/openai-cash-burn-45-billion-2026-the-information",
+     "medium": "press",
+     "date": "2026-12-02"
+    }
+   ]
+  }
+ ]
+}

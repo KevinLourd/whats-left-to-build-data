@@ -1,0 +1,26 @@
+{
+ "id": "o_longbridge-from-wallstreetcn",
+ "slug": "longbridge-from-wallstreetcn",
+ "name": "Longbridge, from Wallstreetcn",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_40b4ac00e6ff",
+     "title": "OpenAI's expected losses before profit, Deutsche Bank",
+     "url": "https://longbridge.com/en/news/268682291",
+     "medium": "press",
+     "date": "2025-12"
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 10,
+ "count": 11,
  "articles": [
   {
    "slug": "why-start-a-company-now",
@@ -100,6 +100,16 @@
    "hero": {
     "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/pg-how-to-get-startup-ideas-caf38510761b06ca.jpg",
     "alt": "Two bars: people who first made the product for themselves started 10.7% of all American firms alive after five years, and 46.6% of the innovative ones."
+   }
+  },
+  {
+   "slug": "pg-default-alive-or-default-dead",
+   "title": "Default Alive or Default Dead: the sum behind the largest loss a startup ever planned",
+   "summary": "OpenAI told investors it would burn $143 billion before it earns anything, more than any startup in history. Paul Graham's essay of 2015 holds the sum that shows when such a bet kills, and why half of founders never do it.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/pg-default-alive-or-default-dead-8ad57c6c0e2b2da5.jpg",
+    "alt": "Four bars show what 385 failed startups blamed: no money left 70%, a product too few wanted 43%, bad timing 29%, sales that cost too much 19%."
    }
   }
  ]

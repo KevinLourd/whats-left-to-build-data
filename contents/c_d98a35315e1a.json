@@ -1,0 +1,28 @@
+{
+ "id": "c_d98a35315e1a",
+ "title": "Report: Rocket Internet-founded Wimdu shuts down",
+ "url": "https://tech.eu/2018/09/27/report-rocket-internet-founded-wimdu-shuts-down-prepares-to-lay-off-more-than-100-staff/",
+ "medium": "press",
+ "date": "2018-09-27",
+ "host": "tech.eu",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_tech-eu",
+   "slug": "tech-eu",
+   "name": "Tech.eu"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-default-alive-or-default-dead"
+ ]
+}

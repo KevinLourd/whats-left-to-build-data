@@ -1,0 +1,28 @@
+{
+ "id": "c_25aee1206911",
+ "title": "News release on 'When do startups scale?'",
+ "url": "https://www.eurekalert.org/news-releases/1041332",
+ "medium": "report",
+ "date": "2024-04",
+ "host": "eurekalert.org",
+ "mediumName": "Report",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_strategic-management-society",
+   "slug": "strategic-management-society",
+   "name": "Strategic Management Society"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-default-alive-or-default-dead"
+ ]
+}

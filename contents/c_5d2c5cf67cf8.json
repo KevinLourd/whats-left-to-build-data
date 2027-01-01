@@ -1,0 +1,28 @@
+{
+ "id": "c_5d2c5cf67cf8",
+ "title": "Ramen Profitable",
+ "url": "http://www.paulgraham.com/ramenprofitable.html",
+ "medium": "blog",
+ "date": "2009-07",
+ "host": "paulgraham.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_paul-graham",
+   "slug": "paul-graham",
+   "name": "Paul Graham"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "pg-default-alive-or-default-dead"
+ ]
+}

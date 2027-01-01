@@ -21,6 +21,20 @@
      "date": "2026-03-05"
     }
    ]
+  },
+  {
+   "medium": "report",
+   "mediumName": "Report",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_ac0f747507f5",
+     "title": "Why startups fail",
+     "url": "https://www.cbinsights.com/research/startup-failure-reasons-top/",
+     "medium": "report",
+     "date": "2026"
+    }
+   ]
   }
  ]
 }

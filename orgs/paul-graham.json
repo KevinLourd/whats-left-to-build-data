@@ -11,7 +11,7 @@
   {
    "medium": "blog",
    "mediumName": "Blog",
-   "count": 7,
+   "count": 9,
    "contents": [
     {
      "id": "c_278ac10fa14b",
@@ -26,6 +26,13 @@
      "url": "http://www.paulgraham.com/worked.html",
      "medium": "blog",
      "date": "2021-02"
+    },
+    {
+     "id": "c_4f26a35c59f2",
+     "title": "Default Alive or Default Dead?",
+     "url": "http://www.paulgraham.com/aord.html",
+     "medium": "blog",
+     "date": "2015-10"
     },
     {
      "id": "c_5fcc791faa4d",
@@ -54,6 +61,13 @@
      "url": "http://www.paulgraham.com/organic.html",
      "medium": "blog",
      "date": "2010-04"
+    },
+    {
+     "id": "c_5d2c5cf67cf8",
+     "title": "Ramen Profitable",
+     "url": "http://www.paulgraham.com/ramenprofitable.html",
+     "medium": "blog",
+     "date": "2009-07"
     },
     {
      "id": "c_bfbe7c997097",

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 235,
+ "count": 246,
  "orgs": [
   {
    "id": "o_36kr-from-the-information",
@@ -351,7 +351,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 2,
    "maps": []
   },
   {
@@ -369,6 +369,17 @@
    "id": "o_chartmogul",
    "slug": "chartmogul",
    "name": "ChartMogul",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_city-a-m",
+   "slug": "city-a-m",
+   "name": "City A.M.",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -1356,6 +1367,17 @@
    "maps": []
   },
   {
+   "id": "o_longbridge-from-wallstreetcn",
+   "slug": "longbridge-from-wallstreetcn",
+   "name": "Longbridge, from Wallstreetcn",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_madrona",
    "slug": "madrona",
    "name": "Madrona",
@@ -1403,6 +1425,17 @@
    "id": "o_marc-andreessen-andreessen-horowitz",
    "slug": "marc-andreessen-andreessen-horowitz",
    "name": "Marc Andreessen, Andreessen Horowitz",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_marketwatch-on-tiger-brokers",
+   "slug": "marketwatch-on-tiger-brokers",
+   "name": "MarketWatch, on Tiger Brokers",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -1759,7 +1792,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 7,
+   "contents": 9,
    "maps": []
   },
   {
@@ -1865,6 +1898,17 @@
    "id": "o_real-life",
    "slug": "real-life",
    "name": "Real Life",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_reid-hoffman-and-chris-yeh",
+   "slug": "reid-hoffman-and-chris-yeh",
+   "name": "Reid Hoffman and Chris Yeh",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -1997,6 +2041,17 @@
    "id": "o_shah-winston-smith-and-reedy-kauffman-foundation",
    "slug": "shah-winston-smith-and-reedy-kauffman-foundation",
    "name": "Shah, Winston Smith and Reedy, Kauffman Foundation",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_sherwood-news",
+   "slug": "sherwood-news",
+   "name": "Sherwood News",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -2159,6 +2214,39 @@
    "maps": []
   },
   {
+   "id": "o_strategic-management-journal",
+   "slug": "strategic-management-journal",
+   "name": "Strategic Management Journal",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_strategic-management-society",
+   "slug": "strategic-management-society",
+   "name": "Strategic Management Society",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_strategy-business",
+   "slug": "strategy-business",
+   "name": "strategy+business",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_stripe",
    "slug": "stripe",
    "name": "Stripe",
@@ -2192,6 +2280,17 @@
    "maps": []
   },
   {
+   "id": "o_tech-eu",
+   "slug": "tech-eu",
+   "name": "Tech.eu",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_techcrunch",
    "slug": "techcrunch",
    "name": "TechCrunch",
@@ -2199,7 +2298,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 24,
+   "contents": 25,
    "maps": []
   },
   {
@@ -2298,7 +2397,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 2,
+   "contents": 3,
    "maps": []
   },
   {
@@ -2310,6 +2409,28 @@
    "country": null,
    "people": 1,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_tnw",
+   "slug": "tnw",
+   "name": "TNW",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_tnw-the-next-web",
+   "slug": "tnw-the-next-web",
+   "name": "TNW, The Next Web",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
