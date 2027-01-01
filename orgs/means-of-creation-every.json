@@ -1,0 +1,26 @@
+{
+ "id": "o_means-of-creation-every",
+ "slug": "means-of-creation-every",
+ "name": "Means of Creation, Every",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "podcast",
+   "mediumName": "Podcast",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_02b5da5dedf3",
+     "title": "All Things Technology, Film, and Media, with Eugene Wei",
+     "url": "https://every.to/means-of-creation/all-things-technology-film-and-media-with-eugene-wei",
+     "medium": "podcast",
+     "date": "2020-12"
+    }
+   ]
+  }
+ ]
+}

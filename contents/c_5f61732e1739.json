@@ -1,0 +1,28 @@
+{
+ "id": "c_5f61732e1739",
+ "title": "To Deny Oneself Is a Luxury",
+ "url": "https://reallifemag.com/dispatches/to-deny-oneself-is-a-luxury/",
+ "medium": "press",
+ "date": "2019-03-08",
+ "host": "reallifemag.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_real-life",
+   "slug": "real-life",
+   "name": "Real Life"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "status-as-a-service"
+ ]
+}

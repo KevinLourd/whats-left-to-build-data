@@ -1,0 +1,26 @@
+{
+ "id": "o_arxiv",
+ "slug": "arxiv",
+ "name": "arXiv",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_7fb151513cfb",
+     "title": "Long-run User Value Optimization in Recommender Systems through Content Creation Modeling",
+     "url": "https://arxiv.org/pdf/2204.11421",
+     "medium": "paper",
+     "date": "2022-04"
+    }
+   ]
+  }
+ ]
+}

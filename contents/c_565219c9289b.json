@@ -1,0 +1,28 @@
+{
+ "id": "c_565219c9289b",
+ "title": "Paying Attention",
+ "url": "https://karthikecon.github.io/karthiksrinivasan.org/paying_attention.pdf",
+ "medium": "paper",
+ "date": "",
+ "host": "karthikecon.github.io",
+ "mediumName": "Paper",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_karthik-srinivasan-chicago-booth",
+   "slug": "karthik-srinivasan-chicago-booth",
+   "name": "Karthik Srinivasan, Chicago Booth"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "status-as-a-service"
+ ]
+}

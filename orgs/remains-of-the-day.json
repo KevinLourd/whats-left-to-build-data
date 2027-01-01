@@ -1,0 +1,33 @@
+{
+ "id": "o_remains-of-the-day",
+ "slug": "remains-of-the-day",
+ "name": "Remains of the Day",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "blog",
+   "mediumName": "Blog",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_49a2566d4313",
+     "title": "TikTok and the Sorting Hat",
+     "url": "https://www.eugenewei.com/blog/2020/8/3/tiktok-and-the-sorting-hat",
+     "medium": "blog",
+     "date": "2020-08-03"
+    },
+    {
+     "id": "c_00f4b9fdeb2a",
+     "title": "Status as a Service (StaaS)",
+     "url": "https://www.eugenewei.com/blog/2019/2/19/status-as-a-service",
+     "medium": "blog",
+     "date": "2019-02-26"
+    }
+   ]
+  }
+ ]
+}

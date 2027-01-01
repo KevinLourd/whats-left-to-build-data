@@ -1,0 +1,28 @@
+{
+ "id": "c_c42b83e6f20d",
+ "title": "Teens, Social Media & Technology Overview 2015",
+ "url": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/04/PI_TeensandTech_Update2015_0409151.pdf",
+ "medium": "company",
+ "date": "2015-04-09",
+ "host": "pewresearch.org",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_pew-research-center",
+   "slug": "pew-research-center",
+   "name": "Pew Research Center"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "status-as-a-service"
+ ]
+}

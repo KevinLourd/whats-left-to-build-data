@@ -1,0 +1,33 @@
+{
+ "id": "o_music-ally",
+ "slug": "music-ally",
+ "name": "Music Ally",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_75edc5986cf1",
+     "title": "Snapchat ended Q3 2026 with 495 million daily active users",
+     "url": "https://musically.com/2026/11/05/snapchat-ended-q3-2026-with-495-million-daily-active-users/",
+     "medium": "press",
+     "date": "2026-11-05"
+    },
+    {
+     "id": "c_324a7db19c99",
+     "title": "Instagram boss: 'Authenticity is becoming infinitely reproducible'",
+     "url": "https://musically.com/2026/01/05/instagram-boss-authenticity-is-becoming-infinitely-reproducible/",
+     "medium": "press",
+     "date": "2026-01-05"
+    }
+   ]
+  }
+ ]
+}

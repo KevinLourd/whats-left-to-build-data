@@ -1,0 +1,28 @@
+{
+ "id": "c_00f4b9fdeb2a",
+ "title": "Status as a Service (StaaS)",
+ "url": "https://www.eugenewei.com/blog/2019/2/19/status-as-a-service",
+ "medium": "blog",
+ "date": "2019-02-26",
+ "host": "eugenewei.com",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_remains-of-the-day",
+   "slug": "remains-of-the-day",
+   "name": "Remains of the Day"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "status-as-a-service"
+ ]
+}

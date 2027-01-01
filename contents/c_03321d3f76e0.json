@@ -1,0 +1,28 @@
+{
+ "id": "c_03321d3f76e0",
+ "title": "Facebook is shutting down Lasso, its TikTok clone",
+ "url": "https://techcrunch.com/2020/07/01/lasso-facebook-tiktok-shut-down/",
+ "medium": "press",
+ "date": "2020-07-01",
+ "host": "techcrunch.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_techcrunch",
+   "slug": "techcrunch",
+   "name": "TechCrunch"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "status-as-a-service"
+ ]
+}

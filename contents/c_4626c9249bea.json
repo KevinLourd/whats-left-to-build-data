@@ -1,0 +1,28 @@
+{
+ "id": "c_4626c9249bea",
+ "title": "Teens, Social Media and Technology 2023",
+ "url": "https://www.pewresearch.org/internet/2023/12/11/teens-social-media-and-technology-2023/",
+ "medium": "report",
+ "date": "2023-12-11",
+ "host": "pewresearch.org",
+ "mediumName": "Report",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_pew-research-center",
+   "slug": "pew-research-center",
+   "name": "Pew Research Center"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "status-as-a-service"
+ ]
+}

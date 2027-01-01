@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 329,
+ "count": 347,
  "contents": [
   {
    "id": "c_eb3bbaf1174c",
@@ -267,6 +267,14 @@
    "about": "Atlassian, sec.gov"
   },
   {
+   "id": "c_75edc5986cf1",
+   "title": "Snapchat ended Q3 2026 with 495 million daily active users",
+   "url": "https://musically.com/2026/11/05/snapchat-ended-q3-2026-with-495-million-daily-active-users/",
+   "medium": "press",
+   "date": "2026-11-05",
+   "about": "Music Ally, musically.com"
+  },
+  {
    "id": "c_460c1ec62c14",
    "title": "Incorporated companies in the UK: July to September 2026",
    "url": "https://www.gov.uk/government/statistics/incorporated-companies-in-the-uk-july-to-september-2026/incorporated-companies-in-the-uk-july-to-september-2026",
@@ -393,6 +401,14 @@
    "medium": "blog",
    "date": "2026-09-09",
    "about": "Pieter Levels, levels.io"
+  },
+  {
+   "id": "c_2f24113986b6",
+   "title": "Douyin overtakes WeChat in average time spent per user for the first time",
+   "url": "https://technode.com/2026/09/09/douyin-overtakes-wechat-average-time-spent-per-user/",
+   "medium": "press",
+   "date": "2026-09-09",
+   "about": "TechNode, technode.com"
   },
   {
    "id": "c_031eb2727742",
@@ -971,6 +987,14 @@
    "about": "Julien Danjou, julien.danjou.info"
   },
   {
+   "id": "c_b301b7d0fab7",
+   "title": "OpenAI Will Shut Down Sora Video App",
+   "url": "https://variety.com/2026/digital/news/openai-shutting-down-sora-video-disney-1236698277/",
+   "medium": "press",
+   "date": "2026-03-24",
+   "about": "Variety, variety.com"
+  },
+  {
    "id": "c_59b752eadc04",
    "title": "The bespoke software revolution? I'm not buying it.",
    "url": "https://world.hey.com/jason/the-bespoke-software-revolution-i-m-not-buying-it-4bfad9ec",
@@ -1243,6 +1267,14 @@
    "about": "Kailash Nadh, nadh.in"
   },
   {
+   "id": "c_e449ef0ca527",
+   "title": "OpenAI's Sora app is struggling after its stellar launch",
+   "url": "https://techcrunch.com/2026/01/29/openais-sora-app-is-struggling-after-its-stellar-launch/",
+   "medium": "press",
+   "date": "2026-01-29",
+   "about": "TechCrunch, techcrunch.com"
+  },
+  {
    "id": "c_6e28e377fb9b",
    "title": "ServiceNow Reports Fourth Quarter and Full-Year 2025 Financial Results",
    "url": "https://investor.servicenow.com/news/news-details/2026/ServiceNow-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results-Board-of-Directors-Authorizes-Additional-5B-for-Share-Repurchase-Program/default.aspx",
@@ -1289,6 +1321,14 @@
    "medium": "substack",
    "date": "2026-01-07",
    "about": "Ethan Mollick, oneusefulthing.org"
+  },
+  {
+   "id": "c_324a7db19c99",
+   "title": "Instagram boss: 'Authenticity is becoming infinitely reproducible'",
+   "url": "https://musically.com/2026/01/05/instagram-boss-authenticity-is-becoming-infinitely-reproducible/",
+   "medium": "press",
+   "date": "2026-01-05",
+   "about": "Music Ally, musically.com"
   },
   {
    "id": "c_d70f70d507ad",
@@ -1355,6 +1395,14 @@
    "about": "ChartMogul, chartmogul.com"
   },
   {
+   "id": "c_0e93b01fa425",
+   "title": "Teens, Social Media and AI Chatbots 2025",
+   "url": "https://www.pewresearch.org/internet/2025/12/09/teens-social-media-and-ai-chatbots-2025/",
+   "medium": "company",
+   "date": "2025-12-09",
+   "about": "Pew Research Center, pewresearch.org"
+  },
+  {
    "id": "c_49f2277eee09",
    "title": "Techstars portfolio, archived page",
    "url": "https://web.archive.org/web/20251201061935/https://www.techstars.com/portfolio",
@@ -1369,6 +1417,14 @@
    "medium": "press",
    "date": "2025-11-19",
    "about": "SiliconANGLE, siliconangle.com"
+  },
+  {
+   "id": "c_75110d9603f2",
+   "title": "Federal Trade Commission v. Meta Platforms, Inc., course excerpt",
+   "url": "https://picker.uchicago.edu/antitrust/Supplement5.pdf",
+   "medium": "official",
+   "date": "2025-11-18",
+   "about": "US District Court, District of Columbia, excerpt by the University of Chicago, picker.uchicago.edu"
   },
   {
    "id": "c_d0f2fcb57af0",
@@ -1619,6 +1675,14 @@
    "about": "Georgia Tech Scheller College, scheller.gatech.edu"
   },
   {
+   "id": "c_53d5db5b9dfc",
+   "title": "Teens, Social Media and Technology 2024",
+   "url": "https://www.pewresearch.org/internet/2024/12/12/teens-social-media-and-technology-2024/",
+   "medium": "report",
+   "date": "2024-12-12",
+   "about": "Pew Research Center, pewresearch.org"
+  },
+  {
    "id": "c_c0a5cf0c6c47",
    "title": "Klarna Didn't Replace Salesforce & Workday with AI",
    "url": "https://cxtoday.com/klarna-didnt-replace-salesforce-it-replaced-them-with-alternative-saas-apps",
@@ -1739,6 +1803,14 @@
    "about": "Founders' Co-op, founderscoop.com"
   },
   {
+   "id": "c_4626c9249bea",
+   "title": "Teens, Social Media and Technology 2023",
+   "url": "https://www.pewresearch.org/internet/2023/12/11/teens-social-media-and-technology-2023/",
+   "medium": "report",
+   "date": "2023-12-11",
+   "about": "Pew Research Center, pewresearch.org"
+  },
+  {
    "id": "c_5fc3865a8854",
    "title": "Techstars portfolio, archived page",
    "url": "https://web.archive.org/web/20231206153030/https://www.techstars.com/portfolio",
@@ -1851,12 +1923,28 @@
    "about": "Y Combinator, ycombinator.com"
   },
   {
+   "id": "c_8ec96d4e6b88",
+   "title": "Teens, Social Media and Technology 2022",
+   "url": "https://www.pewresearch.org/internet/2022/08/10/teens-social-media-and-technology-2022/",
+   "medium": "company",
+   "date": "2022-08-10",
+   "about": "Pew Research Center, pewresearch.org"
+  },
+  {
    "id": "c_9f4bb1ddac2e",
    "title": "A New Interpretation of Productivity Growth Dynamics",
    "url": "https://www.nber.org/papers/w30267",
    "medium": "paper",
    "date": "2022-07",
    "about": "NBER, nber.org"
+  },
+  {
+   "id": "c_7fb151513cfb",
+   "title": "Long-run User Value Optimization in Recommender Systems through Content Creation Modeling",
+   "url": "https://arxiv.org/pdf/2204.11421",
+   "medium": "paper",
+   "date": "2022-04",
+   "about": "arXiv, arxiv.org"
   },
   {
    "id": "c_c97c27c4e769",
@@ -1947,12 +2035,36 @@
    "about": "Techstars, web.archive.org"
   },
   {
+   "id": "c_02b5da5dedf3",
+   "title": "All Things Technology, Film, and Media, with Eugene Wei",
+   "url": "https://every.to/means-of-creation/all-things-technology-film-and-media-with-eugene-wei",
+   "medium": "podcast",
+   "date": "2020-12",
+   "about": "Means of Creation, Every, every.to"
+  },
+  {
    "id": "c_ec498570da72",
    "title": "A review of the first eleven Techstars unicorns",
    "url": "https://davidgcohen.com/2020/09/19/a-review-of-the-first-eleven-techstars-unicorns/",
    "medium": "blog",
    "date": "2020-09-19",
    "about": "David G. Cohen, davidgcohen.com"
+  },
+  {
+   "id": "c_49a2566d4313",
+   "title": "TikTok and the Sorting Hat",
+   "url": "https://www.eugenewei.com/blog/2020/8/3/tiktok-and-the-sorting-hat",
+   "medium": "blog",
+   "date": "2020-08-03",
+   "about": "Remains of the Day, eugenewei.com"
+  },
+  {
+   "id": "c_03321d3f76e0",
+   "title": "Facebook is shutting down Lasso, its TikTok clone",
+   "url": "https://techcrunch.com/2020/07/01/lasso-facebook-tiktok-shut-down/",
+   "medium": "press",
+   "date": "2020-07-01",
+   "about": "TechCrunch, techcrunch.com"
   },
   {
    "id": "c_4360478e95ca",
@@ -2035,6 +2147,22 @@
    "about": "TechCrunch, techcrunch.com"
   },
   {
+   "id": "c_5f61732e1739",
+   "title": "To Deny Oneself Is a Luxury",
+   "url": "https://reallifemag.com/dispatches/to-deny-oneself-is-a-luxury/",
+   "medium": "press",
+   "date": "2019-03-08",
+   "about": "Real Life, reallifemag.com"
+  },
+  {
+   "id": "c_00f4b9fdeb2a",
+   "title": "Status as a Service (StaaS)",
+   "url": "https://www.eugenewei.com/blog/2019/2/19/status-as-a-service",
+   "medium": "blog",
+   "date": "2019-02-26",
+   "about": "Remains of the Day, eugenewei.com"
+  },
+  {
    "id": "c_d4cafaf06174",
    "title": "Quarterly Retail E-commerce Sales, 4th quarter 2018",
    "url": "https://www2.census.gov/retail/releases/historical/ecomm/18q4.pdf",
@@ -2081,6 +2209,14 @@
    "medium": "blog",
    "date": "2016-11",
    "about": "Brad Feld, feld.com"
+  },
+  {
+   "id": "c_c42b83e6f20d",
+   "title": "Teens, Social Media & Technology Overview 2015",
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/04/PI_TeensandTech_Update2015_0409151.pdf",
+   "medium": "company",
+   "date": "2015-04-09",
+   "about": "Pew Research Center, pewresearch.org"
   },
   {
    "id": "c_79e288145f68",
@@ -2529,6 +2665,14 @@
    "medium": "official",
    "date": null,
    "about": "Silicon Flatirons, siliconflatirons.org"
+  },
+  {
+   "id": "c_565219c9289b",
+   "title": "Paying Attention",
+   "url": "https://karthikecon.github.io/karthiksrinivasan.org/paying_attention.pdf",
+   "medium": "paper",
+   "date": "",
+   "about": "Karthik Srinivasan, Chicago Booth, karthikecon.github.io"
   },
   {
    "id": "c_448057150a60",

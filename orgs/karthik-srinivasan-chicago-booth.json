@@ -1,0 +1,26 @@
+{
+ "id": "o_karthik-srinivasan-chicago-booth",
+ "slug": "karthik-srinivasan-chicago-booth",
+ "name": "Karthik Srinivasan, Chicago Booth",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "paper",
+   "mediumName": "Paper",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_565219c9289b",
+     "title": "Paying Attention",
+     "url": "https://karthikecon.github.io/karthiksrinivasan.org/paying_attention.pdf",
+     "medium": "paper",
+     "date": ""
+    }
+   ]
+  }
+ ]
+}
