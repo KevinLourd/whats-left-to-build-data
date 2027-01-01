@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 628,
+ "count": 643,
  "contents": [
   {
    "id": "c_7fcc8526ef74",
@@ -257,6 +257,14 @@
    "medium": "podcast",
    "date": "2026-12-04",
    "about": "Jason Fried, every.to"
+  },
+  {
+   "id": "c_c02b9feb229a",
+   "title": "Top 10 richest people in the world",
+   "url": "https://www.forbes.com.au/news/billionaires/top-10-richest-people-in-the-world-may-2026/",
+   "medium": "press",
+   "date": "2026-12-02",
+   "about": "Forbes Australia, forbes.com.au"
   },
   {
    "id": "c_9c921a3b6afc",
@@ -649,6 +657,14 @@
    "medium": "podcast",
    "date": "2026-10-20",
    "about": "Rob Walling, startupsfortherestofus.com"
+  },
+  {
+   "id": "c_3c94bb281e95",
+   "title": "Tesla Just Put a $158 Billion Price Tag on Elon Musk’s Pay for Last Year",
+   "url": "https://247wallst.com/investing/2026/10/20/tesla-just-put-a-158-billion-price-tag-on-elon-musks-pay-for-last-year",
+   "medium": "press",
+   "date": "2026-10-20",
+   "about": "24/7 Wall St., 247wallst.com"
   },
   {
    "id": "c_9f7548a861a1",
@@ -1259,6 +1275,14 @@
    "about": "Charity Majors, charity.wtf"
   },
   {
+   "id": "c_65229ea3e3f6",
+   "title": "Elon Musk becomes world’s first trillionaire: What that means in real terms",
+   "url": "https://www.kxan.com/news/elon-musk-becomes-worlds-first-trillionaire-what-that-means-in-real-terms/amp/",
+   "medium": "press",
+   "date": "2026-06-12",
+   "about": "The Associated Press, on KXAN, kxan.com"
+  },
+  {
    "id": "c_9ed0379962f0",
    "title": "In the Age of AI, You Need a Point of View",
    "url": "https://aprildunford.substack.com/p/in-the-age-of-ai-you-need-a-point",
@@ -1497,6 +1521,14 @@
    "medium": "company",
    "date": "2026-04-29",
    "about": "Microsoft, microsoft.com"
+  },
+  {
+   "id": "c_c18ad73c379b",
+   "title": "A Return to Code",
+   "url": "https://nav.al/code",
+   "medium": "podcast",
+   "date": "2026-04-28",
+   "about": "Naval, nav.al"
   },
   {
    "id": "c_ad9687240d18",
@@ -2355,6 +2387,14 @@
    "about": "Techstars, web.archive.org"
   },
   {
+   "id": "c_4235565c77e3",
+   "title": "Solo Founders Report 2025",
+   "url": "https://carta.com/data/solo-founders-report/",
+   "medium": "report",
+   "date": "2025-12",
+   "about": "Carta, carta.com"
+  },
+  {
    "id": "c_40b4ac00e6ff",
    "title": "OpenAI's expected losses before profit, Deutsche Bank",
    "url": "https://longbridge.com/en/news/268682291",
@@ -2553,6 +2593,14 @@
    "medium": "report",
    "date": "2025-08",
    "about": "Bessemer Venture Partners, bvp.com"
+  },
+  {
+   "id": "c_c14a7ad8a11d",
+   "title": "Naval’s \"Lies\": Unveiling the Truth Behind the Statements",
+   "url": "https://eu.36kr.com/en/p/3388250465173636",
+   "medium": "press",
+   "date": "2025-07-21",
+   "about": "36Kr, eu.36kr.com"
   },
   {
    "id": "c_bbdf08ab9cfe",
@@ -2987,6 +3035,14 @@
    "about": "US Securities and Exchange Commission, sec.gov"
   },
   {
+   "id": "c_c0815aab248c",
+   "title": "Spotify’s podcast exclusive days are over",
+   "url": "https://techcrunch.com/2024/02/02/spotifys-podcast-exclusive-days-are-over-as-joe-rogans-show-expands-to-other-platforms/",
+   "medium": "press",
+   "date": "2024-02-02",
+   "about": "TechCrunch, techcrunch.com"
+  },
+  {
    "id": "c_b9576d9518fd",
    "title": "My strategy to survive the generative AI era as an indie developer",
    "url": "https://www.devas.life/im-trying-to-sell-my-productive-vibes/",
@@ -3259,6 +3315,14 @@
    "about": "Notion Capital, Notion.vc"
   },
   {
+   "id": "c_af4bb1a25ab3",
+   "title": "AngelList raises $44 million from 10% of its customers",
+   "url": "https://fortune.com/2022/04/22/angellist-raises-44-million-from-10-percent-of-customer-base/",
+   "medium": "press",
+   "date": "2022-04-22",
+   "about": "Fortune, fortune.com"
+  },
+  {
    "id": "c_8836fb176c1a",
    "title": "Most money pledged for a Kickstarter project",
    "url": "https://www.guinnessworldrecords.com/world-records/108388-most-money-pledged-for-a-kickstarter-project",
@@ -3337,6 +3401,14 @@
    "medium": "company",
    "date": "2022",
    "about": "Y Combinator, web.archive.org"
+  },
+  {
+   "id": "c_729f595bbf9c",
+   "title": "2022 Year in Review",
+   "url": "https://www.angellist.com/2022",
+   "medium": "company",
+   "date": "2022",
+   "about": "AngelList, angellist.com"
   },
   {
    "id": "c_7fb184b230cd",
@@ -3571,6 +3643,14 @@
    "about": "Y Combinator, web.archive.org"
   },
   {
+   "id": "c_f033db2ae61b",
+   "title": "How to Get Rich",
+   "url": "https://nav.al/rich",
+   "medium": "podcast",
+   "date": "2019-12-28",
+   "about": "Naval, nav.al"
+  },
+  {
    "id": "c_4df24e3ce4c7",
    "title": "Techstars's new CEO on the state of the famed accelerator",
    "url": "https://techcrunch.com/2019/11/27/techstarss-new-ceo-on-the-state-of-the-famed-accelerator-and-whats-next-for-2020",
@@ -3707,6 +3787,14 @@
    "about": "Hacker News, news.ycombinator.com"
   },
   {
+   "id": "c_a03e7ed83bef",
+   "title": "Capitalists in the Twenty-First Century",
+   "url": "https://www.nber.org/papers/w25442",
+   "medium": "paper",
+   "date": "2019",
+   "about": "NBER, nber.org"
+  },
+  {
    "id": "c_6cc890c308d3",
    "title": "Curb your enthusiasm: Optimistic entrepreneurs earn less",
    "url": "https://econpapers.repec.org/RePEc:eee:eecrev:v:111:y:2019:i:c:p:53-69",
@@ -3753,6 +3841,14 @@
    "medium": "press",
    "date": "2018-09-27",
    "about": "Tech.eu, tech.eu"
+  },
+  {
+   "id": "c_10da6b1372d2",
+   "title": "How to Get Rich (without getting lucky)",
+   "url": "https://x.com/naval/status/1002103360646823936",
+   "medium": "official",
+   "date": "2018-05-31",
+   "about": "Naval, x.com"
   },
   {
    "id": "c_ca4f6ee1f591",
@@ -4283,6 +4379,14 @@
    "about": "Om Malik, om.co"
   },
   {
+   "id": "c_37bf07ced186",
+   "title": "The Burden of the Nondiversifiable Risk of Entrepreneurship",
+   "url": "https://econpapers.repec.org/RePEc:aea:aecrev:v:100:y:2010:i:3:p:1163-94",
+   "medium": "paper",
+   "date": "2010",
+   "about": "American Economic Review, econpapers.repec.org"
+  },
+  {
    "id": "c_6148baf1c20a",
    "title": "Happy Birthday, Digital Advertising!",
    "url": "http://web.archive.org/web/2012/http://adage.com/article/digitalnext/happy-birthday-digital-advertising/139964/",
@@ -4409,6 +4513,22 @@
    "medium": "official",
    "date": "2006",
    "about": "US Securities and Exchange Commission, sec.gov"
+  },
+  {
+   "id": "c_14863366c516",
+   "title": "Epinions Settles Stockholder Lawsuit",
+   "url": "https://personal.ericgoldman.org/epinions_settle/",
+   "medium": "blog",
+   "date": "2005-12-09",
+   "about": "Eric Goldman, personal.ericgoldman.org"
+  },
+  {
+   "id": "c_6d8a016a3ed5",
+   "title": "Ravikant v. Tolia",
+   "url": "https://personal.ericgoldman.org/ravikant_v_toli/",
+   "medium": "blog",
+   "date": "2005-02-07",
+   "about": "Eric Goldman, personal.ericgoldman.org"
   },
   {
    "id": "c_a96b5df5c134",

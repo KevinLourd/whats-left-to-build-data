@@ -1,0 +1,26 @@
+{
+ "id": "o_angellist",
+ "slug": "angellist",
+ "name": "AngelList",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_729f595bbf9c",
+     "title": "2022 Year in Review",
+     "url": "https://www.angellist.com/2022",
+     "medium": "company",
+     "date": "2022"
+    }
+   ]
+  }
+ ]
+}

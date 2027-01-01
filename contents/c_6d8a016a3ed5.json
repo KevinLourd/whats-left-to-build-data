@@ -1,0 +1,28 @@
+{
+ "id": "c_6d8a016a3ed5",
+ "title": "Ravikant v. Tolia",
+ "url": "https://personal.ericgoldman.org/ravikant_v_toli/",
+ "medium": "blog",
+ "date": "2005-02-07",
+ "host": "personal.ericgoldman.org",
+ "mediumName": "Blog",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_eric-goldman",
+   "slug": "eric-goldman",
+   "name": "Eric Goldman"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "how-to-get-rich"
+ ]
+}

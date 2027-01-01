@@ -11,7 +11,7 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 1,
+   "count": 2,
    "contents": [
     {
      "id": "c_ad15604dab50",
@@ -19,6 +19,13 @@
      "url": "https://247wallst.com/investing/2026/11/19/sam-altman-owns-no-direct-stake-in-openai-and-now-he-regrets-it/",
      "medium": "press",
      "date": "2026-11-19"
+    },
+    {
+     "id": "c_3c94bb281e95",
+     "title": "Tesla Just Put a $158 Billion Price Tag on Elon Musk’s Pay for Last Year",
+     "url": "https://247wallst.com/investing/2026/10/20/tesla-just-put-a-158-billion-price-tag-on-elon-musks-pay-for-last-year",
+     "medium": "press",
+     "date": "2026-10-20"
     }
    ]
   }

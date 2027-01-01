@@ -1,0 +1,26 @@
+{
+ "id": "o_carta",
+ "slug": "carta",
+ "name": "Carta",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "report",
+   "mediumName": "Report",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_4235565c77e3",
+     "title": "Solo Founders Report 2025",
+     "url": "https://carta.com/data/solo-founders-report/",
+     "medium": "report",
+     "date": "2025-12"
+    }
+   ]
+  }
+ ]
+}

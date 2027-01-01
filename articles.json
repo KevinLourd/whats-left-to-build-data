@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 19,
+ "count": 20,
  "articles": [
   {
    "slug": "why-start-a-company-now",
@@ -140,6 +140,16 @@
    "hero": {
     "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/law-of-shitty-clickthroughs-57ca13a0a51d5478.jpg",
     "alt": "Four falling bars. The share of viewers who clicked on a web banner was 2% in 1995, about 1% in 1997, 0.5% in 1998 and 0.2% in 2000."
+   }
+  },
+  {
+   "slug": "how-to-get-rich",
+   "title": "How to Get Rich, Naval Ravikant on owning instead of selling hours",
+   "summary": "The first person ever worth a trillion dollars draws no salary at Tesla: the fortune is in shares. Naval Ravikant's podcast says why pay for hours never makes anyone rich. What it explains, what luck does, and why most founders still leave with nothing.",
+   "date": "2027-01-01",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/how-to-get-rich-18c16c401b33d19a.jpg",
+    "alt": "Bar chart: the money that customers hold through AngelList, co-founded by Naval Ravikant, went from about 3 billion dollars in 2020 to 10 in 2021 and 14.7 in 2022."
    }
   },
   {

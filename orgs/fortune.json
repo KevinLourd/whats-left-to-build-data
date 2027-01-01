@@ -11,7 +11,7 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 10,
+   "count": 11,
    "contents": [
     {
      "id": "c_b7ce9b4d0e07",
@@ -61,6 +61,13 @@
      "url": "https://fortune.com/2023/09/29/blue-apron-is-sold-for-103-million-it-was-once-valued-at-1-9-billion/",
      "medium": "press",
      "date": "2023-09-29"
+    },
+    {
+     "id": "c_af4bb1a25ab3",
+     "title": "AngelList raises $44 million from 10% of its customers",
+     "url": "https://fortune.com/2022/04/22/angellist-raises-44-million-from-10-percent-of-customer-base/",
+     "medium": "press",
+     "date": "2022-04-22"
     },
     {
      "id": "c_4c800cca5d39",

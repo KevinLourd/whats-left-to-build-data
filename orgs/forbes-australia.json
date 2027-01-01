@@ -1,0 +1,26 @@
+{
+ "id": "o_forbes-australia",
+ "slug": "forbes-australia",
+ "name": "Forbes Australia",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_c02b9feb229a",
+     "title": "Top 10 richest people in the world",
+     "url": "https://www.forbes.com.au/news/billionaires/top-10-richest-people-in-the-world-may-2026/",
+     "medium": "press",
+     "date": "2026-12-02"
+    }
+   ]
+  }
+ ]
+}

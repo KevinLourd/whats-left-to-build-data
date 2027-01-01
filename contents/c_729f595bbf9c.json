@@ -1,0 +1,28 @@
+{
+ "id": "c_729f595bbf9c",
+ "title": "2022 Year in Review",
+ "url": "https://www.angellist.com/2022",
+ "medium": "company",
+ "date": "2022",
+ "host": "angellist.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_angellist",
+   "slug": "angellist",
+   "name": "AngelList"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "how-to-get-rich"
+ ]
+}

@@ -11,7 +11,7 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 32,
+   "count": 33,
    "contents": [
     {
      "id": "c_28175a595e60",
@@ -110,6 +110,13 @@
      "url": "https://techcrunch.com/2024/04/29/inside-the-cold-war-at-techstars-as-ceo-maelle-gavet-hires-fires-fights-to-force-change",
      "medium": "press",
      "date": "2024-04-29"
+    },
+    {
+     "id": "c_c0815aab248c",
+     "title": "Spotify’s podcast exclusive days are over",
+     "url": "https://techcrunch.com/2024/02/02/spotifys-podcast-exclusive-days-are-over-as-joe-rogans-show-expands-to-other-platforms/",
+     "medium": "press",
+     "date": "2024-02-02"
     },
     {
      "id": "c_287d473300c3",

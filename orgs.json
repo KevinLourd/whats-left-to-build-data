@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 317,
+ "count": 325,
  "orgs": [
   {
    "id": "o_19fortyfive",
@@ -17,6 +17,17 @@
    "id": "o_24-7-wall-st",
    "slug": "24-7-wall-st",
    "name": "24/7 Wall St.",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_36kr",
+   "slug": "36kr",
+   "name": "36Kr",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -245,6 +256,17 @@
    "maps": []
   },
   {
+   "id": "o_american-economic-review",
+   "slug": "american-economic-review",
+   "name": "American Economic Review",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_andreessen-horowitz",
    "slug": "andreessen-horowitz",
    "name": "Andreessen Horowitz",
@@ -264,6 +286,17 @@
    "country": null,
    "people": 0,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_angellist",
+   "slug": "angellist",
+   "name": "AngelList",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -479,6 +512,17 @@
    "id": "o_carscoops",
    "slug": "carscoops",
    "name": "Carscoops",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_carta",
+   "slug": "carta",
+   "name": "Carta",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -1026,6 +1070,17 @@
    "maps": []
   },
   {
+   "id": "o_eric-goldman",
+   "slug": "eric-goldman",
+   "name": "Eric Goldman",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 2,
+   "maps": []
+  },
+  {
    "id": "o_european-economic-review",
    "slug": "european-economic-review",
    "name": "European Economic Review",
@@ -1147,6 +1202,17 @@
    "maps": []
   },
   {
+   "id": "o_forbes-australia",
+   "slug": "forbes-australia",
+   "name": "Forbes Australia",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_forrester",
    "slug": "forrester",
    "name": "Forrester",
@@ -1165,7 +1231,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 11,
+   "contents": 12,
    "maps": []
   },
   {
@@ -2027,6 +2093,17 @@
    "maps": []
   },
   {
+   "id": "o_naval",
+   "slug": "naval",
+   "name": "Naval",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 3,
+   "maps": []
+  },
+  {
    "id": "o_nbc-news",
    "slug": "nbc-news",
    "name": "NBC News",
@@ -2045,7 +2122,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 3,
+   "contents": 4,
    "maps": []
   },
   {
@@ -2925,7 +3002,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 32,
+   "contents": 33,
    "maps": []
   },
   {
@@ -2959,6 +3036,17 @@
    "country": null,
    "people": 0,
    "contents": 13,
+   "maps": []
+  },
+  {
+   "id": "o_the-associated-press-on-kxan",
+   "slug": "the-associated-press-on-kxan",
+   "name": "The Associated Press, on KXAN",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {

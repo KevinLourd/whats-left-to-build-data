@@ -1,0 +1,28 @@
+{
+ "id": "c_f033db2ae61b",
+ "title": "How to Get Rich",
+ "url": "https://nav.al/rich",
+ "medium": "podcast",
+ "date": "2019-12-28",
+ "host": "nav.al",
+ "mediumName": "Podcast",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_naval",
+   "slug": "naval",
+   "name": "Naval"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "how-to-get-rich"
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "o_naval",
+ "slug": "naval",
+ "name": "Naval",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "podcast",
+   "mediumName": "Podcast",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_c18ad73c379b",
+     "title": "A Return to Code",
+     "url": "https://nav.al/code",
+     "medium": "podcast",
+     "date": "2026-04-28"
+    },
+    {
+     "id": "c_f033db2ae61b",
+     "title": "How to Get Rich",
+     "url": "https://nav.al/rich",
+     "medium": "podcast",
+     "date": "2019-12-28"
+    }
+   ]
+  },
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_10da6b1372d2",
+     "title": "How to Get Rich (without getting lucky)",
+     "url": "https://x.com/naval/status/1002103360646823936",
+     "medium": "official",
+     "date": "2018-05-31"
+    }
+   ]
+  }
+ ]
+}

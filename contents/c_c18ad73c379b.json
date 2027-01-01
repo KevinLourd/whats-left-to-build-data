@@ -1,0 +1,28 @@
+{
+ "id": "c_c18ad73c379b",
+ "title": "A Return to Code",
+ "url": "https://nav.al/code",
+ "medium": "podcast",
+ "date": "2026-04-28",
+ "host": "nav.al",
+ "mediumName": "Podcast",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_naval",
+   "slug": "naval",
+   "name": "Naval"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "how-to-get-rich"
+ ]
+}

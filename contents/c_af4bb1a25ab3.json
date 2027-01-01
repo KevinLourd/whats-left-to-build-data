@@ -1,0 +1,28 @@
+{
+ "id": "c_af4bb1a25ab3",
+ "title": "AngelList raises $44 million from 10% of its customers",
+ "url": "https://fortune.com/2022/04/22/angellist-raises-44-million-from-10-percent-of-customer-base/",
+ "medium": "press",
+ "date": "2022-04-22",
+ "host": "fortune.com",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_fortune",
+   "slug": "fortune",
+   "name": "Fortune"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "how-to-get-rich"
+ ]
+}
