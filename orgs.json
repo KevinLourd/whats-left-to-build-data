@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 111,
+ "count": 110,
  "orgs": [
   {
    "id": "o_37signals",
@@ -501,17 +501,6 @@
    "id": "o_github",
    "slug": "github",
    "name": "GitHub",
-   "kinds": [],
-   "domain": null,
-   "country": null,
-   "people": 0,
-   "contents": 1,
-   "maps": []
-  },
-  {
-   "id": "o_global-entrepreneurship-monitor",
-   "slug": "global-entrepreneurship-monitor",
-   "name": "Global Entrepreneurship Monitor",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -1055,7 +1044,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 14,
+   "contents": 13,
    "maps": []
   },
   {

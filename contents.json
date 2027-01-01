@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 234,
+ "count": 232,
  "contents": [
   {
    "id": "c_eb3bbaf1174c",
@@ -643,14 +643,6 @@
    "about": "NYU Stern, stern.nyu.edu"
   },
   {
-   "id": "c_598d1e2e5892",
-   "title": "The App Store is booming again, and AI may be why",
-   "url": "https://techcrunch.com/2026/04/18/the-app-store-is-booming-again-and-ai-may-be-why/",
-   "medium": "company",
-   "date": "2026-04-18",
-   "about": "TechCrunch, techcrunch.com"
-  },
-  {
    "id": "c_742d45bed3e4",
    "title": "Como sobreviver ao SaaSpocalypse? Investidores e fundadores opinam",
    "url": "https://startups.com.br/negocios/saas/como-sobreviver-ao-saaspocalypse-investidores-e-fundadores-opinam/",
@@ -809,14 +801,6 @@
    "medium": "substack",
    "date": "2026-02-27",
    "about": "Christoph Janz, writing.pointnine.com"
-  },
-  {
-   "id": "c_fd8a08d6031b",
-   "title": "GEM 2025/2026 Global Report: From Uncertainty To Opportunity",
-   "url": "https://assets.pulsefoundation.be/docs/2026/01/gem-2025-2026-global-report.pdf",
-   "medium": "company",
-   "date": "2026-02-26",
-   "about": "Global Entrepreneurship Monitor, assets.pulsefoundation.be"
   },
   {
    "id": "c_66ac31d272e2",
