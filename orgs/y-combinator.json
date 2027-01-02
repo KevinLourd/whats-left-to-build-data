@@ -42,6 +42,13 @@
      "date": "2026-12-29"
     },
     {
+     "id": "c_c45bff67ee92",
+     "title": "Stripe",
+     "url": "https://www.ycombinator.com/companies/stripe",
+     "medium": "company",
+     "date": "2026-11-24"
+    },
+    {
      "id": "c_45e1f718969e",
      "title": "Adding Canada Back to Our List of Accepted Countries of Incorporation",
      "url": "https://www.ycombinator.com/blog/adding-canada-back",
@@ -164,13 +171,6 @@
      "id": "c_e97943c774f8",
      "title": "Flock Safety",
      "url": "https://www.ycombinator.com/companies/flock-safety",
-     "medium": "company",
-     "date": null
-    },
-    {
-     "id": "c_c45bff67ee92",
-     "title": "Stripe",
-     "url": "https://www.ycombinator.com/companies/stripe",
      "medium": "company",
      "date": null
     },

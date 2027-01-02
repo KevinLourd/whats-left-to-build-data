@@ -3,6 +3,16 @@
  "count": 21,
  "articles": [
   {
+   "slug": "what-happens-to-saas",
+   "title": "Salesforce has never sold more, and its shares lost 41% in 2026",
+   "summary": "Companies are keeping the software they rent, and some need fewer users for it now that AI agents do part of the work. Salesforce shows both sides at once. What a client with half the staff would pay, what became of four who left, and which sellers are safer.",
+   "date": "2027-01-02",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/what-happens-to-saas-992f4e4337fab418.jpg",
+    "alt": "Bar chart: the yearly sales of Salesforce rose every year, from $10.5 billion in the year to January 2018 to $41.5 billion in the year to January 2026."
+   }
+  },
+  {
    "slug": "why-start-a-company-now",
    "title": "Requests to open a US business doubled. New employers did not move",
    "summary": "AI makes a first product cheap, and that was never the largest part of the bill. What American counts, a worked budget and the first results of people who started alone say about who should start a company now, and who should test in the evenings first.",
@@ -20,16 +30,6 @@
    "hero": {
     "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/why-software-is-eating-the-world-8ce2f31a40f54e53.jpg",
     "alt": "Bar chart: the online share of American retail sales rose every few years, from 4.7% in 2011 to 16.4% in 2025."
-   }
-  },
-  {
-   "slug": "what-happens-to-saas",
-   "title": "Salesforce has never sold more, and its shares lost 41% in 2026",
-   "summary": "Companies are keeping the software they rent, and some need fewer users for it now that AI agents do part of the work. Salesforce shows both sides at once. What a client with half the staff would pay, what became of four who left, and which sellers are safer.",
-   "date": "2027-01-01",
-   "hero": {
-    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/what-happens-to-saas-992f4e4337fab418.jpg",
-    "alt": "Bar chart: the yearly sales of Salesforce rose every year, from $10.5 billion in the year to January 2018 to $41.5 billion in the year to January 2026."
    }
   },
   {

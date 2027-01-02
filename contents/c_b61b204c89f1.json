@@ -1,0 +1,28 @@
+{
+ "id": "c_b61b204c89f1",
+ "title": "New AI tools tank software stocks",
+ "url": "https://ia.acs.org.au/article/2026/new-ai-tools-tank-software-stocks.html",
+ "medium": "press",
+ "date": "2026-02-10",
+ "host": "ia.acs.org.au",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_acs-information-age",
+   "slug": "acs-information-age",
+   "name": "ACS Information Age"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "what-happens-to-saas"
+ ]
+}

@@ -3,6 +3,17 @@
  "count": 25,
  "articles": [
   {
+   "slug": "what-happens-to-saas",
+   "title": "Salesforce has never sold more, and its shares lost 41% in 2026",
+   "summary": "Companies are keeping the software they rent, and some need fewer users for it now that AI agents do part of the work. Salesforce shows both sides at once. What a client with half the staff would pay, what became of four who left, and which sellers are safer.",
+   "date": "2027-01-02",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/what-happens-to-saas-992f4e4337fab418.jpg",
+    "alt": "Bar chart: the yearly sales of Salesforce rose every year, from $10.5 billion in the year to January 2018 to $41.5 billion in the year to January 2026."
+   },
+   "path": "/blog/what-happens-to-saas"
+  },
+  {
    "slug": "y-combinator",
    "title": "Y Combinator expected no money from its first eight startups",
    "summary": "Y Combinator gives very young companies $500,000 and three months of coaching for a small share of each. Airbnb and Stripe started there. How a summer experiment began, what its startups became, how many closed, and what other investors hold against it.",
@@ -34,17 +45,6 @@
     "alt": "Bar chart: the online share of American retail sales rose every few years, from 4.7% in 2011 to 16.4% in 2025."
    },
    "path": "/blog/why-software-is-eating-the-world"
-  },
-  {
-   "slug": "what-happens-to-saas",
-   "title": "Salesforce has never sold more, and its shares lost 41% in 2026",
-   "summary": "Companies are keeping the software they rent, and some need fewer users for it now that AI agents do part of the work. Salesforce shows both sides at once. What a client with half the staff would pay, what became of four who left, and which sellers are safer.",
-   "date": "2027-01-01",
-   "hero": {
-    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/what-happens-to-saas-992f4e4337fab418.jpg",
-    "alt": "Bar chart: the yearly sales of Salesforce rose every year, from $10.5 billion in the year to January 2018 to $41.5 billion in the year to January 2026."
-   },
-   "path": "/blog/what-happens-to-saas"
   },
   {
    "slug": "the-struggle",

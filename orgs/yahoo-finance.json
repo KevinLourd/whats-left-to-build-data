@@ -1,0 +1,26 @@
+{
+ "id": "o_yahoo-finance",
+ "slug": "yahoo-finance",
+ "name": "Yahoo Finance",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_c67d05248037",
+     "title": "IGV, historical prices",
+     "url": "https://finance.yahoo.com/quote/IGV/history/",
+     "medium": "company",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

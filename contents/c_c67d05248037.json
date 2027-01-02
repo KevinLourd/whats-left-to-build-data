@@ -1,0 +1,28 @@
+{
+ "id": "c_c67d05248037",
+ "title": "IGV, historical prices",
+ "url": "https://finance.yahoo.com/quote/IGV/history/",
+ "medium": "company",
+ "date": null,
+ "host": "finance.yahoo.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_yahoo-finance",
+   "slug": "yahoo-finance",
+   "name": "Yahoo Finance"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": [
+  "what-happens-to-saas"
+ ]
+}

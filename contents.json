@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 662,
+ "count": 664,
  "contents": [
   {
    "id": "c_d74bc0d8e22f",
@@ -441,6 +441,14 @@
    "medium": "press",
    "date": "2026-11-25",
    "about": "TechCrunch, techcrunch.com"
+  },
+  {
+   "id": "c_c45bff67ee92",
+   "title": "Stripe",
+   "url": "https://www.ycombinator.com/companies/stripe",
+   "medium": "company",
+   "date": "2026-11-24",
+   "about": "Y Combinator, ycombinator.com"
   },
   {
    "id": "c_9d0673168b41",
@@ -2017,6 +2025,14 @@
    "medium": "official",
    "date": "2026-02-11",
    "about": "HubSpot, sec.gov"
+  },
+  {
+   "id": "c_b61b204c89f1",
+   "title": "New AI tools tank software stocks",
+   "url": "https://ia.acs.org.au/article/2026/new-ai-tools-tank-software-stocks.html",
+   "medium": "press",
+   "date": "2026-02-10",
+   "about": "ACS Information Age, ia.acs.org.au"
   },
   {
    "id": "c_8d90a9f9e598",
@@ -4859,20 +4875,20 @@
    "about": "Andrew Chen, andrewchen.com"
   },
   {
+   "id": "c_c67d05248037",
+   "title": "IGV, historical prices",
+   "url": "https://finance.yahoo.com/quote/IGV/history/",
+   "medium": "company",
+   "date": null,
+   "about": "Yahoo Finance, finance.yahoo.com"
+  },
+  {
    "id": "c_c5f2417b7372",
    "title": "Profile of Jared Polis",
    "url": "https://www.westword.com/?p=40668537",
    "medium": "press",
    "date": null,
    "about": "Westword, westword.com"
-  },
-  {
-   "id": "c_c45bff67ee92",
-   "title": "Stripe",
-   "url": "https://www.ycombinator.com/companies/stripe",
-   "medium": "company",
-   "date": null,
-   "about": "Y Combinator, ycombinator.com"
   },
   {
    "id": "c_c455474a9cd4",
