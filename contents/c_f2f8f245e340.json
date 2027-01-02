@@ -1,0 +1,26 @@
+{
+ "id": "c_f2f8f245e340",
+ "title": "Treasury",
+ "url": "https://stripe.com/treasury",
+ "medium": "company",
+ "date": null,
+ "host": "stripe.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_stripe",
+   "slug": "stripe",
+   "name": "Stripe"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

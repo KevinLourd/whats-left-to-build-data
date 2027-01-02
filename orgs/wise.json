@@ -1,0 +1,26 @@
+{
+ "id": "o_wise",
+ "slug": "wise",
+ "name": "Wise",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_cb270fe62233",
+     "title": "Wise becomes first non-bank to be granted five licences in Thailand",
+     "url": "https://newsroom.wise.com/en-UKI/263427-wise-becomes-first-non-bank-to-be-granted-five-licences-in-thailand-accelerating-its-global-expansion-and-growth/",
+     "medium": "company",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

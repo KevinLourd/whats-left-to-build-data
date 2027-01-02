@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 338,
+ "count": 356,
  "orgs": [
   {
    "id": "o_19fortyfive",
@@ -176,6 +176,17 @@
    "country": null,
    "people": 0,
    "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_adyen",
+   "slug": "adyen",
+   "name": "Adyen",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -571,13 +582,24 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 2,
+   "contents": 3,
    "maps": []
   },
   {
    "id": "o_cbc-news",
    "slug": "cbc-news",
    "name": "CBC News",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_central-bank-of-ireland",
+   "slug": "central-bank-of-ireland",
+   "name": "Central Bank of Ireland",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -619,9 +641,31 @@
    "maps": []
   },
   {
+   "id": "o_checkout-com",
+   "slug": "checkout-com",
+   "name": "Checkout.com",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 2,
+   "maps": []
+  },
+  {
    "id": "o_chris-dixon",
    "slug": "chris-dixon",
    "name": "Chris Dixon",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_citrini-research",
+   "slug": "citrini-research",
+   "name": "Citrini Research",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -670,7 +714,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 4,
+   "contents": 5,
    "maps": []
   },
   {
@@ -759,6 +803,17 @@
    "country": null,
    "people": 0,
    "contents": 7,
+   "maps": []
+  },
+  {
+   "id": "o_cornell-legal-information-institute",
+   "slug": "cornell-legal-information-institute",
+   "name": "Cornell Legal Information Institute",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
    "maps": []
   },
   {
@@ -993,6 +1048,17 @@
    "maps": []
   },
   {
+   "id": "o_dwayne-gefferie",
+   "slug": "dwayne-gefferie",
+   "name": "Dwayne Gefferie",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_earendil",
    "slug": "earendil",
    "name": "Earendil",
@@ -1040,6 +1106,17 @@
    "id": "o_electronic-frontier-foundation",
    "slug": "electronic-frontier-foundation",
    "name": "Electronic Frontier Foundation",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_electronic-payments-international",
+   "slug": "electronic-payments-international",
+   "name": "Electronic Payments International",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -1147,6 +1224,17 @@
    "maps": []
   },
   {
+   "id": "o_european-union",
+   "slug": "european-union",
+   "name": "European Union",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_eurostat",
    "slug": "eurostat",
    "name": "Eurostat",
@@ -1202,6 +1290,17 @@
    "maps": []
   },
   {
+   "id": "o_faisal-khan-llc",
+   "slug": "faisal-khan-llc",
+   "name": "Faisal Khan LLC",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_faros",
    "slug": "faros",
    "name": "Faros",
@@ -1238,6 +1337,17 @@
    "id": "o_finsee",
    "slug": "finsee",
    "name": "Finsee",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_fireblocks",
+   "slug": "fireblocks",
+   "name": "Fireblocks",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -1286,7 +1396,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 2,
    "maps": []
   },
   {
@@ -1381,6 +1491,17 @@
    "id": "o_george-mason-university-cebcp",
    "slug": "george-mason-university-cebcp",
    "name": "George Mason University, CEBCP",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_georgia-department-of-banking-and-finance",
+   "slug": "georgia-department-of-banking-and-finance",
+   "name": "Georgia Department of Banking and Finance",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -2126,6 +2247,28 @@
    "maps": []
   },
   {
+   "id": "o_monetary-authority-of-singapore",
+   "slug": "monetary-authority-of-singapore",
+   "name": "Monetary Authority of Singapore",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_multiples-vc",
+   "slug": "multiples-vc",
+   "name": "Multiples.vc",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_music-ally",
    "slug": "music-ally",
    "name": "Music Ally",
@@ -2177,7 +2320,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 2,
    "maps": []
   },
   {
@@ -2294,6 +2437,17 @@
    "id": "o_nyu-stern",
    "slug": "nyu-stern",
    "name": "NYU Stern",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_office-of-the-comptroller-of-the-currency",
+   "slug": "office-of-the-comptroller-of-the-currency",
+   "name": "Office of the Comptroller of the Currency",
    "kinds": [],
    "domain": null,
    "country": null,
@@ -2420,6 +2574,17 @@
    "country": null,
    "people": 0,
    "contents": 1,
+   "maps": []
+  },
+  {
+   "id": "o_payments-strategy-breakdown",
+   "slug": "payments-strategy-breakdown",
+   "name": "Payments Strategy Breakdown",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 2,
    "maps": []
   },
   {
@@ -2632,6 +2797,17 @@
    "maps": []
   },
   {
+   "id": "o_reserve-bank-of-india",
+   "slug": "reserve-bank-of-india",
+   "name": "Reserve Bank of India",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_rodrigo-fernandes",
    "slug": "rodrigo-fernandes",
    "name": "Rodrigo Fernandes",
@@ -2672,7 +2848,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 3,
+   "contents": 4,
    "maps": []
   },
   {
@@ -2874,6 +3050,17 @@
    "maps": []
   },
   {
+   "id": "o_sohn-conference-foundation",
+   "slug": "sohn-conference-foundation",
+   "name": "Sohn Conference Foundation",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 1,
+   "maps": []
+  },
+  {
    "id": "o_spotify-filed-with-the-sec",
    "slug": "spotify-filed-with-the-sec",
    "name": "Spotify, filed with the SEC",
@@ -3013,7 +3200,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 2,
+   "contents": 14,
    "maps": []
   },
   {
@@ -3090,7 +3277,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 35,
+   "contents": 38,
    "maps": []
   },
   {
@@ -3233,7 +3420,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 1,
+   "contents": 2,
    "maps": []
   },
   {
@@ -3420,7 +3607,7 @@
    "domain": null,
    "country": null,
    "people": 0,
-   "contents": 9,
+   "contents": 12,
    "maps": []
   },
   {
@@ -3515,6 +3702,17 @@
    "id": "o_wikipedia",
    "slug": "wikipedia",
    "name": "Wikipedia",
+   "kinds": [],
+   "domain": null,
+   "country": null,
+   "people": 0,
+   "contents": 2,
+   "maps": []
+  },
+  {
+   "id": "o_wise",
+   "slug": "wise",
+   "name": "Wise",
    "kinds": [],
    "domain": null,
    "country": null,

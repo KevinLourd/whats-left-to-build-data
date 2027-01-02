@@ -1,0 +1,26 @@
+{
+ "id": "o_office-of-the-comptroller-of-the-currency",
+ "slug": "office-of-the-comptroller-of-the-currency",
+ "name": "Office of the Comptroller of the Currency",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_e1eb01c67cf4",
+     "title": "Preliminary conditional approval, Bridge National Trust Bank",
+     "url": "https://www.occ.treas.gov/topics/charters-and-licensing/interpretations-and-actions/2026/cd1365.pdf",
+     "medium": "official",
+     "date": "2026-02"
+    }
+   ]
+  }
+ ]
+}

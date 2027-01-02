@@ -1,0 +1,26 @@
+{
+ "id": "o_citrini-research",
+ "slug": "citrini-research",
+ "name": "Citrini Research",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "newsletter",
+   "mediumName": "Newsletter",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_e3d74ed72ccd",
+     "title": "The 2028 Global Intelligence Crisis",
+     "url": "https://www.citriniresearch.com/p/2028gic",
+     "medium": "newsletter",
+     "date": "2026-02-22"
+    }
+   ]
+  }
+ ]
+}

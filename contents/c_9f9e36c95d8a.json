@@ -1,0 +1,26 @@
+{
+ "id": "c_9f9e36c95d8a",
+ "title": "Authorised Payment Services",
+ "url": "https://stripe.com/stel/legal",
+ "medium": "company",
+ "date": null,
+ "host": "stripe.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_stripe",
+   "slug": "stripe",
+   "name": "Stripe"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

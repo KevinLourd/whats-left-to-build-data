@@ -1,0 +1,26 @@
+{
+ "id": "o_reserve-bank-of-india",
+ "slug": "reserve-bank-of-india",
+ "name": "Reserve Bank of India",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_a00574755809",
+     "title": "Master Direction on Regulation of Payment Aggregator",
+     "url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12896",
+     "medium": "official",
+     "date": "2025-09-15"
+    }
+   ]
+  }
+ ]
+}

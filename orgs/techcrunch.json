@@ -11,7 +11,7 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 35,
+   "count": 38,
    "contents": [
     {
      "id": "c_28175a595e60",
@@ -40,6 +40,13 @@
      "url": "https://techcrunch.com/2026/05/20/sam-altman-makes-mic-drop-offer-to-every-y-combinator-startup",
      "medium": "press",
      "date": "2026-05-20"
+    },
+    {
+     "id": "c_99891c4a7381",
+     "title": "Once close enough for an acquisition, Stripe and Airwallex are now going after each other",
+     "url": "https://techcrunch.com/2026/04/17/once-close-enough-for-an-acquisition-stripe-and-airwallex-are-now-going-after-each-other/",
+     "medium": "press",
+     "date": "2026-04-17"
     },
     {
      "id": "c_69dd40d54a05",
@@ -112,6 +119,13 @@
      "date": "2025-02-28"
     },
     {
+     "id": "c_4146ad68c4f2",
+     "title": "Stripe curbs its India ambitions over regulatory situation",
+     "url": "https://techcrunch.com/?p=2787172",
+     "medium": "press",
+     "date": "2024-05-31"
+    },
+    {
      "id": "c_ff6fff8aa718",
      "title": "Techstars CEO Maelle Gavet is out",
      "url": "https://techcrunch.com/2024/05/22/techstars-ceo-maelle-gavet-is-out/",
@@ -138,6 +152,13 @@
      "url": "https://techcrunch.com/?p=2603730",
      "medium": "press",
      "date": "2023-09"
+    },
+    {
+     "id": "c_9891fa5bebdc",
+     "title": "Stripe says in annual letter that it processed $817B in transactions in 2022",
+     "url": "https://techcrunch.com/2023/04/05/stripe-says-in-annual-letter-that-it-processed-817b-in-transactions-in-2022-but-growth-has-definitely-slowed/",
+     "medium": "press",
+     "date": "2023-04-05"
     },
     {
      "id": "c_2af477c034ca",

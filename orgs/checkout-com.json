@@ -1,0 +1,33 @@
+{
+ "id": "o_checkout-com",
+ "slug": "checkout-com",
+ "name": "Checkout.com",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_aa55a2198e39",
+     "title": "Checkout.com goes live with US direct acquiring under MALPB charter",
+     "url": "https://www.checkout.com/newsroom/checkout-com-goes-live-with-us-direct-acquiring-under-malpb-charter",
+     "medium": "company",
+     "date": "2026-09-09"
+    },
+    {
+     "id": "c_8d4f0e850b91",
+     "title": "Checkout.com returns to full-year profitability",
+     "url": "https://www.checkout.com/newsroom/checkout-com-returns-to-full-year-profitability-and-surpasses-300b-in-volume-as-it-positions-for-the-era-of-agentic-commerce",
+     "medium": "company",
+     "date": "2026-02-24"
+    }
+   ]
+  }
+ ]
+}

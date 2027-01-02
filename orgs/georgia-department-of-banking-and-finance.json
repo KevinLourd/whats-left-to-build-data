@@ -1,0 +1,26 @@
+{
+ "id": "o_georgia-department-of-banking-and-finance",
+ "slug": "georgia-department-of-banking-and-finance",
+ "name": "Georgia Department of Banking and Finance",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_d779d13bdefe",
+     "title": "Guidelines for chartering a merchant acquirer limited purpose bank",
+     "url": "https://dbf.georgia.gov/document/publication/guidelines-chartering-malpb-1/download",
+     "medium": "official",
+     "date": "2025-06-04"
+    }
+   ]
+  }
+ ]
+}

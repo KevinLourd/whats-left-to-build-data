@@ -1,0 +1,26 @@
+{
+ "id": "c_8dafa9b2d05d",
+ "title": "Stripe Payments Company Licences",
+ "url": "https://stripe.com/legal/spc/licenses",
+ "medium": "company",
+ "date": null,
+ "host": "stripe.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_stripe",
+   "slug": "stripe",
+   "name": "Stripe"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

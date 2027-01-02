@@ -11,8 +11,15 @@
   {
    "medium": "blog",
    "mediumName": "Blog",
-   "count": 1,
+   "count": 2,
    "contents": [
+    {
+     "id": "c_4311d20a3695",
+     "title": "Stripe Sessions 2026",
+     "url": "https://www.forrester.com/blogs/stripe-sessions-2026-stripe-is-rearchitecting-payments-for-an-agentic-ai-economy/",
+     "medium": "blog",
+     "date": "2026-05-21"
+    },
     {
      "id": "c_be84c00d2f09",
      "title": "Is iPaaS Still An iPaaS?",

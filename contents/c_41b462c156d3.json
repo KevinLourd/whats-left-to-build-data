@@ -1,0 +1,26 @@
+{
+ "id": "c_41b462c156d3",
+ "title": "Pricing",
+ "url": "https://stripe.com/pricing",
+ "medium": "company",
+ "date": null,
+ "host": "stripe.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_stripe",
+   "slug": "stripe",
+   "name": "Stripe"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

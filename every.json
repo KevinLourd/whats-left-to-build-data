@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 25,
+ "count": 26,
  "articles": [
   {
    "slug": "what-happens-to-saas",
@@ -12,6 +12,17 @@
     "alt": "Bar chart: the yearly sales of Salesforce rose every year, from $10.5 billion in the year to January 2018 to $41.5 billion in the year to January 2026."
    },
    "path": "/blog/what-happens-to-saas"
+  },
+  {
+   "slug": "stripe",
+   "title": "Stripe's code can be copied. Its permission to move money is won country by country",
+   "summary": "Stripe takes card payments for websites, and the money it moves equals about 1.6% of the world's output. If its software cost nothing to copy, a rival would still need permission from regulators in every country. That queue protects Stripe, until money stops asking.",
+   "date": "2027-01-02",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/stripe-b0d43050c26f6be8.jpg",
+    "alt": "Bar chart: payments handled by Stripe rose from $640 billion in 2021 to $1,900 billion in 2025, by its own count."
+   },
+   "path": "/startups/stripe"
   },
   {
    "slug": "y-combinator",

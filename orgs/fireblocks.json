@@ -1,0 +1,26 @@
+{
+ "id": "o_fireblocks",
+ "slug": "fireblocks",
+ "name": "Fireblocks",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "company",
+   "mediumName": "Company page",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_927884ee46e9",
+     "title": "The Agent Economy at a Glance",
+     "url": "https://www.fireblocks.com/blog/agent-economy-numbers-x402-data",
+     "medium": "company",
+     "date": "2026-11"
+    }
+   ]
+  }
+ ]
+}

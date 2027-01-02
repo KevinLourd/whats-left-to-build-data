@@ -11,8 +11,15 @@
   {
    "medium": "press",
    "mediumName": "Press",
-   "count": 1,
+   "count": 2,
    "contents": [
+    {
+     "id": "c_14ba5d67bd18",
+     "title": "How thousands of Americans got caught in fintech's false promise",
+     "url": "https://www.nbcnews.com/business/consumer/thousands-americans-got-caught-fintechs-false-promise-rcna159958",
+     "medium": "press",
+     "date": "2024-07-02"
+    },
     {
      "id": "c_7330c347324a",
      "title": "Final chapter: Borders to close remaining stores",

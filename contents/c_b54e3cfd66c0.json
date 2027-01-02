@@ -1,0 +1,26 @@
+{
+ "id": "c_b54e3cfd66c0",
+ "title": "Stablecoin balances",
+ "url": "https://docs.stripe.com/treasury/stablecoins",
+ "medium": "company",
+ "date": null,
+ "host": "docs.stripe.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_stripe",
+   "slug": "stripe",
+   "name": "Stripe"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

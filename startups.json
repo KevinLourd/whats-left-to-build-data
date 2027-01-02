@@ -1,7 +1,24 @@
 {
  "schema": 1,
- "count": 2,
+ "count": 3,
  "startups": [
+  {
+   "slug": "stripe",
+   "title": "Stripe's code can be copied. Its permission to move money is won country by country",
+   "summary": "Stripe takes card payments for websites, and the money it moves equals about 1.6% of the world's output. If its software cost nothing to copy, a rival would still need permission from regulators in every country. That queue protects Stripe, until money stops asking.",
+   "date": "2027-01-02",
+   "hero": {
+    "url": "https://kevinlourd.github.io/whats-left-to-build-data/articles/img/stripe-b0d43050c26f6be8.jpg",
+    "alt": "Bar chart: payments handled by Stripe rose from $640 billion in 2021 to $1,900 billion in 2025, by its own count."
+   },
+   "name": "Stripe",
+   "about": {
+    "batch": "Summer 2009",
+    "status": "Active",
+    "industry": "Fintech",
+    "founded": 2010
+   }
+  },
   {
    "slug": "zapier",
    "title": "Zapier's links between apps are free to rewrite. In two years little is left",

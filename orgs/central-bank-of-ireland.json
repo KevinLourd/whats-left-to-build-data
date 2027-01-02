@@ -1,0 +1,26 @@
+{
+ "id": "o_central-bank-of-ireland",
+ "slug": "central-bank-of-ireland",
+ "name": "Central Bank of Ireland",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_0d840ab4800b",
+     "title": "Payment authorisation",
+     "url": "https://www.centralbank.ie/regulation/how-we-regulate/authorisation/payment-authorisation",
+     "medium": "official",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

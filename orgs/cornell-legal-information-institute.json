@@ -1,0 +1,26 @@
+{
+ "id": "o_cornell-legal-information-institute",
+ "slug": "cornell-legal-information-institute",
+ "name": "Cornell Legal Information Institute",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_4462b4d87fac",
+     "title": "18 U.S. Code 1960",
+     "url": "https://www.law.cornell.edu/uscode/text/18/1960",
+     "medium": "official",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

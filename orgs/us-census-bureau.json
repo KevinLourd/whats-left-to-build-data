@@ -11,7 +11,7 @@
   {
    "medium": "official",
    "mediumName": "Official document",
-   "count": 8,
+   "count": 11,
    "contents": [
     {
      "id": "c_c8985a2b79eb",
@@ -68,6 +68,27 @@
      "url": "https://www2.census.gov/retail/releases/historical/ecomm/12q4.pdf",
      "medium": "official",
      "date": "2013-02"
+    },
+    {
+     "id": "c_f7b446309883",
+     "title": "Quarterly retail e-commerce sales, 4th quarter 2023",
+     "url": "https://www2.census.gov/retail/releases/historical/ecomm/23q4.pdf",
+     "medium": "official",
+     "date": null
+    },
+    {
+     "id": "c_ca39e7106dfe",
+     "title": "Quarterly retail e-commerce sales, 4th quarter 2019",
+     "url": "https://www2.census.gov/retail/releases/historical/ecomm/19q4.pdf",
+     "medium": "official",
+     "date": null
+    },
+    {
+     "id": "c_5cca194dff40",
+     "title": "Quarterly retail e-commerce sales, 4th quarter 2021",
+     "url": "https://www2.census.gov/retail/releases/historical/ecomm/21q4.pdf",
+     "medium": "official",
+     "date": null
     }
    ]
   },

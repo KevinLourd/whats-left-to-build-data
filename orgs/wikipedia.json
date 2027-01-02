@@ -21,6 +21,20 @@
      "date": "2026-12"
     }
    ]
+  },
+  {
+   "medium": "press",
+   "mediumName": "Press",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_464c7a801ab1",
+     "title": "Patrick Collison",
+     "url": "https://en.wikipedia.org/wiki/Patrick_Collison",
+     "medium": "press",
+     "date": null
+    }
+   ]
   }
  ]
 }

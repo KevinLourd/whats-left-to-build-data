@@ -11,8 +11,15 @@
   {
    "medium": "company",
    "mediumName": "Company page",
-   "count": 2,
+   "count": 14,
    "contents": [
+    {
+     "id": "c_a6f5c06bdeb8",
+     "title": "Accept international payments from India",
+     "url": "https://docs.stripe.com/india-accept-international-payments",
+     "medium": "company",
+     "date": "2027-01"
+    },
     {
      "id": "c_f422255fd0b9",
      "title": "Solo founding is at an all-time high: Top performers have these traits in common",
@@ -21,11 +28,88 @@
      "date": "2026-05-28"
     },
     {
+     "id": "c_2b6a2e303cdf",
+     "title": "Stripe publishes 2025 annual letter",
+     "url": "https://stripe.com/newsroom/news/stripe-2025-update",
+     "medium": "company",
+     "date": "2026-02-24"
+    },
+    {
      "id": "c_8b2a7923b088",
      "title": "Stripe publishes 2025 annual letter",
      "url": "https://stripe.com/en-us/newsroom/news/stripe-2025-update",
      "medium": "company",
      "date": "2026-02"
+    },
+    {
+     "id": "c_6cf4be972a66",
+     "title": "Stripe's total payment volume reaches $1.4T",
+     "url": "https://web.archive.org/web/2025/https://stripe.com/newsroom/news/stripe-2024-update",
+     "medium": "company",
+     "date": "2025-02-27"
+    },
+    {
+     "id": "c_f2f8f245e340",
+     "title": "Treasury",
+     "url": "https://stripe.com/treasury",
+     "medium": "company",
+     "date": null
+    },
+    {
+     "id": "c_c678da4d88a7",
+     "title": "Global availability",
+     "url": "https://stripe.com/global",
+     "medium": "company",
+     "date": null
+    },
+    {
+     "id": "c_b54e3cfd66c0",
+     "title": "Stablecoin balances",
+     "url": "https://docs.stripe.com/treasury/stablecoins",
+     "medium": "company",
+     "date": null
+    },
+    {
+     "id": "c_9f9e36c95d8a",
+     "title": "Authorised Payment Services",
+     "url": "https://stripe.com/stel/legal",
+     "medium": "company",
+     "date": null
+    },
+    {
+     "id": "c_8dafa9b2d05d",
+     "title": "Stripe Payments Company Licences",
+     "url": "https://stripe.com/legal/spc/licenses",
+     "medium": "company",
+     "date": null
+    },
+    {
+     "id": "c_41b462c156d3",
+     "title": "Pricing",
+     "url": "https://stripe.com/pricing",
+     "medium": "company",
+     "date": null
+    },
+    {
+     "id": "c_2c4565081dbd",
+     "title": "Acquirer Disclosure",
+     "url": "https://stripe.com/legal/acquirer-disclosure",
+     "medium": "company",
+     "date": null
+    },
+    {
+     "id": "c_2645de3a425f",
+     "title": "Singapore Information Page",
+     "url": "https://stripe.com/en-sg/legal/singapore-disclosures",
+     "medium": "company",
+     "date": null
+    },
+    {
+     "id": "c_25c7ebf23649",
+     "title": "Authorised Payment Services",
+     "url": "https://stripe.com/legal/spukl",
+     "medium": "company",
+     "date": null
     }
    ]
   }

@@ -1,0 +1,26 @@
+{
+ "id": "c_7bbd03a04236",
+ "title": "John Collison",
+ "url": "https://sohnconference.org/johncollison",
+ "medium": "press",
+ "date": null,
+ "host": "sohnconference.org",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_sohn-conference-foundation",
+   "slug": "sohn-conference-foundation",
+   "name": "Sohn Conference Foundation"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

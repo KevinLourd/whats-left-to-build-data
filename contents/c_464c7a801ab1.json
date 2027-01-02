@@ -1,0 +1,26 @@
+{
+ "id": "c_464c7a801ab1",
+ "title": "Patrick Collison",
+ "url": "https://en.wikipedia.org/wiki/Patrick_Collison",
+ "medium": "press",
+ "date": null,
+ "host": "en.wikipedia.org",
+ "mediumName": "Press",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_wikipedia",
+   "slug": "wikipedia",
+   "name": "Wikipedia"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

@@ -11,7 +11,7 @@
   {
    "medium": "blog",
    "mediumName": "Blog",
-   "count": 2,
+   "count": 3,
    "contents": [
     {
      "id": "c_f1425e433688",
@@ -26,6 +26,13 @@
      "url": "https://saastr.com/the-builders-economy-10-metrics-from-iconiqs-newest-2026-state-of-ai-report",
      "medium": "blog",
      "date": "2026-07-10"
+    },
+    {
+     "id": "c_338e0a103962",
+     "title": "5 Interesting Learnings from Stripe",
+     "url": "https://www.saastr.com/5-interesting-learnings-from-stripe-at-6-8-billion-in-revenue-33-growth-47-free-cash-flow-margins-and-a-53b-bid-for-paypal",
+     "medium": "blog",
+     "date": "2026-07"
     }
    ]
   },

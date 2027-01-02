@@ -1,0 +1,26 @@
+{
+ "id": "c_c678da4d88a7",
+ "title": "Global availability",
+ "url": "https://stripe.com/global",
+ "medium": "company",
+ "date": null,
+ "host": "stripe.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_stripe",
+   "slug": "stripe",
+   "name": "Stripe"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

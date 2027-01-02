@@ -1,7 +1,15 @@
 {
  "schema": 1,
- "count": 664,
+ "count": 708,
  "contents": [
+  {
+   "id": "c_a6f5c06bdeb8",
+   "title": "Accept international payments from India",
+   "url": "https://docs.stripe.com/india-accept-international-payments",
+   "medium": "company",
+   "date": "2027-01",
+   "about": "Stripe, docs.stripe.com"
+  },
   {
    "id": "c_d74bc0d8e22f",
    "title": "Airbnb",
@@ -115,6 +123,22 @@
    "about": "Fortune, fortune.com"
   },
   {
+   "id": "c_b0b5a32f3946",
+   "title": "50 most valuable private companies in the world",
+   "url": "https://multiples.vc/insights/50-most-valuable-private-companies-in-the-world",
+   "medium": "report",
+   "date": "2026-12-23",
+   "about": "Multiples.vc, multiples.vc"
+  },
+  {
+   "id": "c_e022b23e6638",
+   "title": "Stripe's Bridge gains final OCC approval for national trust bank",
+   "url": "https://thepaypers.com/crypto-web3-and-cbdc/news/stripes-bridge-gains-final-occ-approval-for-national-trust-bank",
+   "medium": "press",
+   "date": "2026-12-22",
+   "about": "The Paypers, thepaypers.com"
+  },
+  {
    "id": "c_4d6465fcf69d",
    "title": "How Y Combinator Reinvented Itself for AI",
    "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
@@ -145,6 +169,14 @@
    "medium": "official",
    "date": "2026-12-18",
    "about": "INSEE, insee.fr"
+  },
+  {
+   "id": "c_fd212b8e4850",
+   "title": "Less trapped cash and faster payouts",
+   "url": "https://www.adyen.com/knowledge-hub/less-trapped-cash-and-faster-payouts-what-our-banking-licenses-actually-unlock",
+   "medium": "company",
+   "date": "2026-12-17",
+   "about": "Adyen, adyen.com"
   },
   {
    "id": "c_e0e477e0c7ae",
@@ -345,6 +377,14 @@
    "medium": "press",
    "date": "2026-12",
    "about": "Asianet Newsable, newsable.asianetnews.com"
+  },
+  {
+   "id": "c_880736f3d3cc",
+   "title": "The complete list of unicorn companies",
+   "url": "https://www.cbinsights.com/research-unicorn-companies",
+   "medium": "report",
+   "date": "2026-12",
+   "about": "CB Insights, cbinsights.com"
   },
   {
    "id": "c_83c7a040aa96",
@@ -571,6 +611,14 @@
    "about": "Conductor, conductor.build"
   },
   {
+   "id": "c_927884ee46e9",
+   "title": "The Agent Economy at a Glance",
+   "url": "https://www.fireblocks.com/blog/agent-economy-numbers-x402-data",
+   "medium": "company",
+   "date": "2026-11",
+   "about": "Fireblocks, fireblocks.com"
+  },
+  {
    "id": "c_8f16bc0e3da9",
    "title": "Airbnb (ABNB) Q3 2026 earnings review",
    "url": "https://finsee.ai/earnings/abnb/2026/q3/en/",
@@ -641,6 +689,14 @@
    "medium": "blog",
    "date": "2026-10-26",
    "about": "Tomasz Tunguz, tomtunguz.com"
+  },
+  {
+   "id": "c_363b68f1461e",
+   "title": "Payments Moats",
+   "url": "https://dwaynegefferie.substack.com/p/payments-moats",
+   "medium": "newsletter",
+   "date": "2026-10-26",
+   "about": "Payments Strategy Breakdown, Dwayne Gefferie, dwaynegefferie.substack.com"
   },
   {
    "id": "c_b6897e945c44",
@@ -849,6 +905,14 @@
    "medium": "blog",
    "date": "2026-09-09",
    "about": "Pieter Levels, levels.io"
+  },
+  {
+   "id": "c_aa55a2198e39",
+   "title": "Checkout.com goes live with US direct acquiring under MALPB charter",
+   "url": "https://www.checkout.com/newsroom/checkout-com-goes-live-with-us-direct-acquiring-under-malpb-charter",
+   "medium": "company",
+   "date": "2026-09-09",
+   "about": "Checkout.com, checkout.com"
   },
   {
    "id": "c_449713697e77",
@@ -1259,6 +1323,14 @@
    "about": "Lotan Levkowitz, calcalistech.com"
   },
   {
+   "id": "c_338e0a103962",
+   "title": "5 Interesting Learnings from Stripe",
+   "url": "https://www.saastr.com/5-interesting-learnings-from-stripe-at-6-8-billion-in-revenue-33-growth-47-free-cash-flow-margins-and-a-53b-bid-for-paypal",
+   "medium": "blog",
+   "date": "2026-07",
+   "about": "SaaStr, saastr.com"
+  },
+  {
    "id": "c_e77c5aafb79b",
    "title": "Companies register activities: statistical release April 2025 to March 2026",
    "url": "https://www.gov.uk/government/statistics/companies-register-activities-statistical-release-april-2025-to-march-2026/companies-register-activities-statistical-release-april-2025-to-march-2026",
@@ -1467,6 +1539,14 @@
    "about": "April Dunford, aprildunford.substack.com"
   },
   {
+   "id": "c_4311d20a3695",
+   "title": "Stripe Sessions 2026",
+   "url": "https://www.forrester.com/blogs/stripe-sessions-2026-stripe-is-rearchitecting-payments-for-an-agentic-ai-economy/",
+   "medium": "blog",
+   "date": "2026-05-21",
+   "about": "Forrester, forrester.com"
+  },
+  {
    "id": "c_891dfe02cead",
    "title": "Sam Altman makes 'mic drop' offer to every Y Combinator startup",
    "url": "https://techcrunch.com/2026/05/20/sam-altman-makes-mic-drop-offer-to-every-y-combinator-startup",
@@ -1585,6 +1665,14 @@
    "medium": "paper",
    "date": "2026-04-24",
    "about": "NYU Stern, stern.nyu.edu"
+  },
+  {
+   "id": "c_99891c4a7381",
+   "title": "Once close enough for an acquisition, Stripe and Airwallex are now going after each other",
+   "url": "https://techcrunch.com/2026/04/17/once-close-enough-for-an-acquisition-stripe-and-airwallex-are-now-going-after-each-other/",
+   "medium": "press",
+   "date": "2026-04-17",
+   "about": "TechCrunch, techcrunch.com"
   },
   {
    "id": "c_742d45bed3e4",
@@ -1899,12 +1987,36 @@
    "about": "Nvidia, nvidianews.nvidia.com"
   },
   {
+   "id": "c_8d4f0e850b91",
+   "title": "Checkout.com returns to full-year profitability",
+   "url": "https://www.checkout.com/newsroom/checkout-com-returns-to-full-year-profitability-and-surpasses-300b-in-volume-as-it-positions-for-the-era-of-agentic-commerce",
+   "medium": "company",
+   "date": "2026-02-24",
+   "about": "Checkout.com, checkout.com"
+  },
+  {
    "id": "c_413187da65dc",
    "title": "We are Changing our Developer Productivity Experiment Design",
    "url": "https://metr.org/blog/2026-02-24-uplift-update/",
    "medium": "company",
    "date": "2026-02-24",
    "about": "METR, metr.org"
+  },
+  {
+   "id": "c_2b6a2e303cdf",
+   "title": "Stripe publishes 2025 annual letter",
+   "url": "https://stripe.com/newsroom/news/stripe-2025-update",
+   "medium": "company",
+   "date": "2026-02-24",
+   "about": "Stripe, stripe.com"
+  },
+  {
+   "id": "c_e3d74ed72ccd",
+   "title": "The 2028 Global Intelligence Crisis",
+   "url": "https://www.citriniresearch.com/p/2028gic",
+   "medium": "newsletter",
+   "date": "2026-02-22",
+   "about": "Citrini Research, citriniresearch.com"
   },
   {
    "id": "c_dcea0cc3fdc6",
@@ -2089,6 +2201,14 @@
    "medium": "company",
    "date": "2026-02",
    "about": "SaaStr, saastr.com"
+  },
+  {
+   "id": "c_e1eb01c67cf4",
+   "title": "Preliminary conditional approval, Bridge National Trust Bank",
+   "url": "https://www.occ.treas.gov/topics/charters-and-licensing/interpretations-and-actions/2026/cd1365.pdf",
+   "medium": "official",
+   "date": "2026-02",
+   "about": "Office of the Comptroller of the Currency, occ.treas.gov"
   },
   {
    "id": "c_c8985a2b79eb",
@@ -2587,6 +2707,14 @@
    "about": "OpenAI, cdn.openai.com"
   },
   {
+   "id": "c_a00574755809",
+   "title": "Master Direction on Regulation of Payment Aggregator",
+   "url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12896",
+   "medium": "official",
+   "date": "2025-09-15",
+   "about": "Reserve Bank of India, rbi.org.in"
+  },
+  {
    "id": "c_5dcd2d84a483",
    "title": "\"I achieved the Holy Grail: I built software that builds software\"",
    "url": "https://www.calcalistech.com/ctechnews/article/y0kdgmw7a",
@@ -2659,6 +2787,14 @@
    "about": "36Kr, eu.36kr.com"
   },
   {
+   "id": "c_6e685f091884",
+   "title": "Money Transmitter License, State Rate Sheet",
+   "url": "https://faisalkhan.com/pricing/us-state-money-transmitter-license-pricing",
+   "medium": "company",
+   "date": "2025-07-16",
+   "about": "Faisal Khan LLC, faisalkhan.com"
+  },
+  {
    "id": "c_bbdf08ab9cfe",
    "title": "Solo founder, $80M exit, 6 months: The Base44 bootstrapped startup success story | Maor Shlomo",
    "url": "https://www.lennysnewsletter.com/p/the-base44-bootstrapped-startup-success-story-maor-shlomo",
@@ -2721,6 +2857,14 @@
    "medium": "blog",
    "date": "2025-06-06",
    "about": "Arvid Kahl, thebootstrappedfounder.com"
+  },
+  {
+   "id": "c_d779d13bdefe",
+   "title": "Guidelines for chartering a merchant acquirer limited purpose bank",
+   "url": "https://dbf.georgia.gov/document/publication/guidelines-chartering-malpb-1/download",
+   "medium": "official",
+   "date": "2025-06-04",
+   "about": "Georgia Department of Banking and Finance, dbf.georgia.gov"
   },
   {
    "id": "c_be84c00d2f09",
@@ -2825,6 +2969,14 @@
    "medium": "press",
    "date": "2025-02-28",
    "about": "TechCrunch, techcrunch.com"
+  },
+  {
+   "id": "c_6cf4be972a66",
+   "title": "Stripe's total payment volume reaches $1.4T",
+   "url": "https://web.archive.org/web/2025/https://stripe.com/newsroom/news/stripe-2024-update",
+   "medium": "company",
+   "date": "2025-02-27",
+   "about": "Stripe, web.archive.org"
   },
   {
    "id": "c_33dddba0ad21",
@@ -3027,12 +3179,28 @@
    "about": "OpenResearch, openresearchlab.org"
   },
   {
+   "id": "c_14ba5d67bd18",
+   "title": "How thousands of Americans got caught in fintech's false promise",
+   "url": "https://www.nbcnews.com/business/consumer/thousands-americans-got-caught-fintechs-false-promise-rcna159958",
+   "medium": "press",
+   "date": "2024-07-02",
+   "about": "NBC News, nbcnews.com"
+  },
+  {
    "id": "c_d0f9633d425a",
    "title": "Generative AI is not going to build your engineering team for you",
    "url": "https://charity.wtf/p/generative-ai-is-not-going-to-build-your-engineering-team-for-you",
    "medium": "substack",
    "date": "2024-06-10",
    "about": "Charity Majors, charity.wtf"
+  },
+  {
+   "id": "c_4146ad68c4f2",
+   "title": "Stripe curbs its India ambitions over regulatory situation",
+   "url": "https://techcrunch.com/?p=2787172",
+   "medium": "press",
+   "date": "2024-05-31",
+   "about": "TechCrunch, techcrunch.com"
   },
   {
    "id": "c_ff6fff8aa718",
@@ -3081,6 +3249,14 @@
    "medium": "report",
    "date": "2024-04",
    "about": "Strategic Management Society, eurekalert.org"
+  },
+  {
+   "id": "c_2c117795e7a0",
+   "title": "Stripe reveals it passed $1 trillion in total payment volume in 2023",
+   "url": "https://www.cnbc.com/2024/03/13/stripe-reveals-it-passed-1-trillion-in-total-payment-volume-in-2023.html",
+   "medium": "press",
+   "date": "2024-03-13",
+   "about": "CNBC, cnbc.com"
   },
   {
    "id": "c_aac96d7083ac",
@@ -3251,6 +3427,14 @@
    "about": "Kailash Nadh, nadh.in"
   },
   {
+   "id": "c_9891fa5bebdc",
+   "title": "Stripe says in annual letter that it processed $817B in transactions in 2022",
+   "url": "https://techcrunch.com/2023/04/05/stripe-says-in-annual-letter-that-it-processed-817b-in-transactions-in-2022-but-growth-has-definitely-slowed/",
+   "medium": "press",
+   "date": "2023-04-05",
+   "about": "TechCrunch, techcrunch.com"
+  },
+  {
    "id": "c_8172ed90a08d",
    "title": "Why AI Won't Cause Unemployment",
    "url": "https://pmarca.substack.com/p/why-ai-wont-cause-unemployment",
@@ -3369,6 +3553,14 @@
    "medium": "company",
    "date": "2022-08-10",
    "about": "Pew Research Center, pewresearch.org"
+  },
+  {
+   "id": "c_6de34c5379c1",
+   "title": "Pine Labs, Razorpay, Stripe to get payment aggregator licence in India",
+   "url": "https://www.electronicpaymentsinternational.com/news/payment-aggregator-licence-india/",
+   "medium": "press",
+   "date": "2022-07-09",
+   "about": "Electronic Payments International, electronicpaymentsinternational.com"
   },
   {
    "id": "c_9f4bb1ddac2e",
@@ -4539,6 +4731,14 @@
    "about": "Ad Age, web.archive.org"
   },
   {
+   "id": "c_fff0fa17cf7e",
+   "title": "Directive 2009/110/EC, article 4",
+   "url": "https://www.legislation.gov.uk/eudr/2009/110/article/4",
+   "medium": "official",
+   "date": "2009-09-16",
+   "about": "European Union, legislation.gov.uk"
+  },
+  {
    "id": "c_5d2c5cf67cf8",
    "title": "Ramen Profitable",
    "url": "http://www.paulgraham.com/ramenprofitable.html",
@@ -4779,6 +4979,14 @@
    "about": "Techstars, techstars.com"
   },
   {
+   "id": "c_f7b446309883",
+   "title": "Quarterly retail e-commerce sales, 4th quarter 2023",
+   "url": "https://www2.census.gov/retail/releases/historical/ecomm/23q4.pdf",
+   "medium": "official",
+   "date": null,
+   "about": "US Census Bureau, www2.census.gov"
+  },
+  {
    "id": "c_f7a77bdfbe31",
    "title": "How the Banner Ad Was Born",
    "url": "https://digiday.com/agencies/how-the-banner-ad-was-born",
@@ -4793,6 +5001,22 @@
    "medium": "company",
    "date": null,
    "about": "Y Combinator, ycombinator.com"
+  },
+  {
+   "id": "c_f44e4392531c",
+   "title": "About",
+   "url": "https://dwaynegefferie.substack.com/about",
+   "medium": "newsletter",
+   "date": null,
+   "about": "Payments Strategy Breakdown, dwaynegefferie.substack.com"
+  },
+  {
+   "id": "c_f2f8f245e340",
+   "title": "Treasury",
+   "url": "https://stripe.com/treasury",
+   "medium": "company",
+   "date": null,
+   "about": "Stripe, stripe.com"
   },
   {
    "id": "c_ee67d5597109",
@@ -4875,12 +5099,36 @@
    "about": "Andrew Chen, andrewchen.com"
   },
   {
+   "id": "c_cb270fe62233",
+   "title": "Wise becomes first non-bank to be granted five licences in Thailand",
+   "url": "https://newsroom.wise.com/en-UKI/263427-wise-becomes-first-non-bank-to-be-granted-five-licences-in-thailand-accelerating-its-global-expansion-and-growth/",
+   "medium": "company",
+   "date": null,
+   "about": "Wise, newsroom.wise.com"
+  },
+  {
+   "id": "c_ca39e7106dfe",
+   "title": "Quarterly retail e-commerce sales, 4th quarter 2019",
+   "url": "https://www2.census.gov/retail/releases/historical/ecomm/19q4.pdf",
+   "medium": "official",
+   "date": null,
+   "about": "US Census Bureau, www2.census.gov"
+  },
+  {
    "id": "c_c67d05248037",
    "title": "IGV, historical prices",
    "url": "https://finance.yahoo.com/quote/IGV/history/",
    "medium": "company",
    "date": null,
    "about": "Yahoo Finance, finance.yahoo.com"
+  },
+  {
+   "id": "c_c678da4d88a7",
+   "title": "Global availability",
+   "url": "https://stripe.com/global",
+   "medium": "company",
+   "date": null,
+   "about": "Stripe, stripe.com"
   },
   {
    "id": "c_c5f2417b7372",
@@ -4923,6 +5171,14 @@
    "about": "Make, make.com"
   },
   {
+   "id": "c_b54e3cfd66c0",
+   "title": "Stablecoin balances",
+   "url": "https://docs.stripe.com/treasury/stablecoins",
+   "medium": "company",
+   "date": null,
+   "about": "Stripe, docs.stripe.com"
+  },
+  {
    "id": "c_aec14136956d",
    "title": "Homejoy",
    "url": "https://www.ycombinator.com/companies/homejoy",
@@ -4963,6 +5219,14 @@
    "about": "U.S. Census Bureau, census.gov"
   },
   {
+   "id": "c_9f9e36c95d8a",
+   "title": "Authorised Payment Services",
+   "url": "https://stripe.com/stel/legal",
+   "medium": "company",
+   "date": null,
+   "about": "Stripe, stripe.com"
+  },
+  {
    "id": "c_95a7a561e0c8",
    "title": "The Earnings of Self-Employed Workers",
    "url": "https://www.nber.org/be/20251/earnings-self-employed-workers",
@@ -4977,6 +5241,14 @@
    "medium": "report",
    "date": null,
    "about": "Sacra, sacra.com"
+  },
+  {
+   "id": "c_8dafa9b2d05d",
+   "title": "Stripe Payments Company Licences",
+   "url": "https://stripe.com/legal/spc/licenses",
+   "medium": "company",
+   "date": null,
+   "about": "Stripe, stripe.com"
   },
   {
    "id": "c_89919df4d031",
@@ -5011,12 +5283,28 @@
    "about": "First Round Review, review.firstround.com"
   },
   {
+   "id": "c_7bbd03a04236",
+   "title": "John Collison",
+   "url": "https://sohnconference.org/johncollison",
+   "medium": "press",
+   "date": null,
+   "about": "Sohn Conference Foundation, sohnconference.org"
+  },
+  {
    "id": "c_72079fda7f34",
    "title": "Homejoy: a Silicon Valley darling's path to the grave",
    "url": "https://d3.harvard.edu/platform-digit/submission/homejoy-a-silicon-valley-darlings-path-to-the-grave/",
    "medium": "blog",
    "date": null,
    "about": "Harvard Business School, Digital Initiative, d3.harvard.edu"
+  },
+  {
+   "id": "c_68b7c1960fe3",
+   "title": "Major Payment Institution Licence",
+   "url": "https://www.mas.gov.sg/regulation/payments/major-payment-institution-licence",
+   "medium": "official",
+   "date": null,
+   "about": "Monetary Authority of Singapore, mas.gov.sg"
   },
   {
    "id": "c_67675a43d4cf",
@@ -5065,6 +5353,14 @@
    "medium": "company",
    "date": null,
    "about": "Composio, composio.dev"
+  },
+  {
+   "id": "c_5cca194dff40",
+   "title": "Quarterly retail e-commerce sales, 4th quarter 2021",
+   "url": "https://www2.census.gov/retail/releases/historical/ecomm/21q4.pdf",
+   "medium": "official",
+   "date": null,
+   "about": "US Census Bureau, www2.census.gov"
   },
   {
    "id": "c_5cbf838a5c9f",
@@ -5131,12 +5427,36 @@
    "about": "Stratechery, stratechery.com"
   },
   {
+   "id": "c_464c7a801ab1",
+   "title": "Patrick Collison",
+   "url": "https://en.wikipedia.org/wiki/Patrick_Collison",
+   "medium": "press",
+   "date": null,
+   "about": "Wikipedia, en.wikipedia.org"
+  },
+  {
    "id": "c_448057150a60",
    "title": "Business Formation Statistics: definitions",
    "url": "https://www.census.gov/econ/bfs/definitions.html",
    "medium": "company",
    "date": null,
    "about": "U.S. Census Bureau, census.gov"
+  },
+  {
+   "id": "c_4462b4d87fac",
+   "title": "18 U.S. Code 1960",
+   "url": "https://www.law.cornell.edu/uscode/text/18/1960",
+   "medium": "official",
+   "date": null,
+   "about": "Cornell Legal Information Institute, law.cornell.edu"
+  },
+  {
+   "id": "c_41b462c156d3",
+   "title": "Pricing",
+   "url": "https://stripe.com/pricing",
+   "medium": "company",
+   "date": null,
+   "about": "Stripe, stripe.com"
   },
   {
    "id": "c_3f29f7656134",
@@ -5195,12 +5515,36 @@
    "about": "Conductor, conductor.build"
   },
   {
+   "id": "c_2c4565081dbd",
+   "title": "Acquirer Disclosure",
+   "url": "https://stripe.com/legal/acquirer-disclosure",
+   "medium": "company",
+   "date": null,
+   "about": "Stripe, stripe.com"
+  },
+  {
    "id": "c_29df8e48da83",
    "title": "Scale and Silicon Valley",
    "url": "https://mikegreenfield.substack.com/p/scale-and-silicon-valley",
    "medium": "substack",
    "date": null,
    "about": "Mike Greenfield, mikegreenfield.substack.com"
+  },
+  {
+   "id": "c_2645de3a425f",
+   "title": "Singapore Information Page",
+   "url": "https://stripe.com/en-sg/legal/singapore-disclosures",
+   "medium": "company",
+   "date": null,
+   "about": "Stripe, stripe.com"
+  },
+  {
+   "id": "c_25c7ebf23649",
+   "title": "Authorised Payment Services",
+   "url": "https://stripe.com/legal/spukl",
+   "medium": "company",
+   "date": null,
+   "about": "Stripe, stripe.com"
   },
   {
    "id": "c_23e6b148c45d",
@@ -5297,6 +5641,14 @@
    "medium": "company",
    "date": null,
    "about": "Zapier, zapier.com"
+  },
+  {
+   "id": "c_0d840ab4800b",
+   "title": "Payment authorisation",
+   "url": "https://www.centralbank.ie/regulation/how-we-regulate/authorisation/payment-authorisation",
+   "medium": "official",
+   "date": null,
+   "about": "Central Bank of Ireland, centralbank.ie"
   },
   {
    "id": "c_025f7fa14331",

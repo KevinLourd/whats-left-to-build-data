@@ -1,0 +1,33 @@
+{
+ "id": "o_payments-strategy-breakdown",
+ "slug": "payments-strategy-breakdown",
+ "name": "Payments Strategy Breakdown",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "newsletter",
+   "mediumName": "Newsletter",
+   "count": 2,
+   "contents": [
+    {
+     "id": "c_363b68f1461e",
+     "title": "Payments Moats",
+     "url": "https://dwaynegefferie.substack.com/p/payments-moats",
+     "medium": "newsletter",
+     "date": "2026-10-26"
+    },
+    {
+     "id": "c_f44e4392531c",
+     "title": "About",
+     "url": "https://dwaynegefferie.substack.com/about",
+     "medium": "newsletter",
+     "date": null
+    }
+   ]
+  }
+ ]
+}

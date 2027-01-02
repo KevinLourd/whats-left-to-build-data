@@ -1,0 +1,26 @@
+{
+ "id": "o_multiples-vc",
+ "slug": "multiples-vc",
+ "name": "Multiples.vc",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "report",
+   "mediumName": "Report",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_b0b5a32f3946",
+     "title": "50 most valuable private companies in the world",
+     "url": "https://multiples.vc/insights/50-most-valuable-private-companies-in-the-world",
+     "medium": "report",
+     "date": "2026-12-23"
+    }
+   ]
+  }
+ ]
+}

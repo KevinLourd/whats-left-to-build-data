@@ -1,0 +1,26 @@
+{
+ "id": "c_a6f5c06bdeb8",
+ "title": "Accept international payments from India",
+ "url": "https://docs.stripe.com/india-accept-international-payments",
+ "medium": "company",
+ "date": "2027-01",
+ "host": "docs.stripe.com",
+ "mediumName": "Company page",
+ "authors": [],
+ "people": [],
+ "orgs": [
+  {
+   "id": "o_stripe",
+   "slug": "stripe",
+   "name": "Stripe"
+  }
+ ],
+ "summary": null,
+ "quote": null,
+ "open": false,
+ "licence": null,
+ "licenceUrl": null,
+ "facts": [],
+ "maps": [],
+ "articles": []
+}

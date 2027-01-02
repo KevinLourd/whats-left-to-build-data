@@ -1,0 +1,26 @@
+{
+ "id": "o_monetary-authority-of-singapore",
+ "slug": "monetary-authority-of-singapore",
+ "name": "Monetary Authority of Singapore",
+ "kinds": [],
+ "domain": null,
+ "country": null,
+ "people": [],
+ "maps": [],
+ "contents": [
+  {
+   "medium": "official",
+   "mediumName": "Official document",
+   "count": 1,
+   "contents": [
+    {
+     "id": "c_68b7c1960fe3",
+     "title": "Major Payment Institution Licence",
+     "url": "https://www.mas.gov.sg/regulation/payments/major-payment-institution-licence",
+     "medium": "official",
+     "date": null
+    }
+   ]
+  }
+ ]
+}
